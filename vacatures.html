@@ -20,7 +20,7 @@ a{color:#cf4318}a:hover{color:#141210}
 .nv a:hover::after,.nv a:focus-visible::after,.nv a[aria-current="page"]::after,.nv a.demo-hover::after{transform:scaleX(1)}
 .kop-logo{white-space:nowrap}
 .mnu-knop{display:none;place-items:center;width:44px;height:44px;color:#f1ede7;cursor:pointer}
-@keyframes kopvast{to{background:rgba(20,18,16,.92);backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(241,237,231,.08)}}
+@keyframes kopvast{to{background:rgba(20,18,16,.5);backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(241,237,231,.08)}}
 @keyframes kopklein{to{padding-top:8px;padding-bottom:8px}}
 @supports (animation-timeline: scroll()){.kop{position:fixed;animation:kopvast linear both;animation-timeline:scroll(root);animation-range:420px 520px}.kop-in{animation:kopklein linear both;animation-timeline:scroll(root);animation-range:420px 520px}}
 .mnu-scherm{position:fixed;inset:0;z-index:30;background:#141210;display:flex;flex-direction:column;padding:16px 24px 28px;transform:translateY(-100%);visibility:hidden;transition:transform .35s ease,visibility 0s .35s}
@@ -32,6 +32,7 @@ body:has(.mnu-cb:checked){overflow:hidden}
 .mnu-links a[aria-current="page"]{color:#e5583c!important}
 @media (hover: hover){.nv a,.kop-in a[aria-label]{opacity:.5;transition:opacity .2s ease,transform .2s ease}.nv a:hover,.nv a:focus-visible,.nv a[aria-current="page"],.kop-in a[aria-label]:hover,.kop-in a[aria-label]:focus-visible{opacity:1}.nv a:hover,.nv a:focus-visible{transform:scale(1.08)}.kop-in a[aria-label]:hover,.kop-in a[aria-label]:focus-visible{transform:scale(1.15)}}
 </style>
+<style>[data-klaar-wacht]:not([data-klaar]){visibility:hidden}</style>
 </head>
 <body>
 <div style="background: #141210">
@@ -90,41 +91,46 @@ body:has(.mnu-cb:checked){overflow:hidden}
 </div>
 </div>
 
-<div style="margin-top: 56px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center">
-<button type="button" style="min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1.5px solid #cf4318; background: #cf4318; color: #ffffff; font: inherit; font-weight: 700; font-size: 16px; cursor: pointer">Alles</button>
-<button type="button" style="min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1.5px solid #8f887d; background: transparent; color: #141210; font: inherit; font-weight: 600; font-size: 16px; cursor: pointer">Defensie &amp; aerospace</button>
-<button type="button" style="min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1.5px solid #8f887d; background: transparent; color: #141210; font: inherit; font-weight: 600; font-size: 16px; cursor: pointer">Energie &amp; installatie</button>
+<div data-v="filters" hidden style="margin-top: 56px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center">
+<button type="button" data-filter="alles" style="min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1.5px solid #cf4318; background: #cf4318; color: #ffffff; font: inherit; font-weight: 700; font-size: 16px; cursor: pointer">Alles</button>
+<button type="button" data-filter="defensie-aerospace" style="min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1.5px solid #8f887d; background: transparent; color: #141210; font: inherit; font-weight: 600; font-size: 16px; cursor: pointer">Defensie &amp; aerospace</button>
+<button type="button" data-filter="energie-installatie" style="min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1.5px solid #8f887d; background: transparent; color: #141210; font: inherit; font-weight: 600; font-size: 16px; cursor: pointer">Energie &amp; installatie</button>
 <label style="display: flex; align-items: center; gap: 10px; margin-left: auto; font-size: 16px; color: #45403a">Regio
-<select style="min-height: 44px; padding: 0 12px; border-radius: 6px; border: 1.5px solid #8f887d; background: #ffffff; color: #141210; font: inherit; font-size: 16px"><option>Heel Zuid-Nederland</option><option>Brabant</option><option>Zuid-Holland</option><option>Limburg</option></select></label>
+<select data-regio="" style="min-height: 44px; padding: 0 12px; border-radius: 6px; border: 1.5px solid #8f887d; background: #ffffff; color: #141210; font: inherit; font-size: 16px"><option value="">Heel Zuid-Nederland</option><option>Brabant</option><option>Zuid-Holland</option><option>Limburg</option></select></label>
 </div>
 
-<ul style="margin: 32px 0 0; padding: 0; list-style: none; border-top: 1px solid #e0dbd3">
-<li style="border-bottom: 1px solid #e0dbd3"><a href="vacature-voorbeeld.html" style="display: flex; flex-wrap: wrap; gap: 6px 32px; padding: 28px 0; color: #141210; text-decoration: none; align-items: center">
+<ul data-v="lijst" data-klaar-wacht="" style="margin: 32px 0 0; padding: 0; list-style: none; border-top: 1px solid #e0dbd3">
+<li style="border-bottom: 1px solid #e0dbd3"><a href="vacatures.html" style="display: flex; flex-wrap: wrap; gap: 6px 32px; padding: 28px 0; color: #141210; text-decoration: none; align-items: center">
 <span role="img" aria-label="Fotoplek: werkvloer van de klant" style="flex: 0 0 176px; aspect-ratio: 16 / 9; background: #e6e1d9; display: flex; align-items: flex-end; font-size: 11px; color: #45403a; padding: 8px; box-sizing: border-box"><b style="color: #141210">16:9 · klant</b></span>
 <span style="flex: 999 1 360px; display: flex; flex-wrap: wrap; gap: 6px 32px; align-items: baseline"><span style="flex: 1 1 380px; font-weight: 800; font-size: 28px; letter-spacing: -0.02em; line-height: 1.2">Kwaliteitsengineer composites</span>
 <span style="flex: 1 1 320px; color: #45403a; font-size: 17px">Breda · 40 uur · hbo · <b style="color: #141210">€ 52.000–62.000</b> bruto per jaar</span>
 <span style="flex: 1 1 100%; color: #cf4318; font-size: 17px">Nadeel: industrieterrein, zonder auto lastig <span style="color: #5f5a52">· 4 dagen online</span></span></span>
 </a></li>
-<li style="border-bottom: 1px solid #e0dbd3"><a href="vacature-voorbeeld.html" style="display: flex; flex-wrap: wrap; gap: 6px 32px; padding: 28px 0; color: #141210; text-decoration: none; align-items: center">
+<li style="border-bottom: 1px solid #e0dbd3"><a href="vacatures.html" style="display: flex; flex-wrap: wrap; gap: 6px 32px; padding: 28px 0; color: #141210; text-decoration: none; align-items: center">
 <span role="img" aria-label="Fotoplek: werkvloer van de klant" style="flex: 0 0 176px; aspect-ratio: 16 / 9; background: #e6e1d9; display: flex; align-items: flex-end; font-size: 11px; color: #45403a; padding: 8px; box-sizing: border-box"><b style="color: #141210">16:9 · klant</b></span>
 <span style="flex: 999 1 360px; display: flex; flex-wrap: wrap; gap: 6px 32px; align-items: baseline"><span style="flex: 1 1 380px; font-weight: 800; font-size: 28px; letter-spacing: -0.02em; line-height: 1.2">Werkvoorbereider E&amp;I</span>
 <span style="flex: 1 1 320px; color: #45403a; font-size: 17px">Tilburg · 36–40 uur · hbo · <b style="color: #141210">€ 48.000–58.000</b> bruto per jaar</span>
 <span style="flex: 1 1 100%; color: #cf4318; font-size: 17px">Nadeel: piekweken rond opleveringen <span style="color: #5f5a52">· 11 dagen online</span></span></span>
 </a></li>
-<li style="border-bottom: 1px solid #e0dbd3"><a href="vacature-voorbeeld.html" style="display: flex; flex-wrap: wrap; gap: 6px 32px; padding: 28px 0; color: #141210; text-decoration: none; align-items: center">
+<li style="border-bottom: 1px solid #e0dbd3"><a href="vacatures.html" style="display: flex; flex-wrap: wrap; gap: 6px 32px; padding: 28px 0; color: #141210; text-decoration: none; align-items: center">
 <span role="img" aria-label="Fotoplek: werkvloer van de klant" style="flex: 0 0 176px; aspect-ratio: 16 / 9; background: #e6e1d9; display: flex; align-items: flex-end; font-size: 11px; color: #45403a; padding: 8px; box-sizing: border-box"><b style="color: #141210">16:9 · klant</b></span>
 <span style="flex: 999 1 360px; display: flex; flex-wrap: wrap; gap: 6px 32px; align-items: baseline"><span style="flex: 1 1 380px; font-weight: 800; font-size: 28px; letter-spacing: -0.02em; line-height: 1.2">Projectleider engineering</span>
 <span style="flex: 1 1 320px; color: #45403a; font-size: 17px">Eindhoven · 40 uur · hbo · <b style="color: #141210">€ 60.000–72.000</b> bruto per jaar</span>
 <span style="flex: 1 1 100%; color: #cf4318; font-size: 17px">Nadeel: veiligheidsscreening duurt 2–3 maanden <span style="color: #5f5a52">· 2 dagen online</span></span></span>
 </a></li>
 </ul>
-<p style="margin: 16px 0 0; font-size: 15px; color: #5f5a52">Voorbeeldvacatures.</p>
+<p data-v="voorbeeldnoot" hidden style="margin: 16px 0 0; font-size: 15px; color: #5f5a52">Voorbeeldvacatures.</p>
+<p data-v="geenfilter" hidden style="margin: 32px 0 0; padding: 32px 0; border-top: 1px solid #e0dbd3; border-bottom: 1px solid #e0dbd3; font-size: 19px">Hier staat nu niks open. Kies een andere regio of niche.</p>
+<div data-v="leeg" hidden style="margin-top: 56px; padding: 64px 0; border-top: 1px solid #e0dbd3; border-bottom: 1px solid #e0dbd3">
+<p style="margin: 0; font-size: clamp(32px, 4.5vw, 52px); line-height: 1.05; letter-spacing: -0.03em; font-weight: 800">Nu niks wat vulbaar is.</p>
+<p style="margin: 12px 0 0; font-size: clamp(22px, 3vw, 32px); line-height: 1.2; color: #cf4318; font-weight: 700">Liever dat dan een nepvacature.</p>
+</div>
 
 <section style="margin-top: 96px; padding-top: 40px; border-top: 1px solid #e0dbd3; display: flex; flex-wrap: wrap; gap: 24px 64px">
 <h2 style="flex: 1 1 280px; margin: 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">Niets wat past?</h2>
 <div style="flex: 999 1 560px; min-width: 0; max-width: 720px">
 <p style="margin: 0">Dan hoor je dat liever nu, dan dat je iets krijgt voorgelegd wat niet klopt. Laat je gegevens achter en je krijgt elk kwartaal een belletje of er iets veranderd is. Na een jaar wordt alles verwijderd, tenzij jij zegt dat het mag blijven.</p>
-<p style="margin: 20px 0 0; color: #45403a">Dit kwartaal zijn <b style="color: #cf4318">[X]</b> vacatures geweigerd: salaris onder de markt, eisen die niemand haalt of geen tijd voor gesprekken. Die zie je hier dus niet.</p>
+<p style="margin: 20px 0 0; color: #45403a">Dit kwartaal zijn <b data-v="geweigerd" style="color: #cf4318">[X]</b> vacatures geweigerd: salaris onder de markt, eisen die niemand haalt of geen tijd voor gesprekken. Die zie je hier dus niet.</p>
 <a href="reageren.html" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px; margin-top: 28px; border-radius: 6px; background: #cf4318; color: #ffffff; text-decoration: none; font-weight: 700">Zet me in beeld</a>
 </div>
 </section>
@@ -173,5 +179,88 @@ body:has(.mnu-cb:checked){overflow:hidden}
 </div>
 </footer>
 </div>
+<script>
+function heVacatures(){
+var NICHE={'defensie-aerospace':'Defensie & aerospace','energie-installatie':'Energie & installatie','bouw':'Bouw'};
+function q(s,r){return (r||document).querySelector(s);}
+function qa(s,r){return [].slice.call((r||document).querySelectorAll(s));}
+function euro(n){return n.toLocaleString('nl-NL');}
+function salaris(v){if(!v.salaris_min)return '';return '€ '+euro(v.salaris_min)+(v.salaris_max&&v.salaris_max!==v.salaris_min?'–'+euro(v.salaris_max):'');}
+function dagen(v){if(!v.online_sinds)return '';var d=Math.floor((Date.now()-new Date(v.online_sinds+'T00:00:00').getTime())/864e5);if(d<1)return 'vandaag online';return d===1?'1 dag online':d+' dagen online';}
+function link(v){return 'vacature.html?id='+encodeURIComponent(v.id);}
+function fill(el,list){el.innerHTML='';(list||[]).forEach(function(t){var li=document.createElement('li');li.textContent=t;el.appendChild(li);});}
+function liStyle(el){var f=el.querySelector('li');return f?f.getAttribute('style'):'';}
+function fillStyled(el,list){var st=liStyle(el);el.innerHTML='';(list||[]).forEach(function(t){var li=document.createElement('li');if(st)li.setAttribute('style',st);li.textContent=t;el.appendChild(li);});}
+function textReplace(el,from,to){var w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT),n;while((n=w.nextNode()))if(n.nodeValue.indexOf(from)>=0)n.nodeValue=n.nodeValue.split(from).join(to);}
+function show(el,on){if(el)el.hidden=!on;}
+return fetch('vacatures.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json();}).catch(function(){return {vacatures:[]};}).then(function(data){
+var all=(data.vacatures||[]).filter(function(v){return v&&v.id&&(v.status||'open')==='open';});
+var voorbeeld=all.some(function(v){return v.voorbeeld;});
+
+/* home */
+var car=q('[data-carousel]');
+if(car){var sec=car.closest('section');
+ if(!all.length){if(sec)sec.hidden=true;}
+ else{var tpl=car.children[Math.floor(car.children.length/3)]||car.children[0];tpl=tpl.cloneNode(true);car.innerHTML='';
+  var sets=all.length>=3?3:1;if(sets===1){car.removeAttribute('data-carousel');car.style.justifyContent='center';}
+  for(var s=0;s<sets;s++)all.forEach(function(v){var a=tpl.cloneNode(true);a.href=link(v);
+   if(sets===3&&s!==1){a.setAttribute('aria-hidden','true');a.setAttribute('tabindex','-1');}else{a.removeAttribute('aria-hidden');a.removeAttribute('tabindex');}
+   var ph=a.querySelector('[role="img"]');if(ph&&v.foto){ph.style.backgroundImage='url("'+v.foto+'")';ph.setAttribute('aria-label',v.foto_alt||v.titel);}
+   var b=a.querySelector('b');if(b)b.textContent=v.titel;
+   var spans=qa(':scope > span > span',a);if(spans[0])spans[0].textContent=[v.plaats,salaris(v)].filter(Boolean).join(' · ');
+   if(spans[1]){spans[1].textContent=v.nadeel_kort?'Nadeel: '+v.nadeel_kort:'';}
+   car.appendChild(a);});}
+ car.setAttribute('data-klaar','');}
+
+/* lijst */
+var ul=q('[data-v="lijst"]');
+if(ul){var tli=ul.querySelector('li').cloneNode(true);
+ var leeg=q('[data-v="leeg"]'),filters=q('[data-v="filters"]'),noot=q('[data-v="voorbeeldnoot"]'),geweigerd=qa('[data-v="geweigerd"]');
+ if(typeof data.geweigerd_dit_kwartaal==='number')geweigerd.forEach(function(g){g.textContent=data.geweigerd_dit_kwartaal;});
+ var nicheSel='alles',regioSel='';
+ function render(){var lijst=all.filter(function(v){return (nicheSel==='alles'||v.niche===nicheSel)&&(!regioSel||v.regio===regioSel);});
+  ul.innerHTML='';
+  lijst.forEach(function(v){var li=tli.cloneNode(true),a=li.querySelector('a');a.href=link(v);
+   var ph=a.querySelector('[role="img"]');if(ph){ph.innerHTML='';if(v.foto){ph.style.background='#d9d3ca url("'+v.foto+'") center/cover no-repeat';}ph.setAttribute('aria-label',v.foto_alt||v.titel);}
+   var col=a.children[1],sp=col?qa(':scope > span',col):[];
+   if(sp[0])sp[0].textContent=v.titel;
+   if(sp[1]){sp[1].textContent='';var parts=[v.plaats,v.uren_kort||v.uren,v.niveau].filter(Boolean).join(' · ');sp[1].appendChild(document.createTextNode(parts+(salaris(v)?' · ':'')));if(salaris(v)){var bb=document.createElement('b');bb.style.color='#141210';bb.textContent=salaris(v);sp[1].appendChild(bb);sp[1].appendChild(document.createTextNode(' bruto per jaar'));}}
+   if(sp[2]){var grey=sp[2].querySelector('span');sp[2].textContent=v.nadeel_kort?'Nadeel: '+v.nadeel_kort+' ':'';if(grey){grey.textContent=(v.nadeel_kort?'· ':'')+dagen(v);sp[2].appendChild(grey);}}
+   ul.appendChild(li);});
+  var none=!lijst.length;show(ul,!none);show(leeg,!all.length);
+  var geen=q('[data-v="geenfilter"]');show(geen,none&&all.length>0);
+  show(noot,voorbeeld&&!none);}
+ show(filters,all.length>1);
+ qa('[data-filter]').forEach(function(btn){btn.addEventListener('click',function(){nicheSel=btn.getAttribute('data-filter');
+  qa('[data-filter]').forEach(function(o){var on=o===btn;o.style.background=on?'#cf4318':'transparent';o.style.borderColor=on?'#cf4318':'#8f887d';o.style.color=on?'#ffffff':'#141210';o.style.fontWeight=on?'700':'600';o.setAttribute('aria-pressed',on?'true':'false');});render();});});
+ var sel=q('[data-regio]');if(sel)sel.addEventListener('change',function(){regioSel=sel.selectedIndex?sel.value:'';render();});
+ render();ul.setAttribute('data-klaar','');}
+
+/* detail */
+var titel=q('[data-v="titel"]');
+if(titel){var id=new URLSearchParams(location.search).get('id');var v=all.filter(function(x){return x.id===id;})[0];
+ var main=q('main');
+ if(!v){titel.textContent='Deze vacature is niet meer online';document.title='Vacature niet gevonden · Het Eerlijke Verhaal';
+  if(main)main.innerHTML='<div style="margin-top: 48px; max-width: 700px"><p style="margin: 0; font-size: 23px; line-height: 1.5">Hij is vervuld of ingetrokken. Een vacature die niet meer open is, haal ik meteen weg.</p><p style="margin: 24px 0 0; font-size: 18px"><a href="vacatures.html">← Alle open vacatures</a></p></div>';
+  qa('[data-klaar-wacht]').forEach(function(e){e.setAttribute('data-klaar','');});return;}
+ document.title=v.titel+(v.plaats?' in '+v.plaats:'')+' · Het Eerlijke Verhaal';
+ var md=q('meta[name="description"]');if(!md){md=document.createElement('meta');md.name='description';document.head.appendChild(md);}md.content=[v.titel,v.plaats,salaris(v)?salaris(v)+' bruto per jaar':'',v.nadeel_kort?'Nadeel: '+v.nadeel_kort:''].filter(Boolean).join(' · ');
+ titel.textContent=v.titel;
+ var foto=q('[data-v="foto"]');if(foto&&v.foto)foto.style.backgroundImage='url("'+v.foto+'")';
+ var bron=q('[data-v="fotobron"]');if(bron)bron.textContent=v.foto_bron||'';
+ var intro=q('[data-v="intro"]');if(intro)intro.textContent=v.bedrijf?('Bij '+v.bedrijf+(v.over_bedrijf?', '+v.over_bedrijf:'')+'.'+(v.voorbeeld?' Voorbeeldvacature.':'')):'';
+ var meta=q('[data-v="meta"]');if(meta){var mt=meta.querySelectorAll('span'),sal=mt[2]?mt[2].getAttribute('style'):'';meta.innerHTML='';
+  [[v.plaats],[v.uren],[salaris(v)?salaris(v)+' bruto per jaar':'',sal],[v.niveau],[v.start]].forEach(function(p){if(!p[0])return;var s=document.createElement('span');if(p[1])s.setAttribute('style',p[1]);s.textContent=p[0];meta.appendChild(s);});}
+ var sit=q('[data-v="situatie"]');if(sit)sit.textContent=v.situatie||'';
+ ['bezigheden','terug','eerlijk'].forEach(function(k){var el=q('[data-v="'+k+'"]');if(el)fillStyled(el,v[k]);});
+ var onb=q('[data-v="onbekend"]');if(onb){if(v.nog_niet_bekend){var bb=onb.querySelector('b');onb.textContent=' '+v.nog_niet_bekend;if(bb)onb.insertBefore(bb,onb.firstChild);}else onb.hidden=true;}
+ var proc=q('[data-v="proces"]');if(proc&&v.bedrijf)textReplace(proc,'[Klant]',v.bedrijf);
+ if(!v.voorbeeld){var ld={'@context':'https://schema.org','@type':'JobPosting',title:v.titel,description:[v.situatie].concat(v.bezigheden||[],v.terug||[],v.eerlijk||[]).filter(Boolean).join('\n'),datePosted:v.online_sinds,employmentType:'FULL_TIME',hiringOrganization:{'@type':'Organization',name:v.bedrijf||'Het Eerlijke Verhaal'},jobLocation:{'@type':'Place',address:{'@type':'PostalAddress',addressLocality:v.plaats,addressCountry:'NL'}}};
+  if(v.salaris_min)ld.baseSalary={'@type':'MonetaryAmount',currency:'EUR',value:{'@type':'QuantitativeValue',minValue:v.salaris_min,maxValue:v.salaris_max||v.salaris_min,unitText:'YEAR'}};
+  var sc=document.createElement('script');sc.type='application/ld+json';sc.textContent=JSON.stringify(ld);document.head.appendChild(sc);}
+ qa('[data-klaar-wacht]').forEach(function(e){e.setAttribute('data-klaar','');});}
+});}
+heVacatures();
+</script>
 </body>
 </html>
