@@ -1,0 +1,41 @@
+# Het Eerlijke Verhaal — website
+
+Gewone HTML-bestanden, geen installatie nodig. Zet de hele map online. `index.html` is de home.
+
+## Pagina's
+
+| Bestand | Pagina |
+|---|---|
+| index.html | Home |
+| vacatures.html | Vacature-overzicht |
+| vacatures-leeg.html | Vacature-overzicht zonder vacatures (gebruik deze zolang er niks open staat) |
+| vacature-voorbeeld.html | Voorbeeld van een vacaturepagina in het vaste format |
+| voor-bedrijven.html | Voor bedrijven |
+| voor-kandidaten.html | Voor kandidaten |
+| cases.html | Cases |
+| over.html | Over |
+| reageren.html | Reageerformulier |
+| verstuurd.html | Bevestiging na reageren |
+| 404.html | Pagina niet gevonden |
+| img/ | Foto's (Unsplash, gratis te gebruiken) |
+
+## Invullen voor je live gaat
+
+Zoek in alle bestanden op `[` om alle open plekken te vinden.
+
+- **Contact:** WhatsApp-, bel- en mailknoppen staan nu op een voorbeeldnummer en -adres. Zoek en vervang:
+  - `31600000000` → je eigen nummer, zonder 0 en met 31 ervoor (zowel `wa.me/` als `tel:+`)
+  - `info@heteerlijkeverhaal.nl` → je eigen mailadres
+  - `06-[NUMMER]`, `[Straat en huisnummer]`, `[Postcode]`, `[e-mailadres]`, `KvK [NUMMER]`, `Btw [NUMMER]`
+- **LinkedIn-link** in de onderbalk: staat nu op `#`.
+- **Afspraakscore (home):** het taartdiagram staat op 92% voorbeelddata. Haal de sectie weg of vul echte cijfers in.
+- **Quotes en cases:** citaten van opdrachtgevers en kandidaten zijn nog leeg. Vraag eerst toestemming om bedrijfsnamen te noemen.
+- **Vacatures:** de drie vacatures zijn voorbeelden. Gebruik `vacatures-leeg.html` als `vacatures.html` zolang er geen echte vacatures zijn.
+- **Fotoplekken:** de headshots en de foto op Over zijn nog grijze vlakken met een omschrijving.
+- **Privacyverklaring, algemene voorwaarden en cookies:** links staan op `#`. Die pagina's bestaan nog niet. De privacyverklaring is nodig voordat het formulier live gaat.
+
+## Wat nog niet werkt
+
+- **Het reageerformulier verstuurt niets.** Koppel het aan een formulierdienst van je hosting, of laat mensen voorlopig via WhatsApp reageren.
+- **Filters op de vacaturepagina** (sector, regio) zijn alleen nog vormgeving.
+- **Vacatures uit Backstage** worden nog niet automatisch geplaatst. Ook de gegevens voor Google for Jobs zitten er nog niet in.
