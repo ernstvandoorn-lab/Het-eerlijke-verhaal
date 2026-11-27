@@ -4,8 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vacature · Het Eerlijke Verhaal</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="fonts/fonts.css">
 <style>
 body{margin:0;background:#141210}
 a{color:#cf4318}a:hover{color:#141210}
@@ -62,7 +61,7 @@ body:has(.mnu-cb:checked){overflow:hidden}
 <div style="margin-top: auto">
 <p style="margin: 0 0 12px; color: #a39b8f; font-size: 15px">Twijfel je? Een appje is genoeg. Werkdagen 09:00–17:00.</p>
 <div style="display: flex; gap: 10px">
-<a href="https://wa.me/31600000000" style="flex: 1; text-align: center; padding: 14px 12px; white-space: nowrap; font-size: 17px; background: #cf4318; color: #ffffff; font-weight: 700; text-decoration: none">Stuur een appje</a>
+<a href="https://wa.me/31600000000" style="flex: 1; text-align: center; padding: 14px 12px; white-space: nowrap; font-size: 17px; background: #e5583c; color: #ffffff; font-weight: 700; text-decoration: none">Stuur een appje</a>
 <a href="tel:+31600000000" style="flex: 1; text-align: center; padding: 13px 12px; white-space: nowrap; font-size: 17px; border: 1px solid rgba(241, 237, 231, 0.4); color: #f1ede7; font-weight: 700; text-decoration: none">Bel</a>
 </div>
 </div>
@@ -139,7 +138,7 @@ body:has(.mnu-cb:checked){overflow:hidden}
 <div role="img" aria-label="Fotoplek: Jij, lachend." style="margin-top: 24px; width: 100%; max-width: 96px; aspect-ratio: 1 / 1; background: #e6e1d9; display: flex; align-items: flex-end"><p style="margin: 0; padding: 8px; font-size: 11px; line-height: 1.4; color: #45403a"><b style="color: #141210">1:1</b><br>Jij, lachend.</p></div>
 <p style="margin: 20px 0 20px; font-weight: 700; font-size: 22px; line-height: 1.3">Twijfel je? Bel of app even.</p>
 <div style="display: grid; gap: 10px">
-<a href="reageren.html" style="display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; border-radius: 6px; background: #cf4318; color: #ffffff; text-decoration: none; font-weight: 700"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.3 7.9L3 21l1.1-4.6A9 9 0 1 1 21 12z"></path></svg>Stuur een appje</a>
+<a href="reageren.html" style="display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; border-radius: 6px; background: #e5583c; color: #ffffff; text-decoration: none; font-weight: 700"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.3 7.9L3 21l1.1-4.6A9 9 0 1 1 21 12z"></path></svg>Stuur een appje</a>
 <a href="reageren.html" style="display: flex; align-items: center; justify-content: center; min-height: 48px; border-radius: 6px; border: 1.5px solid #141210; color: #141210; text-decoration: none; font-weight: 700">Reageer met LinkedIn of cv</a>
 <a href="#" style="display: flex; align-items: center; justify-content: center; min-height: 48px; border-radius: 6px; border: 1.5px solid #e0dbd3; color: #141210; text-decoration: none; font-weight: 700">Bel 06-[NUMMER]</a>
 </div>
@@ -182,9 +181,9 @@ body:has(.mnu-cb:checked){overflow:hidden}
 <div style="border-top: 1px solid #3b3630">
 <div style="max-width: 1160px; margin: 0 auto; padding: 20px 24px 28px; display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 14px">
 <span style="margin-right: auto">© 2027 Het <b>Eerlijke</b> Verhaal</span>
-<a href="#" style="color: #f1ede7; text-decoration: none">Privacyverklaring</a>
+<a href="privacy.html" style="color: #f1ede7; text-decoration: none">Privacyverklaring</a>
 <a href="#" style="color: #f1ede7; text-decoration: none">Algemene voorwaarden</a>
-<a href="#" style="color: #f1ede7; text-decoration: none">Cookies</a>
+<a href="privacy.html#cookies" style="color: #f1ede7; text-decoration: none">Cookies</a>
 <a href="over.html" style="color: #f1ede7; text-decoration: none">Hoe AI wordt gebruikt</a>
 </div>
 <p style="max-width: 1160px; margin: 0 auto; padding: 0 24px 28px; font-size: 13px; color: #8f887d">Gegevens van kandidaten worden 4 weken na de procedure verwijderd, of na 1 jaar als je daar ja op hebt gezegd.</p>
@@ -244,7 +243,7 @@ if(ul){var tli=ul.querySelector('li').cloneNode(true);
   show(noot,voorbeeld&&!none);}
  show(filters,all.length>1);
  qa('[data-filter]').forEach(function(btn){btn.addEventListener('click',function(){nicheSel=btn.getAttribute('data-filter');
-  qa('[data-filter]').forEach(function(o){var on=o===btn;o.style.background=on?'#cf4318':'transparent';o.style.borderColor=on?'#cf4318':'#8f887d';o.style.color=on?'#ffffff':'#141210';o.style.fontWeight=on?'700':'600';o.setAttribute('aria-pressed',on?'true':'false');});render();});});
+  qa('[data-filter]').forEach(function(o){var on=o===btn;o.style.background=on?'#e5583c':'transparent';o.style.borderColor=on?'#e5583c':'#8f887d';o.style.color=on?'#ffffff':'#141210';o.style.fontWeight=on?'700':'600';o.setAttribute('aria-pressed',on?'true':'false');});render();});});
  var sel=q('[data-regio]');if(sel)sel.addEventListener('change',function(){regioSel=sel.selectedIndex?sel.value:'';render();});
  render();ul.setAttribute('data-klaar','');}
 

@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacyverklaring · Het Eerlijke Verhaal</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+body{margin:0;background:#141210}
+a{color:#cf4318}a:hover{color:#141210}
+.ft a:hover{color:#e5583c!important}
+
+.kop{position:absolute;top:0;left:0;right:0;z-index:20}
+.kop-in{max-width:1160px;margin:0 auto;padding:16px 24px;display:flex;align-items:center;gap:12px 32px}
+.nv{display:flex;justify-content:center;gap:4px 32px;font-weight:800;font-size:16px}
+.nv a{position:relative;padding:6px 0;text-decoration:none}
+.nv a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:#e5583c;transform:scaleX(0);transform-origin:left;transition:transform .25s ease}
+.nv a:hover::after,.nv a:focus-visible::after,.nv a[aria-current="page"]::after,.nv a.demo-hover::after{transform:scaleX(1)}
+.kop-logo{white-space:nowrap}
+.mnu-knop{display:none;place-items:center;width:44px;height:44px;color:#f1ede7;cursor:pointer}
+@keyframes kopvast{to{background:rgba(20,18,16,.5);backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(241,237,231,.08)}}
+@keyframes kopklein{to{padding-top:8px;padding-bottom:8px}}
+@supports (animation-timeline: scroll()){.kop{position:fixed;animation:kopvast linear both;animation-timeline:scroll(root);animation-range:420px 520px}.kop-in{animation:kopklein linear both;animation-timeline:scroll(root);animation-range:420px 520px}}
+.mnu-scherm{position:fixed;inset:0;z-index:30;background:#141210;display:flex;flex-direction:column;padding:16px 24px 28px;transform:translateY(-100%);visibility:hidden;transition:transform .35s ease,visibility 0s .35s}
+.mnu-cb:checked ~ .mnu-scherm{transform:none;visibility:visible;transition:transform .35s ease}
+body:has(.mnu-cb:checked){overflow:hidden}
+.mnu-links{display:flex;flex-direction:column;margin-top:40px}
+.mnu-links a{display:flex;justify-content:space-between;align-items:baseline;padding:14px 0;border-bottom:1px solid rgba(241,237,231,.12);font-weight:800;font-size:32px;letter-spacing:-0.02em;line-height:1.2;text-decoration:none}
+@media (max-width: 860px){.nv,.kop-extra{display:none!important}.mnu-knop{display:inline-grid}.kop-in{padding:12px 16px}.kop-logo{font-size:19px!important}.kop-in>div{flex:0 0 auto!important}.kop-in{justify-content:space-between}}
+.mnu-links a[aria-current="page"]{color:#e5583c!important}
+@media (hover: hover){.nv a,.kop-in a[aria-label]{opacity:.5;transition:opacity .2s ease,transform .2s ease}.nv a:hover,.nv a:focus-visible,.nv a[aria-current="page"],.kop-in a[aria-label]:hover,.kop-in a[aria-label]:focus-visible{opacity:1}.nv a:hover,.nv a:focus-visible{transform:scale(1.08)}.kop-in a[aria-label]:hover,.kop-in a[aria-label]:focus-visible{transform:scale(1.15)}}
+</style>
+</head>
+<body>
+<div style="background: #141210">
+<div style="font-family: 'Schibsted Grotesk', system-ui, sans-serif; color: #141210; background: #faf8f5; font-size: 19px; line-height: 1.6; overflow-x: clip">
+<input type="checkbox" id="mnu" class="mnu-cb" hidden>
+<header class="kop">
+<div class="kop-in">
+<div style="flex: 1 1 200px"><a href="index.html" class="kop-logo" style="color: #f1ede7; text-decoration: none; font-weight: 400; font-size: 21px; letter-spacing: -0.01em">Het <span style="font-weight: 800">Eerlijke</span> Verhaal</a></div>
+<nav class="nv" aria-label="Hoofdmenu">
+<a href="vacatures.html" style="color: #f1ede7">Vacatures</a>
+<a href="voor-bedrijven.html" style="color: #f1ede7">Voor bedrijven</a>
+<a href="voor-kandidaten.html" style="color: #f1ede7">Voor kandidaten</a>
+<a href="cases.html" style="color: #f1ede7">Cases</a>
+<a href="over.html" style="color: #f1ede7">Over</a>
+</nav>
+<div style="flex: 1 1 200px; display: flex; justify-content: flex-end; align-items: center; gap: 8px"><a href="https://wa.me/31600000000" aria-label="Stuur een WhatsApp-bericht" style="display: inline-grid; place-items: center; width: 44px; height: 44px; color: #ffffff; text-decoration: none"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.3 7.9L3 21l1.1-4.6A9 9 0 1 1 21 12z"></path></svg></a><a class="kop-extra" href="tel:+31600000000" aria-label="Bel" style="display: inline-grid; place-items: center; width: 44px; height: 44px; color: #ffffff; text-decoration: none"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg></a><a class="kop-extra" href="mailto:info@heteerlijkeverhaal.nl" aria-label="Stuur een mail" style="display: inline-grid; place-items: center; width: 44px; height: 44px; color: #ffffff; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg></a><label for="mnu" class="mnu-knop" aria-label="Menu openen"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></label></div>
+</div>
+</header>
+<div class="mnu-scherm" role="dialog" aria-label="Menu">
+<div style="display: flex; align-items: center; justify-content: space-between; min-height: 44px"><a href="index.html" class="kop-logo" style="color: #f1ede7; text-decoration: none; font-weight: 400; font-size: 21px; letter-spacing: -0.01em">Het <span style="font-weight: 800">Eerlijke</span> Verhaal</a><label for="mnu" class="mnu-knop" style="display: inline-grid" aria-label="Menu sluiten"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></label></div>
+<nav class="mnu-links" aria-label="Hoofdmenu">
+<a href="vacatures.html" style="color: #f1ede7">Vacatures<span aria-hidden="true" style="color: #e5583c">→</span></a>
+<a href="voor-bedrijven.html" style="color: #f1ede7">Voor bedrijven<span aria-hidden="true" style="color: #e5583c">→</span></a>
+<a href="voor-kandidaten.html" style="color: #f1ede7">Voor kandidaten<span aria-hidden="true" style="color: #e5583c">→</span></a>
+<a href="cases.html" style="color: #f1ede7">Cases<span aria-hidden="true" style="color: #e5583c">→</span></a>
+<a href="over.html" style="color: #f1ede7">Over<span aria-hidden="true" style="color: #e5583c">→</span></a>
+</nav>
+<div style="margin-top: auto">
+<p style="margin: 0 0 12px; color: #a39b8f; font-size: 15px">Twijfel je? Een appje is genoeg. Werkdagen 09:00–17:00.</p>
+<div style="display: flex; gap: 10px">
+<a href="https://wa.me/31600000000" style="flex: 1; text-align: center; padding: 14px 12px; white-space: nowrap; font-size: 17px; background: #e5583c; color: #ffffff; font-weight: 700; text-decoration: none">Stuur een appje</a>
+<a href="tel:+31600000000" style="flex: 1; text-align: center; padding: 13px 12px; white-space: nowrap; font-size: 17px; border: 1px solid rgba(241, 237, 231, 0.4); color: #f1ede7; font-weight: 700; text-decoration: none">Bel</a>
+</div>
+</div>
+</div>
+
+
+
+<section aria-label="Kop" style="position: relative; background: #141210; padding-top: 76px; box-sizing: border-box">
+<div style="max-width: 1160px; margin: 0 auto; padding: 88px 24px 72px">
+<h1 style="margin: 0; font-size: clamp(44px, 7vw, 92px); line-height: 1; letter-spacing: -0.04em; font-weight: 800; color: #e5583c">Privacyverklaring</h1>
+<p style="margin: 20px 0 0; font-size: 16px; color: #bdb6ab">Versie 1 · geldig vanaf 1 januari 2027</p>
+</div>
+</section>
+
+<main style="max-width: 1160px; margin: 0 auto; padding: 0 24px 96px">
+<div style="margin-top: 72px; display: flex; flex-wrap: wrap; gap: 24px 64px">
+<div style="flex: 1 1 280px"></div>
+<div style="flex: 999 1 560px; min-width: 0; max-width: 720px">
+<p style="margin: 0; font-size: 23px; line-height: 1.5">Welke gegevens Het <b>Eerlijke</b> Verhaal van je bewaart, waarvoor, hoe lang en wie ze verder ziet. Zonder omwegen. Staat er iets niet in wat je wilt weten? Een appje is genoeg.</p>
+</div>
+</div>
+
+<section style="margin-top: 96px; padding-top: 40px; border-top: 1px solid #e0dbd3; display: flex; flex-wrap: wrap; gap: 24px 64px">
+<div style="flex: 1 1 280px"><h2 style="margin: 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">Wie verantwoordelijk is</h2></div>
+<div style="flex: 999 1 560px; min-width: 0; max-width: 720px">
+<p style="margin: 0">Het <b>Eerlijke</b> Verhaal, werving en selectie, [STRAAT EN HUISNUMMER], [POSTCODE] Breda. KvK [NUMMER].</p>
+<p style="margin: 20px 0 0">Het <b>Eerlijke</b> Verhaal is een eenmanszaak. Er is dus één persoon die je gegevens beheert en die je erop kunt aanspreken. Vragen en verzoeken: <a href="mailto:info@heteerlijkeverhaal.nl">[e-mailadres]</a> of een appje naar <a href="tel:+31600000000">06-[NUMMER]</a>.</p>
+</div>
+</section>
+
+<section style="margin-top: 96px; padding-top: 40px; border-top: 1px solid #e0dbd3; display: flex; flex-wrap: wrap; gap: 24px 64px">
+<div style="flex: 1 1 280px"><h2 style="margin: 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">Als je kandidaat bent</h2></div>
+<div style="flex: 999 1 560px; min-width: 0; max-width: 720px">
+<p style="margin: 0">Dit wordt bewaard, voor zover je het zelf geeft of vertelt:</p>
+<ul style="margin: 20px 0 0; padding: 0; list-style: none; font-size: 18px"><li style="padding: 14px 0; border-top: 1px solid #e0dbd3">Naam, telefoonnummer en mailadres</li><li style="padding: 14px 0; border-top: 1px solid #e0dbd3">Je LinkedIn-profiel en cv, als je die stuurt. Allebei hoeft niet.</li><li style="padding: 14px 0; border-top: 1px solid #e0dbd3">Aantekeningen uit gesprekken: wat je zoekt, wat je kunt, je salariswens en wanneer je kunt starten</li><li style="padding: 14px 0; border-top: 1px solid #e0dbd3">Hoe je bereikt wilt worden, en of je onder werktijd gebeld mag worden</li><li style="padding: 14px 0; border-top: 1px solid #e0dbd3; border-bottom: 1px solid #e0dbd3">Welke vacatures je hebt bekeken of besproken, en hoe het ging</li></ul>
+<p style="margin: 24px 0 0">Waarvoor: om te kijken of een vacature bij je past, je op de hoogte te houden en je voor te stellen aan een bedrijf. Dat laatste alleen als jij per bedrijf akkoord geeft. Je profiel gaat zonder foto en zonder je contactgegevens.</p>
+<p style="margin: 20px 0 0">Geen BSN, geen kopie van je id, geen foto. Die zijn niet nodig. Als je start, regelt je nieuwe werkgever dat met jou.</p>
+<p style="margin: 20px 0 0">De grondslag: je reageert zelf en vraagt om bemiddeling. Voor het voorstellen aan een bedrijf en voor het bewaren na de procedure vraag je toestemming. Die kun je altijd intrekken.</p>
+<h3 style="margin: 40px 0 0; font-size: 22px">Als je zelf benaderd wordt</h3>
+<p style="margin: 10px 0 0">Soms word je benaderd op basis van je openbare LinkedIn-profiel. Dat gebeurt op grond van gerechtvaardigd belang: werk aanbieden dat bij je past. In het eerste bericht hoor je waar je naam vandaan komt. Geen interesse? Dan wordt alles verwijderd. Alleen je naam blijft op een lijst met mensen die niet meer benaderd willen worden, zodat dat ook niet meer gebeurt.</p>
+</div>
+</section>
+
+<section style="margin-top: 96px; padding-top: 40px; border-top: 1px solid #e0dbd3; display: flex; flex-wrap: wrap; gap: 24px 64px">
+<div style="flex: 1 1 280px"><h2 style="margin: 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">Als je bij een bedrijf werkt</h2></div>
+<div style="flex: 999 1 560px; min-width: 0; max-width: 720px">
+<p style="margin: 0">Je naam, functie en zakelijke contactgegevens, en aantekeningen over vacatures, afspraken en de samenwerking. Nodig voor de opdracht en de facturen.</p>
+<p style="margin: 20px 0 0">Ben je nog geen opdrachtgever? Dan kan je zakelijke contactgegevens gebruikt worden om je te benaderen, op grond van gerechtvaardigd belang. Eén keer nee is genoeg, dan hoor je niks meer.</p>
+<p style="margin: 20px 0 0">Plan je een kennismaking via de boekingspagina, dan komt de afspraak met je naam, mailadres en de antwoorden in het boekingsformulier in de agenda.</p>
+</div>
+</section>
+
+<section style="margin-top: 96px; padding-top: 40px; border-top: 1px solid #e0dbd3; display: flex; flex-wrap: wrap; gap: 24px 64px">
+<div style="flex: 1 1 280px"><h2 style="margin: 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">Hoe lang het bewaard blijft</h2></div>
+<div style="flex: 999 1 560px; min-width: 0; max-width: 720px">
+<ul style="margin: 0; padding: 0; list-style: none; font-size: 18px"><li style="padding: 14px 0; border-top: 1px solid #e0dbd3"><b>Kandidaten:</b> 4 weken na het einde van de procedure wordt alles verwijderd.</li><li style="padding: 14px 0; border-top: 1px solid #e0dbd3"><b>Kandidaten die ja zeggen op bewaren:</b> 1 jaar, met elk kwartaal een belletje of er iets is veranderd. Daarna weg, tenzij je opnieuw ja zegt.</li><li style="padding: 14px 0; border-top: 1px solid #e0dbd3"><b>Als je via Het <b>Eerlijke</b> Verhaal bent gestart:</b> je dossier wordt verwijderd na de garantieperiode. Je naam, functie, startdatum en de factuur blijven 7 jaar, omdat de belastingwet dat vraagt.</li><li style="padding: 14px 0; border-top: 1px solid #e0dbd3"><b>Contactpersonen bij bedrijven:</b> zolang er contact is, daarna maximaal 2 jaar. Facturen en contracten 7 jaar.</li><li style="padding: 14px 0; border-top: 1px solid #e0dbd3; border-bottom: 1px solid #e0dbd3"><b>Niet-benaderen-lijst:</b> alleen je naam en de datum, tot je vraagt om ook dat te wissen.</li></ul>
+</div>
+</section>
+
+<section style="margin-top: 96px; padding-top: 40px; border-top: 1px solid #e0dbd3; display: flex; flex-wrap: wrap; gap: 24px 64px">
+<div style="flex: 1 1 280px"><h2 style="margin: 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">Wie je gegevens verder ziet</h2></div>
+<div style="flex: 999 1 560px; min-width: 0; max-width: 720px">
+<p style="margin: 0">Je gegevens worden nooit verkocht en gaan nooit naar andere bureaus. Deze partijen verwerken ze, omdat het werk anders niet kan:</p>
+<ul style="margin: 20px 0 0; padding: 0; list-style: none; font-size: 18px">
+<li style="padding: 14px 0; border-top: 1px solid #e0dbd3"><b>Anthropic (Claude).</b> Hierin draait Backstage, het systeem waarin kandidaten, bedrijven en afspraken staan, en Claude helpt met eerste versies van teksten. Het gaat om een zakelijk Team-account onder de commerciële voorwaarden van Anthropic, met een verwerkersovereenkomst. Wat erin staat, wordt niet gebruikt om AI-modellen te trainen. Gesprekken die verwijderd worden, verdwijnen binnen 30 dagen ook uit de systemen van Anthropic. Alleen als een gesprek wordt gemarkeerd als overtreding van hun gebruiksregels, bewaart Anthropic het langer, tot 2 jaar.</li>
+<li style="padding: 14px 0; border-top: 1px solid #e0dbd3"><b>Google.</b> Mail, agenda, videogesprekken en de boekingspagina voor kennismakingen, via een zakelijk account met verwerkersovereenkomst.</li>
+<li style="padding: 14px 0; border-top: 1px solid #e0dbd3"><b>WhatsApp.</b> Alleen als je zelf kiest voor appen. Berichten zijn end-to-end versleuteld. Liever bellen of mailen? Dat kan altijd.</li>
+<li style="padding: 14px 0; border-top: 1px solid #e0dbd3"><b>GitHub.</b> Host van deze website. GitHub ziet het IP-adres van bezoekers, voor beveiliging. Verder niets.</li>
+<li style="padding: 14px 0; border-top: 1px solid #e0dbd3"><b>Bedrijven met een vacature.</b> Alleen je profiel, en alleen na jouw akkoord per bedrijf.</li>
+<li style="padding: 14px 0; border-top: 1px solid #e0dbd3; border-bottom: 1px solid #e0dbd3"><b>Belastingdienst.</b> Alleen facturen en de administratie, als de wet dat vraagt.</li>
+</ul>
+<p style="margin: 24px 0 0">Anthropic, Google en GitHub zijn Amerikaanse bedrijven. Daardoor kunnen je gegevens buiten de EU worden opgeslagen. Dat is afgedekt met de standaardcontractbepalingen van de Europese Commissie, die in hun verwerkersovereenkomsten staan.</p>
+</div>
+</section>
+
+<section style="margin-top: 96px; padding-top: 40px; border-top: 1px solid #e0dbd3; display: flex; flex-wrap: wrap; gap: 24px 64px">
+<div style="flex: 1 1 280px"><h2 style="margin: 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">AI en beslissingen</h2></div>
+<div style="flex: 999 1 560px; min-width: 0; max-width: 720px">
+<p style="margin: 0">Er worden geen beslissingen over je genomen door software. Geen score op je cv, geen automatische selectie. Of je wordt voorgesteld, besluit een mens, na een gesprek met jou. Waar AI wel en niet voor wordt ingezet, staat op de pagina <a href="over.html">Over</a>.</p>
+</div>
+</section>
+
+<section id="cookies" style="margin-top: 96px; padding-top: 40px; border-top: 1px solid #e0dbd3; display: flex; flex-wrap: wrap; gap: 24px 64px; scroll-margin-top: 90px">
+<div style="flex: 1 1 280px"><h2 style="margin: 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">Cookies</h2></div>
+<div style="flex: 999 1 560px; min-width: 0; max-width: 720px">
+<p style="margin: 0">Deze site plaatst geen cookies. Er zijn geen trackers, geen advertentiepixels en geen bezoekersstatistieken. Lettertypes en foto's staan op dezelfde server als de site. Daarom is er ook geen cookiemelding.</p>
+</div>
+</section>
+
+<section style="margin-top: 96px; padding-top: 40px; border-top: 1px solid #e0dbd3; display: flex; flex-wrap: wrap; gap: 24px 64px">
+<div style="flex: 1 1 280px"><h2 style="margin: 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">Beveiliging</h2></div>
+<div style="flex: 999 1 560px; min-width: 0; max-width: 720px">
+<p style="margin: 0">Alleen de recruiter van Het <b>Eerlijke</b> Verhaal heeft toegang. Alle accounts staan achter tweestapsverificatie. Mocht er toch iets misgaan met je gegevens, dan wordt dat binnen 72 uur gemeld bij de Autoriteit Persoonsgegevens, en hoor je het zelf ook als het jou raakt.</p>
+</div>
+</section>
+
+<section style="margin-top: 96px; padding-top: 40px; border-top: 1px solid #e0dbd3; display: flex; flex-wrap: wrap; gap: 24px 64px">
+<div style="flex: 1 1 280px"><h2 style="margin: 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">Wat je kunt vragen</h2></div>
+<div style="flex: 999 1 560px; min-width: 0; max-width: 720px">
+<p style="margin: 0">Je mag altijd zien wat er over je bewaard wordt, het laten aanpassen of laten verwijderen. Je kunt ook bezwaar maken, het gebruik laten beperken, je gegevens meekrijgen, of je toestemming intrekken.</p>
+<p style="margin: 20px 0 0">Een appje of mail is genoeg. Binnen 1 werkdag hoor je dat je vraag binnen is. Uitgevoerd is hij binnen een maand, zoals de wet vraagt, en meestal veel sneller.</p>
+<p style="margin: 20px 0 0">Niet tevreden over hoe het gaat? Dan kun je een klacht indienen bij de <a href="https://autoriteitpersoonsgegevens.nl">Autoriteit Persoonsgegevens</a>.</p>
+</div>
+</section>
+
+<section style="margin-top: 96px; padding-top: 40px; border-top: 1px solid #e0dbd3; display: flex; flex-wrap: wrap; gap: 24px 64px">
+<div style="flex: 1 1 280px"><h2 style="margin: 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">Wijzigingen</h2></div>
+<div style="flex: 999 1 560px; min-width: 0; max-width: 720px">
+<p style="margin: 0">Verandert er iets, bijvoorbeeld een andere dienst of een andere bewaartermijn, dan staat dat hier, met een nieuwe datum bovenaan.</p>
+</div>
+</section>
+</main>
+
+
+</div>
+<footer class="ft" style="font-family: 'Schibsted Grotesk', system-ui, sans-serif; background: #141210; color: #bdb6ab; font-size: 16px; line-height: 1.6">
+<div style="max-width: 1160px; margin: 0 auto; padding: 64px 24px 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 40px 48px">
+<div>
+<a href="index.html" style="color: #f1ede7; text-decoration: none; font-size: 22px; font-weight: 400; letter-spacing: -0.01em">Het <span style="font-weight: 800">Eerlijke</span> Verhaal</a>
+<p style="margin: 12px 0 0">Werving en selectie van hbo-technici voor mkb-maakbedrijven in Zuid-Nederland.</p>
+<div style="display: flex; gap: 8px; margin-top: 18px"><a href="https://wa.me/31600000000" aria-label="Stuur een WhatsApp-bericht" style="display: inline-grid; place-items: center; width: 44px; height: 44px; border: 1px solid #3b3630; border-radius: 6px; color: #f1ede7; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.3 7.9L3 21l1.1-4.6A9 9 0 1 1 21 12z"></path></svg></a><a href="tel:+31600000000" aria-label="Bel" style="display: inline-grid; place-items: center; width: 44px; height: 44px; border: 1px solid #3b3630; border-radius: 6px; color: #f1ede7; text-decoration: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg></a><a href="mailto:info@heteerlijkeverhaal.nl" aria-label="Stuur een mail" style="display: inline-grid; place-items: center; width: 44px; height: 44px; border: 1px solid #3b3630; border-radius: 6px; color: #f1ede7; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg></a></div>
+</div>
+<nav aria-label="Pagina's onderaan">
+<p style="margin: 0 0 14px; font-size: 16px; font-weight: 700; color: #f1ede7">Pagina's</p>
+<ul style="margin: 0; padding: 0; list-style: none; display: grid; gap: 6px">
+<li><a href="vacatures.html" style="color: #f1ede7; text-decoration: none">Vacatures</a></li>
+<li><a href="voor-bedrijven.html" style="color: #f1ede7; text-decoration: none">Voor bedrijven</a></li>
+<li><a href="voor-kandidaten.html" style="color: #f1ede7; text-decoration: none">Voor kandidaten</a></li>
+<li><a href="cases.html" style="color: #f1ede7; text-decoration: none">Cases</a></li>
+<li><a href="over.html" style="color: #f1ede7; text-decoration: none">Over</a></li>
+</ul>
+</nav>
+<div>
+<p style="margin: 0 0 14px; font-size: 16px; font-weight: 700; color: #f1ede7">Contact</p>
+<p style="margin: 0">[Straat en huisnummer]<br>[Postcode] Breda</p>
+<p style="margin: 10px 0 0"><a href="tel:+31600000000" style="color: #f1ede7; text-decoration: none">06-[NUMMER]</a><br><a href="mailto:info@heteerlijkeverhaal.nl" style="color: #f1ede7; text-decoration: none">[e-mailadres]</a></p>
+<p style="margin: 10px 0 0">Werkdagen 09:00–17:00</p>
+</div>
+<div>
+<p style="margin: 0 0 14px; font-size: 16px; font-weight: 700; color: #f1ede7">Volg</p>
+<p style="margin: 0"><a href="#" style="color: #f1ede7; text-decoration: none">LinkedIn</a></p>
+<p style="margin: 0 0 14px; font-size: 16px; font-weight: 700; color: #f1ede7; margin-top: 24px">Bedrijfsgegevens</p>
+<p style="margin: 0">KvK [NUMMER]<br>Btw [NUMMER]</p>
+</div>
+</div>
+<div style="border-top: 1px solid #3b3630">
+<div style="max-width: 1160px; margin: 0 auto; padding: 20px 24px 28px; display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 14px">
+<span style="margin-right: auto">© 2027 Het <b>Eerlijke</b> Verhaal</span>
+<a href="privacy.html" style="color: #f1ede7; text-decoration: none">Privacyverklaring</a>
+<a href="#" style="color: #f1ede7; text-decoration: none">Algemene voorwaarden</a>
+<a href="privacy.html#cookies" style="color: #f1ede7; text-decoration: none">Cookies</a>
+<a href="over.html" style="color: #f1ede7; text-decoration: none">Hoe AI wordt gebruikt</a>
+</div>
+<p style="max-width: 1160px; margin: 0 auto; padding: 0 24px 28px; font-size: 13px; color: #8f887d">Gegevens van kandidaten worden 4 weken na de procedure verwijderd, of na 1 jaar als je daar ja op hebt gezegd.</p>
+</div>
+</footer>
+</div>
+</body>
+</html>

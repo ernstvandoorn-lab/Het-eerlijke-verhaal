@@ -4,8 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vacature-overzicht</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="fonts/fonts.css">
 <style>
 body{margin:0;background:#141210}
 a{color:#cf4318}a:hover{color:#141210}
@@ -37,7 +36,7 @@ body:has(.mnu-cb:checked){overflow:hidden}
 <body>
 <div style="background: #141210">
 <div style="font-family: 'Schibsted Grotesk', system-ui, sans-serif; color: #141210; background: #faf8f5; font-size: 19px; line-height: 1.6; overflow-x: clip">
-<input type="checkbox" id="mnu" class="mnu-cb" hidden>
+<input type="checkbox" id="mnu" class="mnu-cb" hidden="">
 <header class="kop">
 <div class="kop-in">
 <div style="flex: 1 1 200px"><a href="index.html" class="kop-logo" style="color: #f1ede7; text-decoration: none; font-weight: 400; font-size: 21px; letter-spacing: -0.01em">Het <span style="font-weight: 800">Eerlijke</span> Verhaal</a></div>
@@ -63,7 +62,7 @@ body:has(.mnu-cb:checked){overflow:hidden}
 <div style="margin-top: auto">
 <p style="margin: 0 0 12px; color: #a39b8f; font-size: 15px">Twijfel je? Een appje is genoeg. Werkdagen 09:00–17:00.</p>
 <div style="display: flex; gap: 10px">
-<a href="https://wa.me/31600000000" style="flex: 1; text-align: center; padding: 14px 12px; white-space: nowrap; font-size: 17px; background: #cf4318; color: #ffffff; font-weight: 700; text-decoration: none">Stuur een appje</a>
+<a href="https://wa.me/31600000000" style="flex: 1; text-align: center; padding: 14px 12px; white-space: nowrap; font-size: 17px; background: #e5583c; color: #ffffff; font-weight: 700; text-decoration: none">Stuur een appje</a>
 <a href="tel:+31600000000" style="flex: 1; text-align: center; padding: 13px 12px; white-space: nowrap; font-size: 17px; border: 1px solid rgba(241, 237, 231, 0.4); color: #f1ede7; font-weight: 700; text-decoration: none">Bel</a>
 </div>
 </div>
@@ -92,7 +91,7 @@ body:has(.mnu-cb:checked){overflow:hidden}
 </div>
 
 <div data-v="filters" hidden style="margin-top: 56px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center">
-<button type="button" data-filter="alles" style="min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1.5px solid #cf4318; background: #cf4318; color: #ffffff; font: inherit; font-weight: 700; font-size: 16px; cursor: pointer">Alles</button>
+<button type="button" data-filter="alles" style="min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1.5px solid #e5583c; background: #e5583c; color: #ffffff; font: inherit; font-weight: 700; font-size: 16px; cursor: pointer">Alles</button>
 <button type="button" data-filter="defensie-aerospace" style="min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1.5px solid #8f887d; background: transparent; color: #141210; font: inherit; font-weight: 600; font-size: 16px; cursor: pointer">Defensie &amp; aerospace</button>
 <button type="button" data-filter="energie-installatie" style="min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1.5px solid #8f887d; background: transparent; color: #141210; font: inherit; font-weight: 600; font-size: 16px; cursor: pointer">Energie &amp; installatie</button>
 <label style="display: flex; align-items: center; gap: 10px; margin-left: auto; font-size: 16px; color: #45403a">Regio
@@ -131,7 +130,7 @@ body:has(.mnu-cb:checked){overflow:hidden}
 <div style="flex: 999 1 560px; min-width: 0; max-width: 720px">
 <p style="margin: 0">Dan hoor je dat liever nu, dan dat je iets krijgt voorgelegd wat niet klopt. Laat je gegevens achter en je krijgt elk kwartaal een belletje of er iets veranderd is. Na een jaar wordt alles verwijderd, tenzij jij zegt dat het mag blijven.</p>
 <p style="margin: 20px 0 0; color: #45403a">Dit kwartaal zijn <b data-v="geweigerd" style="color: #cf4318">[X]</b> vacatures geweigerd: salaris onder de markt, eisen die niemand haalt of geen tijd voor gesprekken. Die zie je hier dus niet.</p>
-<a href="reageren.html" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px; margin-top: 28px; border-radius: 6px; background: #cf4318; color: #ffffff; text-decoration: none; font-weight: 700">Zet me in beeld</a>
+<a href="reageren.html" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px; margin-top: 28px; border-radius: 6px; color: #ffffff; text-decoration: none; font-weight: 700; background-color: #e5583c">Zet me in beeld</a>
 </div>
 </section>
 </main>
@@ -170,9 +169,9 @@ body:has(.mnu-cb:checked){overflow:hidden}
 <div style="border-top: 1px solid #3b3630">
 <div style="max-width: 1160px; margin: 0 auto; padding: 20px 24px 28px; display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 14px">
 <span style="margin-right: auto">© 2027 Het <b>Eerlijke</b> Verhaal</span>
-<a href="#" style="color: #f1ede7; text-decoration: none">Privacyverklaring</a>
+<a href="privacy.html" style="color: #f1ede7; text-decoration: none">Privacyverklaring</a>
 <a href="#" style="color: #f1ede7; text-decoration: none">Algemene voorwaarden</a>
-<a href="#" style="color: #f1ede7; text-decoration: none">Cookies</a>
+<a href="privacy.html#cookies" style="color: #f1ede7; text-decoration: none">Cookies</a>
 <a href="over.html" style="color: #f1ede7; text-decoration: none">Hoe AI wordt gebruikt</a>
 </div>
 <p style="max-width: 1160px; margin: 0 auto; padding: 0 24px 28px; font-size: 13px; color: #8f887d">Gegevens van kandidaten worden 4 weken na de procedure verwijderd, of na 1 jaar als je daar ja op hebt gezegd.</p>
@@ -232,7 +231,7 @@ if(ul){var tli=ul.querySelector('li').cloneNode(true);
   show(noot,voorbeeld&&!none);}
  show(filters,all.length>1);
  qa('[data-filter]').forEach(function(btn){btn.addEventListener('click',function(){nicheSel=btn.getAttribute('data-filter');
-  qa('[data-filter]').forEach(function(o){var on=o===btn;o.style.background=on?'#cf4318':'transparent';o.style.borderColor=on?'#cf4318':'#8f887d';o.style.color=on?'#ffffff':'#141210';o.style.fontWeight=on?'700':'600';o.setAttribute('aria-pressed',on?'true':'false');});render();});});
+  qa('[data-filter]').forEach(function(o){var on=o===btn;o.style.background=on?'#e5583c':'transparent';o.style.borderColor=on?'#e5583c':'#8f887d';o.style.color=on?'#ffffff':'#141210';o.style.fontWeight=on?'700':'600';o.setAttribute('aria-pressed',on?'true':'false');});render();});});
  var sel=q('[data-regio]');if(sel)sel.addEventListener('change',function(){regioSel=sel.selectedIndex?sel.value:'';render();});
  render();ul.setAttribute('data-klaar','');}
 
