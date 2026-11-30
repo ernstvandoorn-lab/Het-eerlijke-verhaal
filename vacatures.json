@@ -14,6 +14,7 @@
       "uren": "40 uur, 36 bespreekbaar",
       "uren_kort": "40 uur",
       "niveau": "hbo",
+      "vakantiedagen": 27,
       "salaris_min": 52000,
       "salaris_max": 62000,
       "start": "start [maand] 2027",
@@ -21,6 +22,7 @@
       "foto": "img/home-werkvloer.jpg",
       "foto_alt": "Medewerker controleert metalen onderdelen in een fabriekshal",
       "foto_bron": "Foto: Carlos Aranda via Unsplash",
+      "voordeel_kort": "€ 2.500 opleidingsbudget",
       "nadeel_kort": "industrieterrein, zonder auto lastig",
       "situatie": "[Klant] maakt composiet panelen en beugels voor vliegtuigcabines. De orderportefeuille is in twee jaar verdubbeld en de huidige kwaliteitsengineer gaat naar de nieuwe fabriek in [plaats]. Ze zoeken iemand die de kwaliteit op de bestaande lijn overneemt, niet iemand voor erbij.",
       "bezigheden": [
@@ -56,6 +58,7 @@
       "plaats": "Tilburg",
       "uren": "36–40 uur",
       "niveau": "hbo",
+      "vakantiedagen": 25,
       "salaris_min": 48000,
       "salaris_max": 58000,
       "start": "start in overleg",
@@ -63,11 +66,18 @@
       "foto": "img/vacatures-werkvloer.jpg",
       "foto_alt": "Productiehal met werkbanken",
       "foto_bron": "Foto: PJ Wallace via Unsplash",
+      "voordeel_kort": "2 dagen thuiswerken",
       "nadeel_kort": "piekweken rond opleveringen",
       "situatie": "[Voorbeeldtekst: waarom deze vacature er is.]",
-      "bezigheden": ["[Voorbeeld: wat je op een gewone dag doet]"],
-      "terug": ["€ 48.000–58.000 bruto per jaar"],
-      "eerlijk": ["Rond opleveringen zijn er piekweken."],
+      "bezigheden": [
+        "[Voorbeeld: wat je op een gewone dag doet]"
+      ],
+      "terug": [
+        "€ 48.000–58.000 bruto per jaar"
+      ],
+      "eerlijk": [
+        "Rond opleveringen zijn er piekweken."
+      ],
       "nog_niet_bekend": ""
     },
     {
@@ -82,6 +92,7 @@
       "plaats": "Eindhoven",
       "uren": "40 uur",
       "niveau": "hbo",
+      "vakantiedagen": 26,
       "salaris_min": 60000,
       "salaris_max": 72000,
       "start": "start na screening",
@@ -89,11 +100,18 @@
       "foto": "img/lasser.jpg",
       "foto_alt": "Lasser aan het werk in een werkplaats",
       "foto_bron": "Foto: Syd Mills via Unsplash",
+      "voordeel_kort": "projecten voor defensie",
       "nadeel_kort": "screening duurt 2–3 maanden",
       "situatie": "[Voorbeeldtekst: waarom deze vacature er is.]",
-      "bezigheden": ["[Voorbeeld: wat je op een gewone dag doet]"],
-      "terug": ["€ 60.000–72.000 bruto per jaar"],
-      "eerlijk": ["De veiligheidsscreening duurt 2 tot 3 maanden voor je kunt starten."],
+      "bezigheden": [
+        "[Voorbeeld: wat je op een gewone dag doet]"
+      ],
+      "terug": [
+        "€ 60.000–72.000 bruto per jaar"
+      ],
+      "eerlijk": [
+        "De veiligheidsscreening duurt 2 tot 3 maanden voor je kunt starten."
+      ],
       "nog_niet_bekend": ""
     }
   ]

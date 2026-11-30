@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cases</title>
+<title>Cases · Het Eerlijke Verhaal</title>
 <link rel="stylesheet" href="fonts/fonts.css">
 <style>
 body{margin:0;background:#141210}
@@ -21,7 +21,6 @@ a{color:#cf4318}a:hover{color:#141210}
 .mnu-knop{display:none;place-items:center;width:44px;height:44px;color:#f1ede7;cursor:pointer}
 @keyframes kopvast{to{background:rgba(20,18,16,.5);backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(241,237,231,.08)}}
 @keyframes kopklein{to{padding-top:8px;padding-bottom:8px}}
-@supports (animation-timeline: scroll()){.kop{position:fixed;animation:kopvast linear both;animation-timeline:scroll(root);animation-range:420px 520px}.kop-in{animation:kopklein linear both;animation-timeline:scroll(root);animation-range:420px 520px}}
 .mnu-scherm{position:fixed;inset:0;z-index:30;background:#141210;display:flex;flex-direction:column;padding:16px 24px 28px;transform:translateY(-100%);visibility:hidden;transition:transform .35s ease,visibility 0s .35s}
 .mnu-cb:checked ~ .mnu-scherm{transform:none;visibility:visible;transition:transform .35s ease}
 body:has(.mnu-cb:checked){overflow:hidden}
@@ -30,7 +29,24 @@ body:has(.mnu-cb:checked){overflow:hidden}
 @media (max-width: 860px){.nv,.kop-extra{display:none!important}.mnu-knop{display:inline-grid}.kop-in{padding:12px 16px}.kop-logo{font-size:19px!important}.kop-in>div{flex:0 0 auto!important}.kop-in{justify-content:space-between}}
 .mnu-links a[aria-current="page"]{color:#e5583c!important}
 @media (hover: hover){.nv a,.kop-in a[aria-label]{opacity:.5;transition:opacity .2s ease,transform .2s ease}.nv a:hover,.nv a:focus-visible,.nv a[aria-current="page"],.kop-in a[aria-label]:hover,.kop-in a[aria-label]:focus-visible{opacity:1}.nv a:hover,.nv a:focus-visible{transform:scale(1.08)}.kop-in a[aria-label]:hover,.kop-in a[aria-label]:focus-visible{transform:scale(1.15)}}
+@supports (animation-timeline: scroll()){.kop{position:fixed;animation:kopvast linear both;animation-timeline:scroll(root);animation-range:420px 520px}.kop-in{animation:kopklein linear both;animation-timeline:scroll(root);animation-range:420px 520px}}
 </style>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#141210">
+<meta name="description" content="Wat eerder is gedaan bij Samsung, HighTechXL, Search X en Airborne Aerospace, en hoe het ging.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Het Eerlijke Verhaal">
+<meta property="og:title" content="Cases · Het Eerlijke Verhaal">
+<meta property="og:description" content="Wat eerder is gedaan bij Samsung, HighTechXL, Search X en Airborne Aerospace, en hoe het ging.">
+<meta property="og:image" content="https://heteerlijkeverhaal.nl/img/deel.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="nl_NL">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="https://heteerlijkeverhaal.nl/cases.html">
+<link rel="canonical" href="https://heteerlijkeverhaal.nl/cases.html">
 </head>
 <body>
 <div style="background: #141210">
@@ -38,7 +54,7 @@ body:has(.mnu-cb:checked){overflow:hidden}
 <input type="checkbox" id="mnu" class="mnu-cb" hidden>
 <header class="kop">
 <div class="kop-in">
-<div style="flex: 1 1 200px"><a href="index.html" class="kop-logo" style="color: #f1ede7; text-decoration: none; font-weight: 400; font-size: 21px; letter-spacing: -0.01em">Het <span style="font-weight: 800">Eerlijke</span> Verhaal</a></div>
+<div style="flex: 1 1 200px"><a href="index.html" class="kop-logo" style="color: #f1ede7; text-decoration: none; font-weight: 400; font-size: 21px; letter-spacing: -0.01em">Het <span style="font-weight: 800">Eerlijke</span> Verhaal<span style="color: #e5583c">.</span></a></div>
 <nav class="nv" aria-label="Hoofdmenu">
 <a href="vacatures.html" style="color: #f1ede7">Vacatures</a>
 <a href="voor-bedrijven.html" style="color: #f1ede7">Voor bedrijven</a>
@@ -50,7 +66,7 @@ body:has(.mnu-cb:checked){overflow:hidden}
 </div>
 </header>
 <div class="mnu-scherm" role="dialog" aria-label="Menu">
-<div style="display: flex; align-items: center; justify-content: space-between; min-height: 44px"><a href="index.html" class="kop-logo" style="color: #f1ede7; text-decoration: none; font-weight: 400; font-size: 21px; letter-spacing: -0.01em">Het <span style="font-weight: 800">Eerlijke</span> Verhaal</a><label for="mnu" class="mnu-knop" style="display: inline-grid" aria-label="Menu sluiten"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></label></div>
+<div style="display: flex; align-items: center; justify-content: space-between; min-height: 44px"><a href="index.html" class="kop-logo" style="color: #f1ede7; text-decoration: none; font-weight: 400; font-size: 21px; letter-spacing: -0.01em">Het <span style="font-weight: 800">Eerlijke</span> Verhaal<span style="color: #e5583c">.</span></a><label for="mnu" class="mnu-knop" style="display: inline-grid" aria-label="Menu sluiten"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></label></div>
 <nav class="mnu-links" aria-label="Hoofdmenu">
 <a href="vacatures.html" style="color: #f1ede7">Vacatures<span aria-hidden="true" style="color: #e5583c">→</span></a>
 <a href="voor-bedrijven.html" style="color: #f1ede7">Voor bedrijven<span aria-hidden="true" style="color: #e5583c">→</span></a>
@@ -72,10 +88,11 @@ body:has(.mnu-cb:checked){overflow:hidden}
 <section aria-label="Hero" style="position: relative; width: 100%; min-height: 720px; aspect-ratio: 16 / 7; max-height: 820px; background: #e6e1d9; display: flex; flex-direction: column; padding-top: 76px; box-sizing: border-box">
 <div class="hero-foto" role="img" aria-label="Historische zwart-witfoto van jonge mannen aan draaibanken in een werkplaats" style="position: absolute; inset: 0"></div>
 <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(20, 18, 16, 0.85) 0%, rgba(20, 18, 16, 0.45) 14%, rgba(20, 18, 16, 0.22) 35%, rgba(20, 18, 16, 0.2) 100%)"></div>
+<div aria-hidden="true" style="position: absolute; inset: 0; background: radial-gradient(ellipse 62% 48% at 50% 52%, rgba(20, 18, 16, 0.45) 0%, rgba(20, 18, 16, 0.36) 55%, rgba(20, 18, 16, 0) 100%)"></div>
 
 
 <div style="position: relative; flex: 1; display: grid; place-items: center; padding: 24px">
-<h1 style="margin: 0; font-size: clamp(44px, 7vw, 92px); line-height: 1; letter-spacing: -0.04em; font-weight: 800; max-width: 1000px; text-align: center; color: #cf4318">Cases</h1>
+<h1 style="margin: 0; font-size: clamp(44px, 7vw, 92px); line-height: 1; letter-spacing: -0.04em; font-weight: 800; max-width: 1000px; text-align: center; color: #f1ede7">Cases</h1>
 </div>
 
 <p style="position: relative; margin: 0; padding: 0 24px 14px; font-size: 13px; color: #ffffff">Foto: Museums Victoria via Unsplash</p>
@@ -98,9 +115,9 @@ body:has(.mnu-cb:checked){overflow:hidden}
 <div style="flex: 999 1 560px; min-width: 0; max-width: 720px">
 <p style="margin: 0; font-size: 23px; line-height: 1.4"><b style="color: #cf4318">93 hires</b> in 12 maanden, over 6 disciplines. Gemiddelde time-to-hire: 1,5 maand.</p>
 <dl style="margin: 24px 0 0; display: grid; gap: 14px">
-<div><dt style="font-weight: 700">De vraag</dt><dd style="margin: 2px 0 0; color: #45403a">[Wat er nodig was en waarom het niet vanzelf ging]</dd></div>
-<div><dt style="font-weight: 700">De aanpak</dt><dd style="margin: 2px 0 0; color: #45403a">[Wat er anders werd gedaan, in 2 zinnen]</dd></div>
-<div><dt style="font-weight: 700">Wat beter kon</dt><dd style="margin: 2px 0 0; color: #45403a">[Eén ding dat achteraf anders had gemoeten]</dd></div>
+<div><dt style="font-weight: 700">De vraag</dt><dd style="margin: 2px 0 0; color: #45403a">Alle werving voor kantoorfuncties op 6 logistieke locaties in Nederland, met de volledige verantwoordelijkheid. Dat in een overgangsperiode naar een shared services center, en met als doel minder afhankelijk te worden van bureaus.</dd></div>
+<div><dt style="font-weight: 700">De aanpak</dt><dd style="margin: 2px 0 0; color: #45403a">Elke sollicitatie netjes en op tijd afhandelen, bovenop elk proces zitten en een duidelijke prioriteit per rol: wat eerst moest, ging eerst.</dd></div>
+<div><dt style="font-weight: 700">Wat beter kon</dt><dd style="margin: 2px 0 0; color: #45403a">Een vast, gestructureerd proces met een goed ATS erachter, zodat alles op één plek wordt bijgehouden. Precies daarom werkt Het <b>Eerlijke</b> Verhaal nu met een eigen systeem.</dd></div>
 </dl>
 </div>
 </section>
@@ -112,9 +129,9 @@ body:has(.mnu-cb:checked){overflow:hidden}
 <div style="flex: 999 1 560px; min-width: 0; max-width: 720px">
 <p style="margin: 0; font-size: 23px; line-height: 1.4"><b style="color: #cf4318">32 ondernemers</b> geplaatst bij deeptech-ventures.</p>
 <dl style="margin: 24px 0 0; display: grid; gap: 14px">
-<div><dt style="font-weight: 700">De vraag</dt><dd style="margin: 2px 0 0; color: #45403a">[Wat er nodig was en waarom het niet vanzelf ging]</dd></div>
-<div><dt style="font-weight: 700">De aanpak</dt><dd style="margin: 2px 0 0; color: #45403a">[Wat er anders werd gedaan, in 2 zinnen]</dd></div>
-<div><dt style="font-weight: 700">Wat beter kon</dt><dd style="margin: 2px 0 0; color: #45403a">[Eén ding dat achteraf anders had gemoeten]</dd></div>
+<div><dt style="font-weight: 700">De vraag</dt><dd style="margin: 2px 0 0; color: #45403a">Founders werven voor het deeptech-programma: ondernemers die samen met een technologie uit het programma een bedrijf willen opbouwen.</dd></div>
+<div><dt style="font-weight: 700">De aanpak</dt><dd style="margin: 2px 0 0; color: #45403a">Werven via warme netwerken, gerichte sourcing op LinkedIn en kennismakingsdagen waar kandidaten en programma elkaar konden leren kennen.</dd></div>
+<div><dt style="font-weight: 700">Wat beter kon</dt><dd style="margin: 2px 0 0; color: #45403a">Commerciële founders. Die waren lastiger te vinden, of er werd niet op de goede plekken gezocht. Bij dat profiel bleef het succes beperkt.</dd></div>
 </dl>
 </div>
 </section>
@@ -124,11 +141,11 @@ body:has(.mnu-cb:checked){overflow:hidden}
 <p style="margin: 8px 0 0; font-size: 16px; color: #5f5a52">Executive search · data en tech</p>
 </div>
 <div style="flex: 999 1 560px; min-width: 0; max-width: 720px">
-<p style="margin: 0; font-size: 23px; line-height: 1.4"><b style="color: #cf4318">[aantal] plaatsingen</b> van data- en techprofessionals, onder meer bij Versuri, Milence en Roamler.</p>
+<p style="margin: 0; font-size: 23px; line-height: 1.4"><b style="color: #cf4318">16 plaatsingen</b> van data- en techprofessionals, onder meer bij Versuri, Milence en Roamler.</p>
 <dl style="margin: 24px 0 0; display: grid; gap: 14px">
-<div><dt style="font-weight: 700">De vraag</dt><dd style="margin: 2px 0 0; color: #45403a">[Wat er nodig was en waarom het niet vanzelf ging]</dd></div>
-<div><dt style="font-weight: 700">De aanpak</dt><dd style="margin: 2px 0 0; color: #45403a">[Wat er anders werd gedaan, in 2 zinnen]</dd></div>
-<div><dt style="font-weight: 700">Wat beter kon</dt><dd style="margin: 2px 0 0; color: #45403a">[Eén ding dat achteraf anders had gemoeten]</dd></div>
+<div><dt style="font-weight: 700">De vraag</dt><dd style="margin: 2px 0 0; color: #45403a">Data-specialisten werven voor een breed scala aan bedrijven. Een lastige markt: veel vraag, weinig aanbod en vaak trage processen.</dd></div>
+<div><dt style="font-weight: 700">De aanpak</dt><dd style="margin: 2px 0 0; color: #45403a">Bovenop elk proces zitten, duidelijke deadlines afspreken en gerichte onderhandelingen voeren.</dd></div>
+<div><dt style="font-weight: 700">Wat beter kon</dt><dd style="margin: 2px 0 0; color: #45403a">De communicatie met klanten. Ze meer meenemen in het verhaal van de kandidaat en in wat er in de markt speelt.</dd></div>
 </dl>
 </div>
 </section>
@@ -138,11 +155,11 @@ body:has(.mnu-cb:checked){overflow:hidden}
 <p style="margin: 8px 0 0; font-size: 16px; color: #5f5a52">Interim · composites · Den Haag</p>
 </div>
 <div style="flex: 999 1 560px; min-width: 0; max-width: 720px">
-<p style="margin: 0; font-size: 23px; line-height: 1.4"><b style="color: #cf4318">[aantal] hires</b> in composites, met studenten via posters bij technische opleidingen en studieverenigingen rond Den Haag en Delft.</p>
+<p style="margin: 0; font-size: 23px; line-height: 1.4"><b style="color: #cf4318">Werving in composites</b>, onder meer met posters bij technische opleidingen en studieverenigingen rond Den Haag en Delft.</p>
 <dl style="margin: 24px 0 0; display: grid; gap: 14px">
-<div><dt style="font-weight: 700">De vraag</dt><dd style="margin: 2px 0 0; color: #45403a">[Wat er nodig was en waarom het niet vanzelf ging]</dd></div>
-<div><dt style="font-weight: 700">De aanpak</dt><dd style="margin: 2px 0 0; color: #45403a">[Wat er anders werd gedaan, in 2 zinnen]</dd></div>
-<div><dt style="font-weight: 700">Wat beter kon</dt><dd style="margin: 2px 0 0; color: #45403a">[Eén ding dat achteraf anders had gemoeten]</dd></div>
+<div><dt style="font-weight: 700">De vraag</dt><dd style="margin: 2px 0 0; color: #45403a">Het bestaande recruitmentteam ondersteunen. Door de snelle groei kwamen er meer rollen bij dan het team aankon.</dd></div>
+<div><dt style="font-weight: 700">De aanpak</dt><dd style="margin: 2px 0 0; color: #45403a">Gestructureerd werken met sollicitanten: duidelijke instructies, snel opvolgen en kandidaten meenemen in het verhaal.</dd></div>
+<div><dt style="font-weight: 700">Wat beter kon</dt><dd style="margin: 2px 0 0; color: #45403a">De samenwerking liep stroef. Daardoor kostte het werk meer tijd dan nodig, bleef de output achter en zijn de doelen niet gehaald. De opdracht is voortijdig gestopt: wat er verwacht werd, kon niet worden waargemaakt.</dd></div>
 </dl>
 </div>
 </section>
@@ -154,8 +171,8 @@ body:has(.mnu-cb:checked){overflow:hidden}
 <footer class="ft" style="font-family: 'Schibsted Grotesk', system-ui, sans-serif; background: #141210; color: #bdb6ab; font-size: 16px; line-height: 1.6">
 <div style="max-width: 1160px; margin: 0 auto; padding: 64px 24px 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 40px 48px">
 <div>
-<a href="index.html" style="color: #f1ede7; text-decoration: none; font-size: 22px; font-weight: 400; letter-spacing: -0.01em">Het <span style="font-weight: 800">Eerlijke</span> Verhaal</a>
-<p style="margin: 12px 0 0">Werving en selectie van hbo-technici voor mkb-maakbedrijven in Zuid-Nederland.</p>
+<a href="index.html" aria-label="Het Eerlijke Verhaal, naar de home" style="display: inline-block; color: #f1ede7; text-decoration: none; font-size: 40px; line-height: 0.95; letter-spacing: -0.03em"><span style="display: block; font-weight: 400">Het</span><span style="display: block; font-weight: 800">Eerlijke</span><span style="display: block; font-weight: 400">Verhaal<span style="color: #e5583c">.</span></span></a>
+<p style="margin: 22px 0 0">Werving en selectie van hbo-technici voor mkb-maakbedrijven in Zuid-Nederland.</p>
 <div style="display: flex; gap: 8px; margin-top: 18px"><a href="https://wa.me/31600000000" aria-label="Stuur een WhatsApp-bericht" style="display: inline-grid; place-items: center; width: 44px; height: 44px; border: 1px solid #3b3630; border-radius: 6px; color: #f1ede7; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.3 7.9L3 21l1.1-4.6A9 9 0 1 1 21 12z"></path></svg></a><a href="tel:+31600000000" aria-label="Bel" style="display: inline-grid; place-items: center; width: 44px; height: 44px; border: 1px solid #3b3630; border-radius: 6px; color: #f1ede7; text-decoration: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg></a><a href="mailto:info@heteerlijkeverhaal.nl" aria-label="Stuur een mail" style="display: inline-grid; place-items: center; width: 44px; height: 44px; border: 1px solid #3b3630; border-radius: 6px; color: #f1ede7; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg></a></div>
 </div>
 <nav aria-label="Pagina's onderaan">

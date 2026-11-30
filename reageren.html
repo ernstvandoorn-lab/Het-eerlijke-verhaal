@@ -3,50 +3,105 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Reageren op telefoon</title>
+<title>Reageren · Het Eerlijke Verhaal</title>
 <link rel="stylesheet" href="fonts/fonts.css">
 <style>
-body{margin:0;background:#141210}
+body{margin:0}
 a{color:#cf4318}a:hover{color:#141210}
 </style>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#141210">
+<meta name="description" content="Reageren op een vacature kost een minuut. Een appje is genoeg.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Het Eerlijke Verhaal">
+<meta property="og:title" content="Reageren · Het Eerlijke Verhaal">
+<meta property="og:description" content="Reageren op een vacature kost een minuut. Een appje is genoeg.">
+<meta property="og:image" content="https://heteerlijkeverhaal.nl/img/deel.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="nl_NL">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="https://heteerlijkeverhaal.nl/reageren.html">
+<link rel="canonical" href="https://heteerlijkeverhaal.nl/reageren.html">
 </head>
 <body>
 <div style="width: 100%; max-width: 480px; min-height: 100vh; margin: 0 auto; box-sizing: border-box; background: #faf8f5; font-family: 'Schibsted Grotesk', system-ui, sans-serif; color: #141210; font-size: 16px; line-height: 1.45; display: flex; flex-direction: column">
 <div style="padding: 12px 20px; border-bottom: 1px solid #e0dbd3; display: flex; align-items: center; gap: 8px">
 <a href="vacature-voorbeeld.html" aria-label="Terug" style="color: #141210; display: grid; place-items: center; width: 44px; height: 44px; margin-left: -12px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg></a>
-<span style="font-weight: 400; font-size: 17px">Het <span style="font-weight: 800">Eerlijke</span> Verhaal</span>
+<span style="font-weight: 400; font-size: 17px">Het <span style="font-weight: 800">Eerlijke</span> Verhaal<span style="color: #e5583c">.</span></span>
 </div>
 <form style="padding: 24px 20px 28px; display: flex; flex-direction: column; gap: 18px">
 <div>
 <h1 style="margin: 0; font-size: 30px; letter-spacing: -0.03em; line-height: 1.1">Reageren kost een minuut</h1>
-<p style="margin: 8px 0 0; color: #45403a; font-size: 15px">Op: Kwaliteitsengineer composites. Een appje is genoeg. Dit formulier mag ook, met alleen je naam en nummer. Binnen 1 werkdag heb je antwoord.</p>
+<p style="margin: 8px 0 0; color: #45403a; font-size: 15px">Op: Kwaliteitsengineer composites. Vul in wat je kwijt wilt, druk op de knop en WhatsApp opent met je bericht klaar. Binnen 1 werkdag heb je antwoord.</p>
 <div style="display: flex; gap: 12px; align-items: center; margin-top: 16px"><div role="img" aria-label="Fotoplek: headshot" style="width: 48px; height: 48px; border-radius: 50%; background: #e6e1d9; flex-shrink: 0; display: grid; place-items: center; font-size: 10px; color: #45403a">1:1</div><p style="margin: 0; font-size: 14px; color: #45403a">Je bericht komt direct bij de recruiter, niet bij een callcenter.</p></div>
 </div>
-<label style="display: grid; gap: 6px; font-weight: 600; font-size: 15px">Voornaam en achternaam<input type="text" style="min-height: 46px; padding: 0 12px; border: 1.5px solid #8f887d; border-radius: 6px; background: #ffffff; color: #141210; font: inherit"></label>
-<label style="display: grid; gap: 6px; font-weight: 600; font-size: 15px">Telefoonnummer<input type="tel" style="min-height: 46px; padding: 0 12px; border: 1.5px solid #8f887d; border-radius: 6px; background: #ffffff; color: #141210; font: inherit"></label>
-<label style="display: grid; gap: 6px; font-weight: 600; font-size: 15px">Link naar je LinkedIn-profiel <span style="font-weight: 400; color: #5f5a52">(optioneel)</span><input type="url" placeholder="linkedin.com/in/..." style="min-height: 46px; padding: 0 12px; border: 1.5px solid #8f887d; border-radius: 6px; background: #ffffff; color: #141210; font: inherit"><span style="font-weight: 400; font-size: 13px; color: #5f5a52">Of vertel hieronder kort wat je nu doet. Allebei mag ook leeg blijven.</span></label>
-<label style="display: grid; gap: 6px; font-weight: 600; font-size: 15px">Wat doe je nu? <span style="font-weight: 400; color: #5f5a52; margin-top: -4px">Optioneel, 2 zinnen is genoeg</span><textarea rows="3" style="padding: 10px 12px; border: 1.5px solid #8f887d; border-radius: 6px; background: #ffffff; color: #141210; font: inherit; resize: vertical"></textarea></label>
+<label style="display: grid; gap: 6px; font-weight: 600; font-size: 15px">Voornaam en achternaam<input type="text" name="naam" autocomplete="name" style="min-height: 46px; padding: 0 12px; border: 1.5px solid #8f887d; border-radius: 6px; background: #ffffff; color: #141210; font: inherit"></label>
+<label style="display: grid; gap: 6px; font-weight: 600; font-size: 15px">Link naar je LinkedIn-profiel <span style="font-weight: 400; color: #5f5a52">(optioneel)</span><input type="url" name="linkedin" placeholder="linkedin.com/in/..." style="min-height: 46px; padding: 0 12px; border: 1.5px solid #8f887d; border-radius: 6px; background: #ffffff; color: #141210; font: inherit"><span style="font-weight: 400; font-size: 13px; color: #5f5a52">Of vertel hieronder kort wat je nu doet. Allebei mag ook leeg blijven.</span></label>
+<label style="display: grid; gap: 6px; font-weight: 600; font-size: 15px">Wat doe je nu? <span style="font-weight: 400; color: #5f5a52; margin-top: -4px">Optioneel, 2 zinnen is genoeg</span><textarea name="nu" rows="3" style="padding: 10px 12px; border: 1.5px solid #8f887d; border-radius: 6px; background: #ffffff; color: #141210; font: inherit; resize: vertical"></textarea></label>
 <fieldset style="margin: 0; padding: 0; border: 0">
 <legend style="font-weight: 600; font-size: 15px; padding: 0; margin-bottom: 8px">Hoe wil je bereikt worden?</legend>
 <div style="display: flex; gap: 8px">
-<label style="flex: 1; min-height: 44px; display: flex; align-items: center; justify-content: center; gap: 6px; border: 1.5px solid #cf4318; background: #e5583c; color: #ffffff; border-radius: 6px; font-weight: 700; font-size: 15px"><input type="radio" name="kanaal" checked style="accent-color: #ffffff">WhatsApp</label>
-<label style="flex: 1; min-height: 44px; display: flex; align-items: center; justify-content: center; gap: 6px; border: 1.5px solid #8f887d; border-radius: 6px; font-weight: 600; font-size: 15px"><input type="radio" name="kanaal">Bellen</label>
-<label style="flex: 1; min-height: 44px; display: flex; align-items: center; justify-content: center; gap: 6px; border: 1.5px solid #8f887d; border-radius: 6px; font-weight: 600; font-size: 15px"><input type="radio" name="kanaal">Mail</label>
+<label style="flex: 1; min-height: 44px; display: flex; align-items: center; justify-content: center; gap: 6px; border: 1.5px solid #e5583c; background: #e5583c; color: #ffffff; border-radius: 6px; font-weight: 700; font-size: 15px"><input type="radio" name="kanaal" value="WhatsApp" checked style="accent-color: #ffffff">WhatsApp</label>
+<label style="flex: 1; min-height: 44px; display: flex; align-items: center; justify-content: center; gap: 6px; border: 1.5px solid #8f887d; border-radius: 6px; font-weight: 600; font-size: 15px"><input type="radio" name="kanaal" value="Bellen">Bellen</label>
+<label style="flex: 1; min-height: 44px; display: flex; align-items: center; justify-content: center; gap: 6px; border: 1.5px solid #8f887d; border-radius: 6px; font-weight: 600; font-size: 15px"><input type="radio" name="kanaal" value="Mail">Mail</label>
 </div>
 </fieldset>
+<label data-mailveld="" hidden style="display: grid; gap: 6px; font-weight: 600; font-size: 15px">Je mailadres<input type="email" name="mail" style="min-height: 46px; padding: 0 12px; border: 1.5px solid #8f887d; border-radius: 6px; background: #ffffff; color: #141210; font: inherit"></label>
 <fieldset style="margin: 0; padding: 0; border: 0">
 <legend style="font-weight: 600; font-size: 15px; padding: 0; margin-bottom: 8px">Mag je onder werktijd gebeld worden?</legend>
 <div style="display: flex; gap: 8px">
-<label style="flex: 1; min-height: 44px; display: flex; align-items: center; justify-content: center; gap: 6px; border: 1.5px solid #8f887d; border-radius: 6px; font-size: 15px"><input type="radio" name="werktijd">Ja</label>
-<label style="flex: 2; min-height: 44px; display: flex; align-items: center; justify-content: center; gap: 6px; border: 1.5px solid #cf4318; border-radius: 6px; font-size: 15px"><input type="radio" name="werktijd" checked style="accent-color: #cf4318">Nee, liever na 17:00</label>
+<label style="flex: 1; min-height: 44px; display: flex; align-items: center; justify-content: center; gap: 6px; border: 1.5px solid #8f887d; border-radius: 6px; font-size: 15px"><input type="radio" name="werktijd" value="ja">Ja</label>
+<label style="flex: 2; min-height: 44px; display: flex; align-items: center; justify-content: center; gap: 6px; border: 1.5px solid #e5583c; border-radius: 6px; font-size: 15px"><input type="radio" name="werktijd" value="nee" checked style="accent-color: #e5583c">Nee, liever na 17:00</label>
 </div>
 </fieldset>
-<label style="display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 0 14px; border: 1.5px dashed #5f5a52; border-radius: 6px; font-weight: 600; font-size: 15px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M6 10l6-6 6 6M4 20h16"></path></svg>Cv toevoegen <span style="font-weight: 400; color: #5f5a52">(hoeft niet)</span><input type="file" style="display: none"></label>
-<label style="display: flex; gap: 10px; align-items: flex-start; font-size: 14px; color: #45403a"><input type="checkbox" style="width: 20px; height: 20px; margin: 1px 0 0; accent-color: #cf4318; flex-shrink: 0">Bewaar mijn gegevens 1 jaar, voor andere vacatures. Zonder vinkje wordt alles 4 weken na deze procedure verwijderd.</label>
-<a href="verstuurd.html" style="min-height: 52px; border-radius: 6px; background: #e5583c; color: #ffffff; font-weight: 700; font-size: 17px; text-decoration: none; display: flex; align-items: center; justify-content: center">Verstuur</a>
-<a href="#" style="display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; border-radius: 6px; border: 1.5px solid #141210; color: #141210; text-decoration: none; font-weight: 700"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.3 7.9L3 21l1.1-4.6A9 9 0 1 1 21 12z"></path></svg>Of stuur een appje</a>
+<p style="margin: 0; font-size: 14px; color: #45403a">Cv sturen mag, als bijlage in WhatsApp na je bericht. Hoeft niet.</p>
+<label style="display: flex; gap: 10px; align-items: flex-start; font-size: 14px; color: #45403a"><input type="checkbox" name="bewaren" style="width: 20px; height: 20px; margin: 1px 0 0; accent-color: #e5583c; flex-shrink: 0">Bewaar mijn gegevens 1 jaar, voor andere vacatures. Zonder vinkje wordt alles 4 weken na deze procedure verwijderd.</label>
+<a href="verstuurd.html" data-verstuur="" style="min-height: 52px; border-radius: 6px; background: #e5583c; color: #ffffff; font-weight: 700; font-size: 17px; text-decoration: none; display: flex; align-items: center; justify-content: center; gap: 8px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.3 7.9L3 21l1.1-4.6A9 9 0 1 1 21 12z"></path></svg>Verstuur via WhatsApp</a>
+<p style="margin: -6px 0 0; font-size: 14px; color: #45403a; text-align: center">WhatsApp opent met je bericht klaar. Jij drukt daar op verzenden.</p>
+<a href="tel:+31600000000" style="display: flex; align-items: center; justify-content: center; min-height: 48px; border-radius: 6px; border: 1.5px solid #141210; color: #141210; text-decoration: none; font-weight: 700">Liever bellen? 06-[NUMMER]</a>
 <p style="margin: 0; font-size: 13px; color: #5f5a52">Wat er met je gegevens gebeurt, staat in de <a href="privacy.html">privacyverklaring</a>.</p>
 </form>
 </div>
+<script>
+function heReageren(){
+var WA='31600000000';
+var p=new URLSearchParams(location.search),id=p.get('id')||'';
+function q(s){return document.querySelector(s);}
+function qa(s){return [].slice.call(document.querySelectorAll(s));}
+var KAN={WhatsApp:'via WhatsApp',Bellen:'telefonisch',Mail:'per mail'};
+function titelVan(cb){if(!id){cb('');return;}fetch('vacatures.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(d){var v=(d.vacatures||[]).filter(function(x){return x.id===id;})[0];cb(v?v.titel:'');}).catch(function(){cb('');});}
+var terug=q('a[aria-label="Terug"]');if(terug)terug.href=id?'vacature.html?id='+encodeURIComponent(id):'vacatures.html';
+var form=q('form');
+if(form){
+ var intro=qa('form p').filter(function(x){return x.textContent.indexOf('Op: ')===0;})[0];
+ var titel='';
+ titelVan(function(t){titel=t;if(intro){intro.textContent=t?'Op: '+t+'. Vul in wat je kwijt wilt, druk op de knop en WhatsApp opent met je bericht klaar. Binnen 1 werkdag heb je antwoord.':'Geen vacature in gedachten? Vertel kort wie je bent en wat je zoekt. Past er iets, dan hoor je het. Binnen 1 werkdag heb je antwoord.';}});
+ function paint(name,activeBg){qa('input[name="'+name+'"]').forEach(function(r){var l=r.closest('label');if(!l)return;if(r.checked){l.style.borderColor='#e5583c';if(activeBg){l.style.background='#e5583c';l.style.color='#ffffff';l.style.fontWeight='700';r.style.accentColor='#ffffff';}else{r.style.accentColor='#e5583c';}}else{l.style.borderColor='#8f887d';l.style.background='transparent';l.style.color='#141210';l.style.fontWeight='600';}});}
+ var mailveld=q('[data-mailveld]');
+ function sync(){paint('kanaal',true);paint('werktijd',false);var k=(q('input[name="kanaal"]:checked')||{}).value;if(mailveld)mailveld.hidden=k!=='Mail';}
+ qa('input[type="radio"]').forEach(function(r){r.addEventListener('change',sync);});sync();
+ var knop=q('[data-verstuur]');
+ knop.addEventListener('click',function(e){e.preventDefault();
+  var f=function(n){var el=form.querySelector('[name="'+n+'"]');return el?el.value.trim():'';};
+  var kanaal=(q('input[name="kanaal"]:checked')||{}).value||'WhatsApp',werk=(q('input[name="werktijd"]:checked')||{}).value||'';
+  var bew=(form.querySelector('[name="bewaren"]')||{}).checked;
+  var r=[titel?'Hoi! Ik reageer op de vacature '+titel+'.':'Hoi! Ik wil graag in beeld komen voor passend werk.'];
+  if(f('naam'))r.push('Naam: '+f('naam'));
+  if(f('linkedin'))r.push('LinkedIn: '+f('linkedin'));
+  if(f('nu'))r.push('Wat ik nu doe: '+f('nu'));
+  r.push('Bereik me liefst '+KAN[kanaal]+(kanaal==='Mail'&&f('mail')?': '+f('mail'):''));
+  if(werk)r.push(werk==='ja'?'Bellen onder werktijd mag.':'Liever niet bellen onder werktijd, na 17:00 kan.');
+  r.push(bew?'Mijn gegevens mogen 1 jaar bewaard blijven.':'Mijn gegevens mogen na de procedure weg.');
+  window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(r.join('\n')),'_blank');
+  var qs=new URLSearchParams({id:id,kanaal:kanaal,werktijd:werk});location.href='verstuurd.html?'+qs.toString();});
+}
+var sam=q('[data-samenvatting]');
+if(sam){titelVan(function(t){var k=p.get('kanaal')||'WhatsApp',w=p.get('werktijd');sam.textContent=(t?'Op: '+t+'. ':'')+'Je hoort het '+(KAN[k]||'via WhatsApp')+', zoals je hebt gekozen.'+(w==='nee'?' Niet onder werktijd.':'');});}
+}
+heReageren();
+</script>
 </body>
 </html>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vacature-overzicht</title>
+<title>Vacatures · Het Eerlijke Verhaal</title>
 <link rel="stylesheet" href="fonts/fonts.css">
 <style>
 body{margin:0;background:#141210}
@@ -21,7 +21,6 @@ a{color:#cf4318}a:hover{color:#141210}
 .mnu-knop{display:none;place-items:center;width:44px;height:44px;color:#f1ede7;cursor:pointer}
 @keyframes kopvast{to{background:rgba(20,18,16,.5);backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(241,237,231,.08)}}
 @keyframes kopklein{to{padding-top:8px;padding-bottom:8px}}
-@supports (animation-timeline: scroll()){.kop{position:fixed;animation:kopvast linear both;animation-timeline:scroll(root);animation-range:420px 520px}.kop-in{animation:kopklein linear both;animation-timeline:scroll(root);animation-range:420px 520px}}
 .mnu-scherm{position:fixed;inset:0;z-index:30;background:#141210;display:flex;flex-direction:column;padding:16px 24px 28px;transform:translateY(-100%);visibility:hidden;transition:transform .35s ease,visibility 0s .35s}
 .mnu-cb:checked ~ .mnu-scherm{transform:none;visibility:visible;transition:transform .35s ease}
 body:has(.mnu-cb:checked){overflow:hidden}
@@ -30,8 +29,25 @@ body:has(.mnu-cb:checked){overflow:hidden}
 @media (max-width: 860px){.nv,.kop-extra{display:none!important}.mnu-knop{display:inline-grid}.kop-in{padding:12px 16px}.kop-logo{font-size:19px!important}.kop-in>div{flex:0 0 auto!important}.kop-in{justify-content:space-between}}
 .mnu-links a[aria-current="page"]{color:#e5583c!important}
 @media (hover: hover){.nv a,.kop-in a[aria-label]{opacity:.5;transition:opacity .2s ease,transform .2s ease}.nv a:hover,.nv a:focus-visible,.nv a[aria-current="page"],.kop-in a[aria-label]:hover,.kop-in a[aria-label]:focus-visible{opacity:1}.nv a:hover,.nv a:focus-visible{transform:scale(1.08)}.kop-in a[aria-label]:hover,.kop-in a[aria-label]:focus-visible{transform:scale(1.15)}}
+@supports (animation-timeline: scroll()){.kop{position:fixed;animation:kopvast linear both;animation-timeline:scroll(root);animation-range:420px 520px}.kop-in{animation:kopklein linear both;animation-timeline:scroll(root);animation-range:420px 520px}}
 </style>
 <style>[data-klaar-wacht]:not([data-klaar]){visibility:hidden}</style>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#141210">
+<meta name="description" content="Open vacatures voor hbo-technici in Zuid-Nederland, met salaris, vakantiedagen en de nadelen erbij.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Het Eerlijke Verhaal">
+<meta property="og:title" content="Vacatures · Het Eerlijke Verhaal">
+<meta property="og:description" content="Open vacatures voor hbo-technici in Zuid-Nederland, met salaris, vakantiedagen en de nadelen erbij.">
+<meta property="og:image" content="https://heteerlijkeverhaal.nl/img/deel.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="nl_NL">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="https://heteerlijkeverhaal.nl/vacatures.html">
+<link rel="canonical" href="https://heteerlijkeverhaal.nl/vacatures.html">
 </head>
 <body>
 <div style="background: #141210">
@@ -39,7 +55,7 @@ body:has(.mnu-cb:checked){overflow:hidden}
 <input type="checkbox" id="mnu" class="mnu-cb" hidden="">
 <header class="kop">
 <div class="kop-in">
-<div style="flex: 1 1 200px"><a href="index.html" class="kop-logo" style="color: #f1ede7; text-decoration: none; font-weight: 400; font-size: 21px; letter-spacing: -0.01em">Het <span style="font-weight: 800">Eerlijke</span> Verhaal</a></div>
+<div style="flex: 1 1 200px"><a href="index.html" class="kop-logo" style="color: #f1ede7; text-decoration: none; font-weight: 400; font-size: 21px; letter-spacing: -0.01em">Het <span style="font-weight: 800">Eerlijke</span> Verhaal<span style="color: #e5583c">.</span></a></div>
 <nav class="nv" aria-label="Hoofdmenu">
 <a href="vacatures.html" aria-current="page" style="color: #f1ede7">Vacatures</a>
 <a href="voor-bedrijven.html" style="color: #f1ede7">Voor bedrijven</a>
@@ -51,7 +67,7 @@ body:has(.mnu-cb:checked){overflow:hidden}
 </div>
 </header>
 <div class="mnu-scherm" role="dialog" aria-label="Menu">
-<div style="display: flex; align-items: center; justify-content: space-between; min-height: 44px"><a href="index.html" class="kop-logo" style="color: #f1ede7; text-decoration: none; font-weight: 400; font-size: 21px; letter-spacing: -0.01em">Het <span style="font-weight: 800">Eerlijke</span> Verhaal</a><label for="mnu" class="mnu-knop" style="display: inline-grid" aria-label="Menu sluiten"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></label></div>
+<div style="display: flex; align-items: center; justify-content: space-between; min-height: 44px"><a href="index.html" class="kop-logo" style="color: #f1ede7; text-decoration: none; font-weight: 400; font-size: 21px; letter-spacing: -0.01em">Het <span style="font-weight: 800">Eerlijke</span> Verhaal<span style="color: #e5583c">.</span></a><label for="mnu" class="mnu-knop" style="display: inline-grid" aria-label="Menu sluiten"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></label></div>
 <nav class="mnu-links" aria-label="Hoofdmenu">
 <a href="vacatures.html" aria-current="page" style="color: #f1ede7">Vacatures<span aria-hidden="true" style="color: #e5583c">→</span></a>
 <a href="voor-bedrijven.html" style="color: #f1ede7">Voor bedrijven<span aria-hidden="true" style="color: #e5583c">→</span></a>
@@ -73,10 +89,11 @@ body:has(.mnu-cb:checked){overflow:hidden}
 <section aria-label="Hero" style="position: relative; width: 100%; min-height: 720px; aspect-ratio: 16 / 7; max-height: 820px; background: #e6e1d9; display: flex; flex-direction: column; padding-top: 76px; box-sizing: border-box">
 <div class="hero-foto" role="img" aria-label="Medewerker loopt door een productiehal met houtbewerkingsmachines" style="position: absolute; inset: 0"></div>
 <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(20, 18, 16, 0.85) 0%, rgba(20, 18, 16, 0.45) 14%, rgba(20, 18, 16, 0.22) 35%, rgba(20, 18, 16, 0.2) 100%)"></div>
+<div aria-hidden="true" style="position: absolute; inset: 0; background: radial-gradient(ellipse 62% 48% at 50% 52%, rgba(20, 18, 16, 0.45) 0%, rgba(20, 18, 16, 0.36) 55%, rgba(20, 18, 16, 0) 100%)"></div>
 
 
 <div style="position: relative; flex: 1; display: grid; place-items: center; padding: 24px">
-<h1 style="margin: 0; font-size: clamp(44px, 7vw, 92px); line-height: 1; letter-spacing: -0.04em; font-weight: 800; max-width: 1000px; text-align: center; color: #cf4318">Vacatures</h1>
+<h1 style="margin: 0; font-size: clamp(44px, 7vw, 92px); line-height: 1; letter-spacing: -0.04em; font-weight: 800; max-width: 1000px; text-align: center; color: #f1ede7">Vacatures</h1>
 </div>
 
 <p style="position: relative; margin: 0; padding: 0 24px 14px; font-size: 13px; color: #ffffff">Foto: PJ Wallace via Unsplash</p>
@@ -139,8 +156,8 @@ body:has(.mnu-cb:checked){overflow:hidden}
 <footer class="ft" style="font-family: 'Schibsted Grotesk', system-ui, sans-serif; background: #141210; color: #bdb6ab; font-size: 16px; line-height: 1.6">
 <div style="max-width: 1160px; margin: 0 auto; padding: 64px 24px 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 40px 48px">
 <div>
-<a href="index.html" style="color: #f1ede7; text-decoration: none; font-size: 22px; font-weight: 400; letter-spacing: -0.01em">Het <span style="font-weight: 800">Eerlijke</span> Verhaal</a>
-<p style="margin: 12px 0 0">Werving en selectie van hbo-technici voor mkb-maakbedrijven in Zuid-Nederland.</p>
+<a href="index.html" aria-label="Het Eerlijke Verhaal, naar de home" style="display: inline-block; color: #f1ede7; text-decoration: none; font-size: 40px; line-height: 0.95; letter-spacing: -0.03em"><span style="display: block; font-weight: 400">Het</span><span style="display: block; font-weight: 800">Eerlijke</span><span style="display: block; font-weight: 400">Verhaal<span style="color: #e5583c">.</span></span></a>
+<p style="margin: 22px 0 0">Werving en selectie van hbo-technici voor mkb-maakbedrijven in Zuid-Nederland.</p>
 <div style="display: flex; gap: 8px; margin-top: 18px"><a href="https://wa.me/31600000000" aria-label="Stuur een WhatsApp-bericht" style="display: inline-grid; place-items: center; width: 44px; height: 44px; border: 1px solid #3b3630; border-radius: 6px; color: #f1ede7; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.3 7.9L3 21l1.1-4.6A9 9 0 1 1 21 12z"></path></svg></a><a href="tel:+31600000000" aria-label="Bel" style="display: inline-grid; place-items: center; width: 44px; height: 44px; border: 1px solid #3b3630; border-radius: 6px; color: #f1ede7; text-decoration: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg></a><a href="mailto:info@heteerlijkeverhaal.nl" aria-label="Stuur een mail" style="display: inline-grid; place-items: center; width: 44px; height: 44px; border: 1px solid #3b3630; border-radius: 6px; color: #f1ede7; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg></a></div>
 </div>
 <nav aria-label="Pagina's onderaan">
@@ -211,6 +228,27 @@ if(car){var sec=car.closest('section');
    car.appendChild(a);});}
  car.setAttribute('data-klaar','');}
 
+/* lopende band */
+var band=q('[data-vacband]');
+if(band){
+ var tplA=band.querySelector('a.bitem'),sep=tplA?tplA.nextElementSibling:null;
+ function kort(x){return x.salaris_min?'€ '+Math.round(x.salaris_min/1000)+(x.salaris_max&&x.salaris_max!==x.salaris_min?'–'+Math.round(x.salaris_max/1000):'')+'k':'';}
+ function bouwItem(x,hid){var a=document.createElement('a');a.className='bitem';a.setAttribute('style',tplA.getAttribute('style'));a.href=link(x);if(hid){a.setAttribute('aria-hidden','true');a.setAttribute('tabindex','-1');}
+  var b=document.createElement('b');b.style.color='#f1ede7';b.textContent=x.titel+(x.plaats?', '+x.plaats:'');a.appendChild(b);
+  function dot(){var d=document.createElement('span');d.setAttribute('aria-hidden','true');d.style.color='#8f887d';d.textContent='·';a.appendChild(d);}
+  function stuk(teken,t){dot();var s=document.createElement('span');if(teken){var k=document.createElement('span');k.style.color='#e5583c';k.style.fontWeight='700';k.textContent=teken;s.appendChild(k);s.appendChild(document.createTextNode(' '+t));}else s.textContent=t;a.appendChild(s);}
+  if(kort(x))stuk('',kort(x));if(x.vakantiedagen)stuk('',x.vakantiedagen+' dagen');if(x.voordeel_kort)stuk('+',x.voordeel_kort);if(x.nadeel_kort)stuk('−',x.nadeel_kort);
+  return a;}
+ if(all.length&&tplA){
+  var set=document.createElement('span');set.style.display='inline-flex';set.style.alignItems='baseline';
+  band.innerHTML='';band.appendChild(set);
+  function vul(hid,doel){all.forEach(function(x){doel.appendChild(bouwItem(x,hid));if(sep)doel.appendChild(sep.cloneNode(true));});}
+  vul(false,set);var n=0;while(set.scrollWidth<window.innerWidth+200&&n<8){vul(true,set);n++;}
+  var kopie=set.cloneNode(true);kopie.setAttribute('aria-hidden','true');[].slice.call(kopie.querySelectorAll('a')).forEach(function(a){a.setAttribute('aria-hidden','true');a.setAttribute('tabindex','-1');});band.appendChild(kopie);
+  band.style.animationDuration=Math.max(20,Math.round(set.scrollWidth/50))+'s';
+ }else if(!all.length){var res=q('[data-bandreserve]');if(res){var inner=document.createElement('span');inner.style.display='inline-flex';inner.innerHTML=res.innerHTML;band.innerHTML='';band.appendChild(inner);var k2=inner.cloneNode(true);k2.setAttribute('aria-hidden','true');band.appendChild(k2);}}
+}
+
 /* lijst */
 var ul=q('[data-v="lijst"]');
 if(ul){var tli=ul.querySelector('li').cloneNode(true);
@@ -257,6 +295,7 @@ if(titel){var id=new URLSearchParams(location.search).get('id');var v=all.filter
  if(!v.voorbeeld){var ld={'@context':'https://schema.org','@type':'JobPosting',title:v.titel,description:[v.situatie].concat(v.bezigheden||[],v.terug||[],v.eerlijk||[]).filter(Boolean).join('\n'),datePosted:v.online_sinds,employmentType:'FULL_TIME',hiringOrganization:{'@type':'Organization',name:v.bedrijf||'Het Eerlijke Verhaal'},jobLocation:{'@type':'Place',address:{'@type':'PostalAddress',addressLocality:v.plaats,addressCountry:'NL'}}};
   if(v.salaris_min)ld.baseSalary={'@type':'MonetaryAmount',currency:'EUR',value:{'@type':'QuantitativeValue',minValue:v.salaris_min,maxValue:v.salaris_max||v.salaris_min,unitText:'YEAR'}};
   var sc=document.createElement('script');sc.type='application/ld+json';sc.textContent=JSON.stringify(ld);document.head.appendChild(sc);}
+ qa('a[href="reageren.html"]').forEach(function(a){a.href='reageren.html?id='+encodeURIComponent(v.id);});
  qa('[data-klaar-wacht]').forEach(function(e){e.setAttribute('data-klaar','');});}
 });}
 heVacatures();
