@@ -1,10 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://heteerlijkeverhaal.nl/</loc></url>
-  <url><loc>https://heteerlijkeverhaal.nl/vacatures.html</loc></url>
-  <url><loc>https://heteerlijkeverhaal.nl/voor-bedrijven.html</loc></url>
-  <url><loc>https://heteerlijkeverhaal.nl/voor-kandidaten.html</loc></url>
-  <url><loc>https://heteerlijkeverhaal.nl/cases.html</loc></url>
-  <url><loc>https://heteerlijkeverhaal.nl/over.html</loc></url>
-  <url><loc>https://heteerlijkeverhaal.nl/privacy.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://heteerlijkeverhaal.com/</loc><xhtml:link rel="alternate" hreflang="nl" href="https://heteerlijkeverhaal.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://heteerlijkeverhaal.com/en/"/></url>
+  <url><loc>https://heteerlijkeverhaal.com/en/</loc><xhtml:link rel="alternate" hreflang="nl" href="https://heteerlijkeverhaal.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://heteerlijkeverhaal.com/en/"/></url>
+  <url><loc>https://heteerlijkeverhaal.com/vacatures.html</loc><xhtml:link rel="alternate" hreflang="nl" href="https://heteerlijkeverhaal.com/vacatures.html"/><xhtml:link rel="alternate" hreflang="en" href="https://heteerlijkeverhaal.com/en/vacatures.html"/></url>
+  <url><loc>https://heteerlijkeverhaal.com/en/vacatures.html</loc><xhtml:link rel="alternate" hreflang="nl" href="https://heteerlijkeverhaal.com/vacatures.html"/><xhtml:link rel="alternate" hreflang="en" href="https://heteerlijkeverhaal.com/en/vacatures.html"/></url>
+  <url><loc>https://heteerlijkeverhaal.com/voor-bedrijven.html</loc><xhtml:link rel="alternate" hreflang="nl" href="https://heteerlijkeverhaal.com/voor-bedrijven.html"/><xhtml:link rel="alternate" hreflang="en" href="https://heteerlijkeverhaal.com/en/voor-bedrijven.html"/></url>
+  <url><loc>https://heteerlijkeverhaal.com/en/voor-bedrijven.html</loc><xhtml:link rel="alternate" hreflang="nl" href="https://heteerlijkeverhaal.com/voor-bedrijven.html"/><xhtml:link rel="alternate" hreflang="en" href="https://heteerlijkeverhaal.com/en/voor-bedrijven.html"/></url>
+  <url><loc>https://heteerlijkeverhaal.com/voor-kandidaten.html</loc><xhtml:link rel="alternate" hreflang="nl" href="https://heteerlijkeverhaal.com/voor-kandidaten.html"/><xhtml:link rel="alternate" hreflang="en" href="https://heteerlijkeverhaal.com/en/voor-kandidaten.html"/></url>
+  <url><loc>https://heteerlijkeverhaal.com/en/voor-kandidaten.html</loc><xhtml:link rel="alternate" hreflang="nl" href="https://heteerlijkeverhaal.com/voor-kandidaten.html"/><xhtml:link rel="alternate" hreflang="en" href="https://heteerlijkeverhaal.com/en/voor-kandidaten.html"/></url>
+  <url><loc>https://heteerlijkeverhaal.com/cases.html</loc><xhtml:link rel="alternate" hreflang="nl" href="https://heteerlijkeverhaal.com/cases.html"/><xhtml:link rel="alternate" hreflang="en" href="https://heteerlijkeverhaal.com/en/cases.html"/></url>
+  <url><loc>https://heteerlijkeverhaal.com/en/cases.html</loc><xhtml:link rel="alternate" hreflang="nl" href="https://heteerlijkeverhaal.com/cases.html"/><xhtml:link rel="alternate" hreflang="en" href="https://heteerlijkeverhaal.com/en/cases.html"/></url>
+  <url><loc>https://heteerlijkeverhaal.com/over.html</loc><xhtml:link rel="alternate" hreflang="nl" href="https://heteerlijkeverhaal.com/over.html"/><xhtml:link rel="alternate" hreflang="en" href="https://heteerlijkeverhaal.com/en/over.html"/></url>
+  <url><loc>https://heteerlijkeverhaal.com/en/over.html</loc><xhtml:link rel="alternate" hreflang="nl" href="https://heteerlijkeverhaal.com/over.html"/><xhtml:link rel="alternate" hreflang="en" href="https://heteerlijkeverhaal.com/en/over.html"/></url>
+  <url><loc>https://heteerlijkeverhaal.com/privacy.html</loc><xhtml:link rel="alternate" hreflang="nl" href="https://heteerlijkeverhaal.com/privacy.html"/><xhtml:link rel="alternate" hreflang="en" href="https://heteerlijkeverhaal.com/en/privacy.html"/></url>
+  <url><loc>https://heteerlijkeverhaal.com/en/privacy.html</loc><xhtml:link rel="alternate" hreflang="nl" href="https://heteerlijkeverhaal.com/privacy.html"/><xhtml:link rel="alternate" hreflang="en" href="https://heteerlijkeverhaal.com/en/privacy.html"/></url>
 </urlset>

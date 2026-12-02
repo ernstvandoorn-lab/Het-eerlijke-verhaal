@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' ; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="same-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For candidates · Het Eerlijke Verhaal</title>
+<link rel="stylesheet" href="../fonts/fonts.css">
+<style>
+body{margin:0;background:#141210}
+a{color:#cf4318}a:hover{color:#141210}
+.hero-foto{background:#e6e1d9 url(../img/kandidaten-engineer.jpg) center 35%/cover no-repeat}
+.ft a:hover{color:#e5583c!important}
+
+.kop{position:absolute;top:0;left:0;right:0;z-index:20}
+.kop-in{max-width:1160px;margin:0 auto;padding:16px 24px;display:flex;align-items:center;gap:12px 32px}
+.nv{display:flex;justify-content:center;gap:4px 32px;font-weight:800;font-size:16px}
+.nv a{position:relative;padding:6px 0;text-decoration:none}
+.nv a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:#e5583c;transform:scaleX(0);transform-origin:left;transition:transform .25s ease}
+.nv a:hover::after,.nv a:focus-visible::after,.nv a[aria-current="page"]::after,.nv a.demo-hover::after{transform:scaleX(1)}
+.kop-logo{white-space:nowrap}
+.mnu-knop{display:none;place-items:center;width:44px;height:44px;color:#f1ede7;cursor:pointer}
+@keyframes kopvast{to{background:rgba(20,18,16,.5);backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(241,237,231,.08)}}
+@keyframes kopklein{to{padding-top:8px;padding-bottom:8px}}
+.mnu-scherm{position:fixed;inset:0;z-index:30;background:#141210;display:flex;flex-direction:column;padding:16px 24px 28px;transform:translateY(-100%);visibility:hidden;transition:transform .35s ease,visibility 0s .35s}
+.mnu-cb:checked ~ .mnu-scherm{transform:none;visibility:visible;transition:transform .35s ease}
+body:has(.mnu-cb:checked){overflow:hidden}
+.mnu-links{display:flex;flex-direction:column;margin-top:40px}
+.mnu-links a{display:flex;justify-content:space-between;align-items:baseline;padding:14px 0;border-bottom:1px solid rgba(241,237,231,.12);font-weight:800;font-size:32px;letter-spacing:-0.02em;line-height:1.2;text-decoration:none}
+@media (max-width: 860px){.nv,.kop-extra{display:none!important}.mnu-knop{display:inline-grid}.kop-in{padding:12px 16px}.kop-logo{font-size:19px!important}.kop-in>div{flex:0 0 auto!important}.kop-in{justify-content:space-between}}
+.mnu-links a[aria-current="page"]{color:#e5583c!important}
+@media (hover: hover){.nv a,.kop-in a[aria-label]{opacity:.5;transition:opacity .2s ease,transform .2s ease}.nv a:hover,.nv a:focus-visible,.nv a[aria-current="page"],.kop-in a[aria-label]:hover,.kop-in a[aria-label]:focus-visible{opacity:1}.nv a:hover,.nv a:focus-visible{transform:scale(1.08)}.kop-in a[aria-label]:hover,.kop-in a[aria-label]:focus-visible{transform:scale(1.15)}}
+.faq summary{list-style:none}.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";float:right;margin-left:16px;color:#cf4318}.faq details[open] summary::after{content:"\2212"}
+@supports (animation-timeline: scroll()){.kop{position:fixed;animation:kopvast linear both;animation-timeline:scroll(root);animation-range:420px 520px}.kop-in{animation:kopklein linear both;animation-timeline:scroll(root);animation-range:420px 520px}}
+</style>
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="theme-color" content="#141210">
+<meta name="description" content="An engineer in the southern Netherlands? A message is enough. You hear salary and downsides up front, and every week where things stand.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Het Eerlijke Verhaal">
+<meta property="og:title" content="For candidates · Het Eerlijke Verhaal">
+<meta property="og:description" content="An engineer in the southern Netherlands? A message is enough. You hear salary and downsides up front, and every week where things stand.">
+<meta property="og:image" content="https://heteerlijkeverhaal.com/img/deel.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="https://heteerlijkeverhaal.com/en/voor-kandidaten.html">
+<link rel="canonical" href="https://heteerlijkeverhaal.com/en/voor-kandidaten.html">
+<link rel="alternate" hreflang="nl" href="https://heteerlijkeverhaal.com/voor-kandidaten.html">
+<link rel="alternate" hreflang="en" href="https://heteerlijkeverhaal.com/en/voor-kandidaten.html">
+<link rel="alternate" hreflang="x-default" href="https://heteerlijkeverhaal.com/voor-kandidaten.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need to send a CV?", "acceptedAnswer": {"@type": "Answer", "text": "No. A message is enough. A CV or LinkedIn profile is welcome, but not required."}}, {"@type": "Question", "name": "Does it cost me anything?", "acceptedAnswer": {"@type": "Answer", "text": "No. The company pays a fixed fee per placement. It doesn't come out of your salary."}}, {"@type": "Question", "name": "Will my profile be sent to companies without asking?", "acceptedAnswer": {"@type": "Answer", "text": "No. Your profile only goes to a company once you've read and approved it, per company. Without a photo and without your contact details."}}, {"@type": "Question", "name": "How soon will I hear something?", "acceptedAnswer": {"@type": "Answer", "text": "You get a reply to your message within 1 working day. After that, each stage has a fixed maximum for how long it can go quiet, even when there's no news."}}, {"@type": "Question", "name": "Will I be called at work?", "acceptedAnswer": {"@type": "Answer", "text": "No. You choose the channel, WhatsApp, phone or email, and when you're available."}}, {"@type": "Question", "name": "What happens to my data?", "acceptedAnswer": {"@type": "Answer", "text": "It's deleted 4 weeks after the process ends, or after 1 year if you say it can be kept. More in the privacy notice."}}]}</script>
+</head>
+<body>
+<div style="background: #141210">
+<div style="font-family: 'Schibsted Grotesk', system-ui, sans-serif; color: #141210; background: #faf8f5; font-size: 19px; line-height: 1.6; overflow-x: clip">
+<input type="checkbox" id="mnu" class="mnu-cb" hidden>
+<header class="kop">
+<div class="kop-in">
+<div style="flex: 1 1 200px"><a href="index.html" class="kop-logo" style="color: #f1ede7; text-decoration: none; font-weight: 400; font-size: 21px; letter-spacing: -0.01em">Het <span style="font-weight: 800">Eerlijke</span> Verhaal<span style="color: #e5583c">.</span></a></div>
+<nav class="nv" aria-label="Main menu">
+<a href="vacatures.html" style="color: #f1ede7">Vacancies</a>
+<a href="voor-bedrijven.html" style="color: #f1ede7">For employers</a>
+<a href="voor-kandidaten.html" aria-current="page" style="color: #f1ede7">For candidates</a>
+<a href="cases.html" style="color: #f1ede7">Case studies</a>
+<a href="over.html" style="color: #f1ede7">About</a>
+</nav>
+<div style="flex: 1 1 200px; display: flex; justify-content: flex-end; align-items: center; gap: 8px"><a href="../voor-kandidaten.html" data-taal="" hreflang="nl" lang="nl" aria-label="Nederlands" style="display: inline-grid; place-items: center; width: 44px; height: 44px; text-decoration: none"><span style="display: block; border-radius: 3px; overflow: hidden; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.3)"><svg width="22" height="15" viewBox="0 0 9 6" aria-hidden="true" style="display: block"><rect width="9" height="2" fill="#ae1c28"/><rect y="2" width="9" height="2" fill="#ffffff"/><rect y="4" width="9" height="2" fill="#21468b"/></svg></span></a><a href="https://wa.me/31600000000" aria-label="Send a WhatsApp message" style="display: inline-grid; place-items: center; width: 44px; height: 44px; color: #ffffff; text-decoration: none"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.3 7.9L3 21l1.1-4.6A9 9 0 1 1 21 12z"></path></svg></a><a class="kop-extra" href="tel:+31600000000" aria-label="Call" style="display: inline-grid; place-items: center; width: 44px; height: 44px; color: #ffffff; text-decoration: none"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg></a><a class="kop-extra" href="mailto:info@heteerlijkeverhaal.com" aria-label="Send an email" style="display: inline-grid; place-items: center; width: 44px; height: 44px; color: #ffffff; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg></a><label for="mnu" class="mnu-knop" aria-label="Open menu"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></label></div>
+</div>
+</header>
+<div class="mnu-scherm" role="dialog" aria-label="Menu">
+<div style="display: flex; align-items: center; justify-content: space-between; min-height: 44px"><a href="index.html" class="kop-logo" style="color: #f1ede7; text-decoration: none; font-weight: 400; font-size: 21px; letter-spacing: -0.01em">Het <span style="font-weight: 800">Eerlijke</span> Verhaal<span style="color: #e5583c">.</span></a><label for="mnu" class="mnu-knop" style="display: inline-grid" aria-label="Close menu"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></label></div>
+<nav class="mnu-links" aria-label="Main menu">
+<a href="vacatures.html" style="color: #f1ede7">Vacancies<span aria-hidden="true" style="color: #e5583c">→</span></a>
+<a href="voor-bedrijven.html" style="color: #f1ede7">For employers<span aria-hidden="true" style="color: #e5583c">→</span></a>
+<a href="voor-kandidaten.html" aria-current="page" style="color: #f1ede7">For candidates<span aria-hidden="true" style="color: #e5583c">→</span></a>
+<a href="cases.html" style="color: #f1ede7">Case studies<span aria-hidden="true" style="color: #e5583c">→</span></a>
+<a href="over.html" style="color: #f1ede7">About<span aria-hidden="true" style="color: #e5583c">→</span></a>
+</nav>
+<div style="margin-top: auto">
+<p style="margin: 0 0 12px; color: #a39b8f; font-size: 15px">Not sure? A quick message is enough. Weekdays 09:00–17:00.</p>
+<div style="display: flex; gap: 10px">
+<a href="https://wa.me/31600000000" style="flex: 1; text-align: center; padding: 14px 12px; white-space: nowrap; font-size: 17px; background: #e5583c; color: #ffffff; font-weight: 700; text-decoration: none">Send a message</a>
+<a href="tel:+31600000000" style="flex: 1; text-align: center; padding: 13px 12px; white-space: nowrap; font-size: 17px; border: 1px solid rgba(241, 237, 231, 0.4); color: #f1ede7; font-weight: 700; text-decoration: none">Call</a>
+</div>
+</div>
+</div>
+
+
+
+<section aria-label="Hero" style="position: relative; width: 100%; min-height: 720px; aspect-ratio: 16 / 7; max-height: 820px; background: #e6e1d9; display: flex; flex-direction: column; padding-top: 76px; box-sizing: border-box">
+<div class="hero-foto" role="img" aria-label="Engineer working at two screens in an office" style="position: absolute; inset: 0"></div>
+<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(20, 18, 16, 0.85) 0%, rgba(20, 18, 16, 0.45) 14%, rgba(20, 18, 16, 0.22) 35%, rgba(20, 18, 16, 0.2) 100%)"></div>
+<div aria-hidden="true" style="position: absolute; inset: 0; background: radial-gradient(ellipse 62% 48% at 50% 52%, rgba(20, 18, 16, 0.45) 0%, rgba(20, 18, 16, 0.36) 55%, rgba(20, 18, 16, 0) 100%)"></div>
+
+
+<div style="position: relative; flex: 1; display: grid; place-items: center; padding: 24px">
+<h1 style="margin: 0; font-size: clamp(44px, 7vw, 92px); line-height: 1; letter-spacing: -0.04em; font-weight: 800; max-width: 1000px; text-align: center; color: #f1ede7">You know what you're getting into</h1>
+</div>
+
+<p style="position: relative; margin: 0; padding: 0 24px 14px; font-size: 13px; color: #ffffff">Photo: ThisisEngineering via Unsplash</p>
+</section>
+
+<main style="max-width: 1160px; margin: 0 auto; padding: 0 24px 96px">
+<div style="margin-top: 72px; display: flex; flex-wrap: wrap; gap: 24px 64px">
+<div style="flex: 1 1 280px"></div>
+<div style="flex: 999 1 560px; min-width: 0; max-width: 720px">
+<p style="margin: 0; font-size: 23px; line-height: 1.5">You hear the salary, hours and downsides before you go to any interview. If it's not a fit, you hear that too.</p>
+</div>
+</div>
+
+<section style="margin-top: 96px; padding-top: 40px; border-top: 1px solid #e0dbd3; display: flex; flex-wrap: wrap; gap: 24px 64px">
+<h2 style="flex: 1 1 280px; margin: 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">What you can count on</h2>
+<ul style="flex: 999 1 560px; min-width: 0; max-width: 720px; margin: 0; padding-left: 22px; display: grid; gap: 12px">
+<li>Every vacancy states the salary. Never <span style="text-decoration: line-through; text-decoration-color: #cf4318; text-decoration-thickness: 3px; color: #5f5a52; text-decoration-thickness: 2px">competitive</span>.</li>
+<li>Every vacancy has an <b>In all honesty</b> section with the downsides.</li>
+<li>A message is enough to apply. You don't need a CV or LinkedIn profile.</li>
+<li>You choose the channel: WhatsApp, phone or email. If you have a job, you won't be called at work.</li>
+<li>Your profile only goes to a company once you've read and approved it.</li>
+<li>You're assessed after a conversation, by a person. No software scoring your CV.</li>
+</ul>
+</section>
+
+<section style="margin-top: 96px; padding-top: 40px; border-top: 1px solid #e0dbd3; display: flex; flex-wrap: wrap; gap: 24px 64px">
+<h2 style="flex: 1 1 280px; margin: 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">The first conversation</h2>
+<div style="flex: 999 1 560px; min-width: 0; max-width: 720px">
+<p style="margin: 0">Half an hour, on the phone. These are the questions, so you know what's coming. You don't need to prepare anything.</p>
+<div style="margin-top: 28px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 8px 40px"><div><h3 style="margin: 0; padding: 14px 0 6px; border-top: 1px solid #e0dbd3; font-size: 18px">Now</h3><ul style="margin: 0 0 12px; padding-left: 20px; display: grid; gap: 6px; font-size: 17px; color: #45403a"><li>What do you do now, where, and since when?</li><li>What are you good at, and what doesn't make you happy?</li><li>Why are you looking around, and why now?</li></ul></div><div><h3 style="margin: 0; padding: 14px 0 6px; border-top: 1px solid #e0dbd3; font-size: 18px">What you're looking for</h3><ul style="margin: 0 0 12px; padding-left: 20px; display: grid; gap: 6px; font-size: 17px; color: #45403a"><li>What needs to be different in your next job?</li><li>Which roles appeal to you, and which definitely not?</li><li>What is your maximum commute? Hours, car, working from home: what are your must-haves?</li></ul></div><div><h3 style="margin: 0; padding: 14px 0 6px; border-top: 1px solid #e0dbd3; font-size: 18px">Money and timing</h3><ul style="margin: 0 0 12px; padding-left: 20px; display: grid; gap: 6px; font-size: 17px; color: #45403a"><li>What do you earn now, and what extras do you have?</li><li>What do you want to earn, and what is your minimum?</li><li>Notice period, other applications, and what would you do with a counter-offer?</li></ul></div><div><h3 style="margin: 0; padding: 14px 0 6px; border-top: 1px solid #e0dbd3; font-size: 18px">Contact</h3><ul style="margin: 0 0 12px; padding-left: 20px; display: grid; gap: 6px; font-size: 17px; color: #45403a"><li>How would you like to be contacted: WhatsApp, phone or email?</li><li>When can you be called, and can anyone know you're looking?</li></ul></div></div>
+<p style="margin: 8px 0 0; color: #45403a">Then you hear the <b>honest</b> story about the job, and when you'll hear back.</p>
+</div>
+</section>
+
+<section style="margin-top: 96px; padding-top: 40px; border-top: 1px solid #e0dbd3; display: flex; flex-wrap: wrap; gap: 24px 64px">
+<h2 style="flex: 1 1 280px; margin: 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">What the company pays for you</h2>
+<div style="flex: 999 1 560px; min-width: 0; max-width: 720px">
+<p style="margin: 0; font-size: 23px; line-height: 1.45"><b style="color: #cf4318">€12,500</b>, a fixed fee per placement.</p>
+<p style="margin: 20px 0 0">It doesn't come out of your salary. And because the amount is fixed, your salary makes no difference to the fee. So there's no reason to place you higher or lower than you're worth.</p>
+</div>
+</section>
+
+<section style="margin-top: 96px; padding-top: 40px; border-top: 1px solid #e0dbd3; display: flex; flex-wrap: wrap; gap: 24px 64px">
+<div style="flex: 1 1 280px"><h2 style="margin: 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">You always know where you stand</h2><div role="img" aria-label="Photo slot: you, typing a message on your phone. Close up, on the move or at your desk. Relaxed, not looking at the camera." style="margin-top: 28px; width: 100%; max-width: 280px; aspect-ratio: 4 / 5; background: #e6e1d9; display: flex; align-items: flex-end"><p style="margin: 0; padding: 16px; font-size: 13px; line-height: 1.4; color: #45403a"><b style="color: #141210">Headshot · 4:5</b><br>You, typing a message on your phone. Close up, on the move or at your desk. Relaxed, not looking at the camera.</p></div></div>
+<div style="flex: 999 1 560px; min-width: 0; max-width: 720px">
+<p style="margin: 0">Even when there's nothing to report. Each stage has a fixed maximum for how long it can go quiet. A system keeps track of that, not someone's memory.</p>
+<div style="overflow-x: auto; margin-top: 28px">
+<table style="width: 100%; border-collapse: collapse; font-size: 18px; min-width: 440px">
+<tbody>
+<tr><td style="padding: 14px 0; border-top: 1px solid #e0dbd3; color: #45403a">You respond to a vacancy</td><td style="padding: 14px 0; border-top: 1px solid #e0dbd3; font-weight: 700; text-align: right">reply within 1 working day</td></tr>
+<tr><td style="padding: 14px 0; border-top: 1px solid #e0dbd3; color: #45403a">After the intake</td><td style="padding: 14px 0; border-top: 1px solid #e0dbd3; font-weight: 700; text-align: right">update within 5 working days</td></tr>
+<tr><td style="padding: 14px 0; border-top: 1px solid #e0dbd3; color: #45403a">Put forward to the company</td><td style="padding: 14px 0; border-top: 1px solid #e0dbd3; font-weight: 700; text-align: right">within 3 working days</td></tr>
+<tr><td style="padding: 14px 0; border-top: 1px solid #e0dbd3; color: #45403a">After an interview at the company</td><td style="padding: 14px 0; border-top: 1px solid #e0dbd3; font-weight: 700; text-align: right">the next working day</td></tr>
+<tr><td style="padding: 14px 0; border-top: 1px solid #e0dbd3; color: #45403a">Offer on the table</td><td style="padding: 14px 0; border-top: 1px solid #e0dbd3; font-weight: 700; text-align: right">contact every day</td></tr>
+<tr><td style="padding: 14px 0; border-top: 1px solid #e0dbd3; color: #45403a">Signed, not started yet</td><td style="padding: 14px 0; border-top: 1px solid #e0dbd3; font-weight: 700; text-align: right">every 2 weeks</td></tr>
+<tr><td style="padding: 14px 0; border-top: 1px solid #e0dbd3; color: #45403a">Started</td><td style="padding: 14px 0; border-top: 1px solid #e0dbd3; font-weight: 700; text-align: right">after 1 week, 1 and 3 months</td></tr>
+<tr><td style="padding: 14px 0; border-top: 1px solid #e0dbd3; color: #45403a">Rejected</td><td style="padding: 14px 0; border-top: 1px solid #e0dbd3; font-weight: 700; text-align: right">within 2 working days, with the real reason</td></tr>
+<tr><td style="padding: 14px 0; border-top: 1px solid #e0dbd3; border-bottom: 1px solid #e0dbd3; color: #45403a">On file for later</td><td style="padding: 14px 0; border-top: 1px solid #e0dbd3; border-bottom: 1px solid #e0dbd3; font-weight: 700; text-align: right">every quarter</td></tr>
+</tbody>
+</table>
+</div>
+<p style="margin: 40px 0 12px; font-size: 16px; color: #5f5a52">This is what an update without news looks like:</p>
+<div style="background: #efebe5; color: #141210; border-radius: 12px 12px 12px 2px; padding: 18px 20px; font-size: 17px; max-width: 420px">Hi Sanne, quick update, even though there's no news yet. I called the client on Tuesday and asked for feedback before Friday. You'll hear from me by 17:00 on Friday at the latest, whatever the outcome.<p style="margin: 8px 0 0; text-align: right; font-size: 13px; color: #5f5a52">Tue 10:14</p></div>
+</div>
+</section>
+
+<section class="faq" style="margin-top: 96px; padding-top: 40px; border-top: 1px solid #e0dbd3; display: flex; flex-wrap: wrap; gap: 24px 64px">
+<h2 style="flex: 1 1 280px; margin: 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">Frequently asked questions</h2>
+<div style="flex: 999 1 560px; min-width: 0; max-width: 720px; border-bottom: 1px solid #e0dbd3"><details style="border-top: 1px solid #e0dbd3"><summary style="padding: 16px 0; font-weight: 700; font-size: 19px; cursor: pointer">Do I need to send a CV?</summary><p style="margin: 0 0 18px; color: #45403a">No. A message is enough. A CV or LinkedIn profile is welcome, but not required.</p></details><details style="border-top: 1px solid #e0dbd3"><summary style="padding: 16px 0; font-weight: 700; font-size: 19px; cursor: pointer">Does it cost me anything?</summary><p style="margin: 0 0 18px; color: #45403a">No. The company pays a fixed fee per placement. It doesn't come out of your salary.</p></details><details style="border-top: 1px solid #e0dbd3"><summary style="padding: 16px 0; font-weight: 700; font-size: 19px; cursor: pointer">Will my profile be sent to companies without asking?</summary><p style="margin: 0 0 18px; color: #45403a">No. Your profile only goes to a company once you've read and approved it, per company. Without a photo and without your contact details.</p></details><details style="border-top: 1px solid #e0dbd3"><summary style="padding: 16px 0; font-weight: 700; font-size: 19px; cursor: pointer">How soon will I hear something?</summary><p style="margin: 0 0 18px; color: #45403a">You get a reply to your message within 1 working day. After that, each stage has a fixed maximum for how long it can go quiet, even when there's no news.</p></details><details style="border-top: 1px solid #e0dbd3"><summary style="padding: 16px 0; font-weight: 700; font-size: 19px; cursor: pointer">Will I be called at work?</summary><p style="margin: 0 0 18px; color: #45403a">No. You choose the channel, WhatsApp, phone or email, and when you're available.</p></details><details style="border-top: 1px solid #e0dbd3"><summary style="padding: 16px 0; font-weight: 700; font-size: 19px; cursor: pointer">What happens to my data?</summary><p style="margin: 0 0 18px; color: #45403a">It's deleted 4 weeks after the process ends, or after 1 year if you say it can be kept. More in the <a href="privacy.html">privacy notice</a>.</p></details></div>
+</section>
+
+<section style="margin-top: 96px; padding-top: 40px; border-top: 1px solid #e0dbd3; display: flex; flex-wrap: wrap; gap: 24px 64px">
+<h2 style="flex: 1 1 280px; margin: 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">Curious what's out there?</h2>
+<div style="flex: 999 1 560px; min-width: 0; max-width: 720px">
+<p style="margin: 0">Applying takes a minute. A message is enough. Afterwards you're always asked what you thought of the process, even if it didn't work out.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px">
+<a href="vacatures.html" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px; border-radius: 6px; background: #e5583c; color: #ffffff; text-decoration: none; font-weight: 700">View vacancies</a>
+<a href="reageren.html" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px; border-radius: 6px; border: 1.5px solid #141210; color: #141210; text-decoration: none; font-weight: 700">Keep me in mind</a>
+</div>
+</div>
+</section>
+</main>
+
+</div>
+<footer class="ft" style="font-family: 'Schibsted Grotesk', system-ui, sans-serif; background: #141210; color: #bdb6ab; font-size: 16px; line-height: 1.6">
+<div style="max-width: 1160px; margin: 0 auto; padding: 64px 24px 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 40px 48px">
+<div>
+<a href="index.html" aria-label="Het Eerlijke Verhaal, to the home page" style="display: inline-block; color: #f1ede7; text-decoration: none; font-size: 40px; line-height: 0.95; letter-spacing: -0.03em"><span style="display: block; font-weight: 400">Het</span><span style="display: block; font-weight: 800">Eerlijke</span><span style="display: block; font-weight: 400">Verhaal<span style="color: #e5583c">.</span></span></a>
+<p style="margin: 22px 0 0">Recruitment of degree-level engineers for manufacturing SMEs in the southern Netherlands.</p>
+<div style="display: flex; gap: 8px; margin-top: 18px"><a href="https://wa.me/31600000000" aria-label="Send a WhatsApp message" style="display: inline-grid; place-items: center; width: 44px; height: 44px; border: 1px solid #3b3630; border-radius: 6px; color: #f1ede7; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.3 7.9L3 21l1.1-4.6A9 9 0 1 1 21 12z"></path></svg></a><a href="tel:+31600000000" aria-label="Call" style="display: inline-grid; place-items: center; width: 44px; height: 44px; border: 1px solid #3b3630; border-radius: 6px; color: #f1ede7; text-decoration: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg></a><a href="mailto:info@heteerlijkeverhaal.com" aria-label="Send an email" style="display: inline-grid; place-items: center; width: 44px; height: 44px; border: 1px solid #3b3630; border-radius: 6px; color: #f1ede7; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg></a></div>
+</div>
+<nav aria-label="Footer pages">
+<p style="margin: 0 0 14px; font-size: 16px; font-weight: 700; color: #f1ede7">Pages</p>
+<ul style="margin: 0; padding: 0; list-style: none; display: grid; gap: 6px">
+<li><a href="vacatures.html" style="color: #f1ede7; text-decoration: none">Vacancies</a></li>
+<li><a href="voor-bedrijven.html" style="color: #f1ede7; text-decoration: none">For employers</a></li>
+<li><a href="voor-kandidaten.html" style="color: #f1ede7; text-decoration: none">For candidates</a></li>
+<li><a href="cases.html" style="color: #f1ede7; text-decoration: none">Case studies</a></li>
+<li><a href="over.html" style="color: #f1ede7; text-decoration: none">About</a></li>
+</ul>
+</nav>
+<div>
+<p style="margin: 0 0 14px; font-size: 16px; font-weight: 700; color: #f1ede7">Contact</p>
+<p style="margin: 0">[Street and number]<br>[Postcode] Breda</p>
+<p style="margin: 10px 0 0"><a href="tel:+31600000000" style="color: #f1ede7; text-decoration: none">+31 6 [NUMBER]</a><br><a href="mailto:info@heteerlijkeverhaal.com" style="color: #f1ede7; text-decoration: none">[email address]</a></p>
+<p style="margin: 10px 0 0">Weekdays 09:00–17:00</p>
+</div>
+<div>
+<p style="margin: 0 0 14px; font-size: 16px; font-weight: 700; color: #f1ede7">Follow</p>
+<p style="margin: 0"><a href="#" style="color: #f1ede7; text-decoration: none">LinkedIn</a></p>
+<p style="margin: 0 0 14px; font-size: 16px; font-weight: 700; color: #f1ede7; margin-top: 24px">Company details</p>
+<p style="margin: 0">KvK (Chamber of Commerce) [NUMBER]<br>VAT [NUMBER]</p>
+</div>
+</div>
+<div style="border-top: 1px solid #3b3630">
+<div style="max-width: 1160px; margin: 0 auto; padding: 20px 24px 28px; display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 14px">
+<span style="margin-right: auto">© 2027 Het <b>Eerlijke</b> Verhaal</span>
+<a href="privacy.html" style="color: #f1ede7; text-decoration: none">Privacy notice</a>
+<a href="#" style="color: #f1ede7; text-decoration: none">Terms and conditions</a>
+<a href="privacy.html#cookies" style="color: #f1ede7; text-decoration: none">Cookies</a>
+<a href="over.html" style="color: #f1ede7; text-decoration: none">How AI is used</a>
+</div>
+<p style="max-width: 1160px; margin: 0 auto; padding: 0 24px 28px; font-size: 13px; color: #8f887d">Candidate data is deleted 4 weeks after the process ends, or after 1 year if you said yes to that.</p>
+</div>
+</footer>
+</div>
+</body>
+</html>

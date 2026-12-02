@@ -44,7 +44,41 @@
         "Het bedrijf zit op een industrieterrein; zonder auto wordt het lastig.",
         "Je leidinggevende is net nieuw, het team zoekt nog zijn draai."
       ],
-      "nog_niet_bekend": "hoe vaak er wordt overgewerkt. Je hoort het voor je eerste gesprek."
+      "nog_niet_bekend": "hoe vaak er wordt overgewerkt. Je hoort het voor je eerste gesprek.",
+      "en": {
+        "titel": "Quality engineer composites",
+        "bedrijf": "[Client]",
+        "over_bedrijf": "a manufacturer of composite parts for aviation, around 120 FTE",
+        "uren": "40 hours, 36 negotiable",
+        "uren_kort": "40 hours",
+        "niveau": "degree level",
+        "start": "start [month] 2027",
+        "foto_alt": "Worker inspecting metal parts in a factory hall",
+        "foto_bron": "Photo: Carlos Aranda via Unsplash",
+        "voordeel_kort": "€2,500 training budget",
+        "nadeel_kort": "industrial estate, hard without a car",
+        "situatie": "[Client] makes composite panels and brackets for aircraft cabins. The order book has doubled in two years and the current quality engineer is moving to the new plant in [town]. They're looking for someone to take over quality on the existing line, not an extra pair of hands.",
+        "bezigheden": [
+          "A normal week: 60% on the shop floor, 40% at your desk",
+          "Investigating non-conformities with production and writing 8D reports",
+          "Preparing customer audits, one a month on average",
+          "After 6 months you're the point of contact for 2 major customers",
+          "Genuinely required: a bachelor’s in mechanical engineering, aeronautics or materials science, and working-level English"
+        ],
+        "terug": [
+          "€52,000–62,000 gross per year, including 8% holiday pay",
+          "27 days' holiday at 40 hours",
+          "Travel allowance €0.23 per km, or a lease car from grade [X]",
+          "€2,500 a year training budget, AS9100 auditor training in year 1",
+          "After 2 years: progression to quality team lead (3 people)"
+        ],
+        "eerlijk": [
+          "For the first six months you work a two-shift pattern.",
+          "The company is on an industrial estate; without a car it's difficult.",
+          "Your manager is new, and the team is still finding its feet."
+        ],
+        "nog_niet_bekend": "how often there's overtime. You'll hear before your first interview."
+      }
     },
     {
       "id": "werkvoorbereider-ei-tilburg",
@@ -78,7 +112,30 @@
       "eerlijk": [
         "Rond opleveringen zijn er piekweken."
       ],
-      "nog_niet_bekend": ""
+      "nog_niet_bekend": "",
+      "en": {
+        "titel": "Work planner E&I",
+        "bedrijf": "[Client]",
+        "over_bedrijf": "an electrical engineering and instrumentation installer, around 60 FTE",
+        "uren": "36–40 hours",
+        "niveau": "degree level",
+        "start": "start by agreement",
+        "foto_alt": "Production hall with workbenches",
+        "foto_bron": "Photo: PJ Wallace via Unsplash",
+        "voordeel_kort": "2 days working from home",
+        "nadeel_kort": "peak weeks around handovers",
+        "situatie": "[Sample text: why this vacancy exists.]",
+        "bezigheden": [
+          "[Sample: what you do on a normal day]"
+        ],
+        "terug": [
+          "€48,000–58,000 gross per year"
+        ],
+        "eerlijk": [
+          "There are peak weeks around project handovers."
+        ],
+        "nog_niet_bekend": ""
+      }
     },
     {
       "id": "projectleider-engineering-eindhoven",
@@ -112,7 +169,30 @@
       "eerlijk": [
         "De veiligheidsscreening duurt 2 tot 3 maanden voor je kunt starten."
       ],
-      "nog_niet_bekend": ""
+      "nog_niet_bekend": "",
+      "en": {
+        "titel": "Engineering project lead",
+        "bedrijf": "[Client]",
+        "over_bedrijf": "a supplier to the defence industry",
+        "uren": "40 hours",
+        "niveau": "degree level",
+        "start": "start after screening",
+        "foto_alt": "Welder at work in a workshop",
+        "foto_bron": "Photo: Syd Mills via Unsplash",
+        "voordeel_kort": "defence projects",
+        "nadeel_kort": "screening takes 2–3 months",
+        "situatie": "[Sample text: why this vacancy exists.]",
+        "bezigheden": [
+          "[Sample: what you do on a normal day]"
+        ],
+        "terug": [
+          "€60,000–72,000 gross per year"
+        ],
+        "eerlijk": [
+          "The security screening takes 2 to 3 months before you can start."
+        ],
+        "nog_niet_bekend": ""
+      }
     }
   ]
 }

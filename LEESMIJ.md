@@ -19,13 +19,21 @@ Gewone HTML-bestanden, geen installatie nodig. Zet de hele map online. `index.ht
 | 404.html | Pagina niet gevonden |
 | img/ | Foto's (Unsplash, gratis te gebruiken) |
 
+## Engelse versie
+
+De map `en/` bevat dezelfde pagina's in Brits Engels (heteerlijkeverhaal.com/en/). Het vlaggetje rechtsboven wisselt tussen de twee talen, op dezelfde pagina. Zet de map `en/` mee online. Plekken die je invult, staan in het Engels als `[NUMBER]`, `[email address]`, `[Street and number]`: vervang die ook in `en/`.
+
+## Beveiliging
+
+Elke pagina heeft een beveiligingsregel (Content-Security-Policy) die alleen scripts toelaat waarvan de inhoud precies bekend is. Pas je zelf iets aan binnen een `<script>`-blok, bijvoorbeeld het telefoonnummer, dan blokkeert de browser dat script en werken vacatures en het reageerformulier niet meer. Laat zulke wijzigingen via een nieuwe build lopen. Tekst buiten de scripts kun je wel zelf aanpassen.
+
 ## Invullen voor je live gaat
 
 Zoek in alle bestanden op `[` om alle open plekken te vinden.
 
 - **Contact:** WhatsApp-, bel- en mailknoppen staan nu op een voorbeeldnummer en -adres. Zoek en vervang:
   - `31600000000` → je eigen nummer, zonder 0 en met 31 ervoor (zowel `wa.me/` als `tel:+`)
-  - `info@heteerlijkeverhaal.nl` → je eigen mailadres
+  - `info@heteerlijkeverhaal.com` → je eigen mailadres
   - `06-[NUMMER]`, `[Straat en huisnummer]`, `[Postcode]`, `[e-mailadres]`, `KvK [NUMMER]`, `Btw [NUMMER]`
 - **LinkedIn-link** in de onderbalk: staat nu op `#`.
 - **Afspraakscore (home):** het taartdiagram staat op 92% voorbeelddata. Haal de sectie weg of vul echte cijfers in.

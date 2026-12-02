@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-2DfSHCKPotoXu8r6KZOL3xysmP51+zf2E/01Xm5VElQ=' 'sha256-p3Whc0c2lTSw1W67P2UQeTGNqnQgCFD9XdhdhP6jsb4='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="same-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Het Eerlijke Verhaal · Recruitment of degree-level engineers</title>
+<link rel="stylesheet" href="../fonts/fonts.css">
+<style>
+body{margin:0;background:#141210}
+a{color:#cf4318}a:hover{color:#141210}
+.strike{color:#5f5a52;background:linear-gradient(#cf4318,#cf4318) left 58%/100% 3px no-repeat}
+@keyframes draw{from{background-size:0% 3px}}
+@keyframes par{to{transform:translateY(140px)}}
+@keyframes pop{from{opacity:0;transform:translateY(18px);max-height:0;margin-top:0;padding-top:0;padding-bottom:0}}
+@supports (animation-timeline: view()){.strike{animation:draw linear both;animation-timeline:view();animation-range:entry 30% cover 40%}.par{animation:par linear both;animation-timeline:scroll(root);animation-range:0 900px}}
+@keyframes band{to{transform:translateX(-50%)}}
+.band{display:flex;width:max-content;animation:band 45s linear infinite}
+.bandwrap:hover .band,.bandwrap:focus-within .band{animation-play-state:paused}
+.band a.bitem:hover b,.band a.bitem:focus-visible b{text-decoration:underline;text-decoration-color:#e5583c;text-underline-offset:4px}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+.hero-foto{background:#d9d3ca url(../img/home-werkvloer.jpg) center 45%/cover no-repeat}
+.f-kand{background:#d9d3ca url(../img/kandidaten-engineer.jpg) center 35%/cover no-repeat}
+.f-lasser{background:#d9d3ca url(../img/lasser.jpg) center 45%/cover no-repeat}
+.f-home{background:#d9d3ca url(../img/home-werkvloer.jpg) center 45%/cover no-repeat}
+.f-vac{background:#d9d3ca url(../img/vacatures-werkvloer.jpg) center 55%/cover no-repeat}
+.verhaal{timeline-scope:--s1,--s2,--s3,--s4,--s5}
+.sticky-phone{position:sticky;top:96px}
+@supports (animation-timeline: view()){.st1{view-timeline-name:--s1}.m1{animation:pop linear both;animation-timeline:--s1;animation-range:entry 40% cover 45%}.st2{view-timeline-name:--s2}.m2{animation:pop linear both;animation-timeline:--s2;animation-range:entry 40% cover 45%}.st3{view-timeline-name:--s3}.m3{animation:pop linear both;animation-timeline:--s3;animation-range:entry 40% cover 45%}.st4{view-timeline-name:--s4}.m4{animation:pop linear both;animation-timeline:--s4;animation-range:entry 40% cover 45%}.st5{view-timeline-name:--s5}.m5{animation:pop linear both;animation-timeline:--s5;animation-range:entry 40% cover 45%}}
+@media (max-width: 860px){.sticky-phone{position:static;width:216px!important}
+.vh-tel{order:-1;position:sticky;top:60px;z-index:5;background:#faf8f5;flex:1 1 100%!important;padding:8px 0 14px;box-shadow:0 10px 12px -10px rgba(20,18,16,.12)}
+.tel-scherm{height:min(400px,46vh)!important;border-width:8px!important;border-radius:34px!important}
+.tel-scherm div[class^="m"]{font-size:13px!important}
+.notch{width:84px!important;height:20px!important}}
+@supports (animation-timeline: view()){@media (max-width: 860px){.m1,.m2,.m3,.m4,.m5{animation-range:entry 70% entry 100%}}}
+.ft a:hover{color:#e5583c!important}
+.car.car-js > *{opacity:.5;transition:opacity .2s ease}.car.car-js > .is-act{opacity:1}.car.car-nt > *{transition:none!important}
+.as{scrollbar-width:none;-webkit-overflow-scrolling:touch}.as::-webkit-scrollbar{display:none}
+
+.kop{position:absolute;top:0;left:0;right:0;z-index:20}
+.kop-in{max-width:1160px;margin:0 auto;padding:16px 24px;display:flex;align-items:center;gap:12px 32px}
+.nv{display:flex;justify-content:center;gap:4px 32px;font-weight:800;font-size:16px}
+.nv a{position:relative;padding:6px 0;text-decoration:none}
+.nv a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:#e5583c;transform:scaleX(0);transform-origin:left;transition:transform .25s ease}
+.nv a:hover::after,.nv a:focus-visible::after,.nv a[aria-current="page"]::after,.nv a.demo-hover::after{transform:scaleX(1)}
+.kop-logo{white-space:nowrap}
+.mnu-knop{display:none;place-items:center;width:44px;height:44px;color:#f1ede7;cursor:pointer}
+@keyframes kopvast{to{background:rgba(20,18,16,.5);backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(241,237,231,.08)}}
+@keyframes kopklein{to{padding-top:8px;padding-bottom:8px}}
+.mnu-scherm{position:fixed;inset:0;z-index:30;background:#141210;display:flex;flex-direction:column;padding:16px 24px 28px;transform:translateY(-100%);visibility:hidden;transition:transform .35s ease,visibility 0s .35s}
+.mnu-cb:checked ~ .mnu-scherm{transform:none;visibility:visible;transition:transform .35s ease}
+body:has(.mnu-cb:checked){overflow:hidden}
+.mnu-links{display:flex;flex-direction:column;margin-top:40px}
+.mnu-links a{display:flex;justify-content:space-between;align-items:baseline;padding:14px 0;border-bottom:1px solid rgba(241,237,231,.12);font-weight:800;font-size:32px;letter-spacing:-0.02em;line-height:1.2;text-decoration:none}
+@media (max-width: 860px){.nv,.kop-extra{display:none!important}.mnu-knop{display:inline-grid}.kop-in{padding:12px 16px}.kop-logo{font-size:19px!important}.kop-in>div{flex:0 0 auto!important}.kop-in{justify-content:space-between}}
+.mnu-links a[aria-current="page"]{color:#e5583c!important}
+@media (hover: hover){.nv a,.kop-in a[aria-label]{opacity:.5;transition:opacity .2s ease,transform .2s ease}.nv a:hover,.nv a:focus-visible,.nv a[aria-current="page"],.kop-in a[aria-label]:hover,.kop-in a[aria-label]:focus-visible{opacity:1}.nv a:hover,.nv a:focus-visible{transform:scale(1.08)}.kop-in a[aria-label]:hover,.kop-in a[aria-label]:focus-visible{transform:scale(1.15)}}
+@supports (animation-timeline: scroll()){.kop{position:fixed;animation:kopvast linear both;animation-timeline:scroll(root);animation-range:420px 520px}.kop-in{animation:kopklein linear both;animation-timeline:scroll(root);animation-range:420px 520px}}
+</style>
+<style>[data-klaar-wacht]:not([data-klaar]){visibility:hidden}</style>
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="theme-color" content="#141210">
+<meta name="description" content="Recruitment of degree-level engineers in the southern Netherlands. Salary and downsides up front. No surprises on your first day.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Het Eerlijke Verhaal">
+<meta property="og:title" content="Het Eerlijke Verhaal · Recruitment of degree-level engineers">
+<meta property="og:description" content="Recruitment of degree-level engineers in the southern Netherlands. Salary and downsides up front. No surprises on your first day.">
+<meta property="og:image" content="https://heteerlijkeverhaal.com/img/deel.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="https://heteerlijkeverhaal.com/en/">
+<link rel="canonical" href="https://heteerlijkeverhaal.com/en/">
+<link rel="alternate" hreflang="nl" href="https://heteerlijkeverhaal.com/">
+<link rel="alternate" hreflang="en" href="https://heteerlijkeverhaal.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://heteerlijkeverhaal.com/">
+</head>
+<body>
+<div style="background: #141210">
+<div style="font-family: 'Schibsted Grotesk', system-ui, sans-serif; color: #141210; background: #faf8f5; font-size: 19px; line-height: 1.6; overflow-x: clip">
+<input type="checkbox" id="mnu" class="mnu-cb" hidden>
+<header class="kop">
+<div class="kop-in">
+<div style="flex: 1 1 200px"><a href="index.html" class="kop-logo" style="color: #f1ede7; text-decoration: none; font-weight: 400; font-size: 21px; letter-spacing: -0.01em">Het <span style="font-weight: 800">Eerlijke</span> Verhaal<span style="color: #e5583c">.</span></a></div>
+<nav class="nv" aria-label="Main menu">
+<a href="vacatures.html" style="color: #f1ede7">Vacancies</a>
+<a href="voor-bedrijven.html" style="color: #f1ede7">For employers</a>
+<a href="voor-kandidaten.html" style="color: #f1ede7">For candidates</a>
+<a href="cases.html" style="color: #f1ede7">Case studies</a>
+<a href="over.html" style="color: #f1ede7">About</a>
+</nav>
+<div style="flex: 1 1 200px; display: flex; justify-content: flex-end; align-items: center; gap: 8px"><a href="../index.html" data-taal="" hreflang="nl" lang="nl" aria-label="Nederlands" style="display: inline-grid; place-items: center; width: 44px; height: 44px; text-decoration: none"><span style="display: block; border-radius: 3px; overflow: hidden; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.3)"><svg width="22" height="15" viewBox="0 0 9 6" aria-hidden="true" style="display: block"><rect width="9" height="2" fill="#ae1c28"/><rect y="2" width="9" height="2" fill="#ffffff"/><rect y="4" width="9" height="2" fill="#21468b"/></svg></span></a><a href="https://wa.me/31600000000" aria-label="Send a WhatsApp message" style="display: inline-grid; place-items: center; width: 44px; height: 44px; color: #ffffff; text-decoration: none"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.3 7.9L3 21l1.1-4.6A9 9 0 1 1 21 12z"></path></svg></a><a class="kop-extra" href="tel:+31600000000" aria-label="Call" style="display: inline-grid; place-items: center; width: 44px; height: 44px; color: #ffffff; text-decoration: none"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg></a><a class="kop-extra" href="mailto:info@heteerlijkeverhaal.com" aria-label="Send an email" style="display: inline-grid; place-items: center; width: 44px; height: 44px; color: #ffffff; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg></a><label for="mnu" class="mnu-knop" aria-label="Open menu"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></label></div>
+</div>
+</header>
+<div class="mnu-scherm" role="dialog" aria-label="Menu">
+<div style="display: flex; align-items: center; justify-content: space-between; min-height: 44px"><a href="index.html" class="kop-logo" style="color: #f1ede7; text-decoration: none; font-weight: 400; font-size: 21px; letter-spacing: -0.01em">Het <span style="font-weight: 800">Eerlijke</span> Verhaal<span style="color: #e5583c">.</span></a><label for="mnu" class="mnu-knop" style="display: inline-grid" aria-label="Close menu"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></label></div>
+<nav class="mnu-links" aria-label="Main menu">
+<a href="vacatures.html" style="color: #f1ede7">Vacancies<span aria-hidden="true" style="color: #e5583c">→</span></a>
+<a href="voor-bedrijven.html" style="color: #f1ede7">For employers<span aria-hidden="true" style="color: #e5583c">→</span></a>
+<a href="voor-kandidaten.html" style="color: #f1ede7">For candidates<span aria-hidden="true" style="color: #e5583c">→</span></a>
+<a href="cases.html" style="color: #f1ede7">Case studies<span aria-hidden="true" style="color: #e5583c">→</span></a>
+<a href="over.html" style="color: #f1ede7">About<span aria-hidden="true" style="color: #e5583c">→</span></a>
+</nav>
+<div style="margin-top: auto">
+<p style="margin: 0 0 12px; color: #a39b8f; font-size: 15px">Not sure? A quick message is enough. Weekdays 09:00–17:00.</p>
+<div style="display: flex; gap: 10px">
+<a href="https://wa.me/31600000000" style="flex: 1; text-align: center; padding: 14px 12px; white-space: nowrap; font-size: 17px; background: #e5583c; color: #ffffff; font-weight: 700; text-decoration: none">Send a message</a>
+<a href="tel:+31600000000" style="flex: 1; text-align: center; padding: 13px 12px; white-space: nowrap; font-size: 17px; border: 1px solid rgba(241, 237, 231, 0.4); color: #f1ede7; font-weight: 700; text-decoration: none">Call</a>
+</div>
+</div>
+</div>
+<section aria-label="Hero" style="position: relative; overflow: hidden; width: 100%; min-height: 720px; aspect-ratio: 16 / 7; max-height: 820px; background: #e6e1d9; display: flex; flex-direction: column; padding-top: 76px; box-sizing: border-box">
+<div class="hero-foto par" role="img" aria-label="Worker inspecting metal parts in a bright factory hall" style="position: absolute; inset: -140px 0 0 0"></div>
+<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(20, 18, 16, 0.85) 0%, rgba(20, 18, 16, 0.45) 14%, rgba(20, 18, 16, 0.22) 35%, rgba(20, 18, 16, 0.2) 100%)"></div>
+<div aria-hidden="true" style="position: absolute; inset: 0; background: radial-gradient(ellipse 62% 48% at 50% 52%, rgba(20, 18, 16, 0.45) 0%, rgba(20, 18, 16, 0.36) 55%, rgba(20, 18, 16, 0) 100%)"></div>
+
+<div style="position: relative; flex: 1; display: grid; place-items: center; padding: 24px">
+<h1 style="margin: 0; font-size: clamp(44px, 7vw, 92px); line-height: 1; letter-spacing: -0.04em; font-weight: 800; max-width: 1000px; text-align: center; color: #f1ede7">No surprises on your first day</h1>
+</div>
+<p style="position: relative; margin: 0; padding: 0 24px 14px; font-size: 13px; color: #ffffff">Photo: Carlos Aranda via Unsplash</p>
+</section>
+<section aria-label="Open vacancies at a glance" style="margin-top: 0; background: #141210; padding: 9px 0">
+<div class="bandwrap" style="overflow: hidden"><div class="band" data-vacband=""><a href="vacatures.html" class="bitem" style="display: inline-flex; align-items: baseline; gap: 12px; padding: 0 22px; white-space: nowrap; font-size: 17px; line-height: 1.5; letter-spacing: -0.01em; color: #f1ede7; text-decoration: none"><b style="color: #f1ede7">Quality engineer composites, Breda</b><span aria-hidden="true" style="color: #8f887d">·</span><span>€52–62k</span><span aria-hidden="true" style="color: #8f887d">·</span><span>27 days</span><span aria-hidden="true" style="color: #8f887d">·</span><span><span style="color: #e5583c; font-weight: 700">+</span> €2,500 training budget</span><span aria-hidden="true" style="color: #8f887d">·</span><span><span style="color: #e5583c; font-weight: 700">−</span> industrial estate, hard without a car</span></a><span aria-hidden="true" style="color: #e5583c; padding: 0 6px; font-size: 17px; line-height: 1.5">•</span><a href="vacatures.html" class="bitem" style="display: inline-flex; align-items: baseline; gap: 12px; padding: 0 22px; white-space: nowrap; font-size: 17px; line-height: 1.5; letter-spacing: -0.01em; color: #f1ede7; text-decoration: none"><b style="color: #f1ede7">Work planner E&amp;I, Tilburg</b><span aria-hidden="true" style="color: #8f887d">·</span><span>€48–58k</span><span aria-hidden="true" style="color: #8f887d">·</span><span>25 days</span><span aria-hidden="true" style="color: #8f887d">·</span><span><span style="color: #e5583c; font-weight: 700">+</span> 2 days working from home</span><span aria-hidden="true" style="color: #8f887d">·</span><span><span style="color: #e5583c; font-weight: 700">−</span> peak weeks around handovers</span></a><span aria-hidden="true" style="color: #e5583c; padding: 0 6px; font-size: 17px; line-height: 1.5">•</span><a href="vacatures.html" class="bitem" style="display: inline-flex; align-items: baseline; gap: 12px; padding: 0 22px; white-space: nowrap; font-size: 17px; line-height: 1.5; letter-spacing: -0.01em; color: #f1ede7; text-decoration: none"><b style="color: #f1ede7">Engineering project lead, Eindhoven</b><span aria-hidden="true" style="color: #8f887d">·</span><span>€60–72k</span><span aria-hidden="true" style="color: #8f887d">·</span><span>26 days</span><span aria-hidden="true" style="color: #8f887d">·</span><span><span style="color: #e5583c; font-weight: 700">+</span> defence projects</span><span aria-hidden="true" style="color: #8f887d">·</span><span><span style="color: #e5583c; font-weight: 700">−</span> screening takes 2–3 months</span></a><span aria-hidden="true" style="color: #e5583c; padding: 0 6px; font-size: 17px; line-height: 1.5">•</span><span aria-hidden="true" style="display: inline-flex; align-items: baseline"><a href="vacatures.html" class="bitem" aria-hidden="true" tabindex="-1" style="display: inline-flex; align-items: baseline; gap: 12px; padding: 0 22px; white-space: nowrap; font-size: 17px; line-height: 1.5; letter-spacing: -0.01em; color: #f1ede7; text-decoration: none"><b style="color: #f1ede7">Quality engineer composites, Breda</b><span aria-hidden="true" style="color: #8f887d">·</span><span>€52–62k</span><span aria-hidden="true" style="color: #8f887d">·</span><span>27 days</span><span aria-hidden="true" style="color: #8f887d">·</span><span><span style="color: #e5583c; font-weight: 700">+</span> €2,500 training budget</span><span aria-hidden="true" style="color: #8f887d">·</span><span><span style="color: #e5583c; font-weight: 700">−</span> industrial estate, hard without a car</span></a><span aria-hidden="true" style="color: #e5583c; padding: 0 6px; font-size: 17px; line-height: 1.5">•</span><a href="vacatures.html" class="bitem" aria-hidden="true" tabindex="-1" style="display: inline-flex; align-items: baseline; gap: 12px; padding: 0 22px; white-space: nowrap; font-size: 17px; line-height: 1.5; letter-spacing: -0.01em; color: #f1ede7; text-decoration: none"><b style="color: #f1ede7">Work planner E&amp;I, Tilburg</b><span aria-hidden="true" style="color: #8f887d">·</span><span>€48–58k</span><span aria-hidden="true" style="color: #8f887d">·</span><span>25 days</span><span aria-hidden="true" style="color: #8f887d">·</span><span><span style="color: #e5583c; font-weight: 700">+</span> 2 days working from home</span><span aria-hidden="true" style="color: #8f887d">·</span><span><span style="color: #e5583c; font-weight: 700">−</span> peak weeks around handovers</span></a><span aria-hidden="true" style="color: #e5583c; padding: 0 6px; font-size: 17px; line-height: 1.5">•</span><a href="vacatures.html" class="bitem" aria-hidden="true" tabindex="-1" style="display: inline-flex; align-items: baseline; gap: 12px; padding: 0 22px; white-space: nowrap; font-size: 17px; line-height: 1.5; letter-spacing: -0.01em; color: #f1ede7; text-decoration: none"><b style="color: #f1ede7">Engineering project lead, Eindhoven</b><span aria-hidden="true" style="color: #8f887d">·</span><span>€60–72k</span><span aria-hidden="true" style="color: #8f887d">·</span><span>26 days</span><span aria-hidden="true" style="color: #8f887d">·</span><span><span style="color: #e5583c; font-weight: 700">+</span> defence projects</span><span aria-hidden="true" style="color: #8f887d">·</span><span><span style="color: #e5583c; font-weight: 700">−</span> screening takes 2–3 months</span></a><span aria-hidden="true" style="color: #e5583c; padding: 0 6px; font-size: 17px; line-height: 1.5">•</span></span></div></div>
+<div data-bandreserve="" hidden><span style="display: inline-flex; align-items: baseline; gap: 14px; padding: 0 20px; white-space: nowrap; font-size: 17px; line-height: 1.5; letter-spacing: -0.01em"><span style="color: #8f887d; text-decoration: line-through; text-decoration-color: #e5583c; text-decoration-thickness: 2px">competitive salary</span><b style="color: #f1ede7">€52,000–62,000 gross per year</b><span aria-hidden="true" style="color: #e5583c">·</span></span><span style="display: inline-flex; align-items: baseline; gap: 14px; padding: 0 20px; white-space: nowrap; font-size: 17px; line-height: 1.5; letter-spacing: -0.01em"><span style="color: #8f887d; text-decoration: line-through; text-decoration-color: #e5583c; text-decoration-thickness: 2px">dynamic environment</span><b style="color: #f1ede7">industrial estate, hard without a car</b><span aria-hidden="true" style="color: #e5583c">·</span></span><span style="display: inline-flex; align-items: baseline; gap: 14px; padding: 0 20px; white-space: nowrap; font-size: 17px; line-height: 1.5; letter-spacing: -0.01em"><span style="color: #8f887d; text-decoration: line-through; text-decoration-color: #e5583c; text-decoration-thickness: 2px">challenging role</span><b style="color: #f1ede7">60% on the shop floor, one customer audit a month</b><span aria-hidden="true" style="color: #e5583c">·</span></span><span style="display: inline-flex; align-items: baseline; gap: 14px; padding: 0 20px; white-space: nowrap; font-size: 17px; line-height: 1.5; letter-spacing: -0.01em"><span style="color: #8f887d; text-decoration: line-through; text-decoration-color: #e5583c; text-decoration-thickness: 2px">enthusiastic team</span><b style="color: #f1ede7">the manager is new, the team is still finding its feet</b><span aria-hidden="true" style="color: #e5583c">·</span></span><span style="display: inline-flex; align-items: baseline; gap: 14px; padding: 0 20px; white-space: nowrap; font-size: 17px; line-height: 1.5; letter-spacing: -0.01em"><span style="color: #8f887d; text-decoration: line-through; text-decoration-color: #e5583c; text-decoration-thickness: 2px">great benefits package</span><b style="color: #f1ede7">27 days' holiday and a €2,500 training budget</b><span aria-hidden="true" style="color: #e5583c">·</span></span></div>
+</section>
+<section style="margin-top: 4px; display: flex; flex-wrap: wrap; gap: 4px">
+<a href="voor-kandidaten.html" style="position: relative; flex: 1 1 420px; min-height: 520px; display: flex; flex-direction: column; justify-content: flex-end; padding: 32px; text-decoration: none; color: #ffffff; overflow: hidden">
+<span class="f-kand" role="img" aria-label="Engineer working at two screens" style="position: absolute; inset: 0"></span>
+<span aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(20, 18, 16, 0.85) 0%, rgba(20, 18, 16, 0.2) 60%)"></span>
+<span style="position: relative; font-size: 44px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.05">I'm looking for work</span>
+<span style="position: relative; margin-top: 20px; font-weight: 700; color: #e5583c">For candidates →</span>
+</a>
+<a href="voor-bedrijven.html" style="position: relative; flex: 1 1 420px; min-height: 520px; display: flex; flex-direction: column; justify-content: flex-end; padding: 32px; text-decoration: none; color: #ffffff; overflow: hidden">
+<span class="f-lasser" role="img" aria-label="Welder at work in a metal workshop" style="position: absolute; inset: 0"></span>
+<span aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(20, 18, 16, 0.85) 0%, rgba(20, 18, 16, 0.2) 60%)"></span>
+<span style="position: relative; font-size: 44px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.05">I'm looking for people</span>
+<span style="position: relative; margin-top: 20px; font-weight: 700; color: #e5583c">For employers →</span>
+</a>
+</section>
+
+<section class="verhaal" style="max-width: 1160px; margin: 120px auto 0; padding: 0 24px">
+<h2 style="margin: 0; font-size: clamp(34px, 4.5vw, 56px); line-height: 1.05; letter-spacing: -0.035em; max-width: 760px">From first message to first day</h2>
+<div style="margin-top: 48px; display: flex; flex-wrap: wrap; gap: 48px 80px; align-items: flex-start">
+<div class="vh-stappen" style="flex: 999 1 480px; min-width: 0"><div class="st1" style="min-height: 460px; display: flex; flex-direction: column; justify-content: center; border-top: 1px solid #e0dbd3">
+<p style="margin: 0; font-size: 15px; font-weight: 700; color: #cf4318">Step 1</p>
+<h3 style="margin: 6px 0 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">You send a message</h3>
+<p style="margin: 14px 0 0; max-width: 460px; color: #45403a">No cover letter, no CV. A name and a question will do. You get a reply within 1 working day.</p>
+</div><div class="st2" style="min-height: 460px; display: flex; flex-direction: column; justify-content: center; border-top: 1px solid #e0dbd3">
+<p style="margin: 0; font-size: 15px; font-weight: 700; color: #cf4318">Step 2</p>
+<h3 style="margin: 6px 0 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">You approve your profile</h3>
+<p style="margin: 14px 0 0; max-width: 460px; color: #45403a">It only goes to the company once you've read it. No photo, no contact details.</p>
+</div><div class="st3" style="min-height: 460px; display: flex; flex-direction: column; justify-content: center; border-top: 1px solid #e0dbd3">
+<p style="margin: 0; font-size: 15px; font-weight: 700; color: #cf4318">Step 3</p>
+<h3 style="margin: 6px 0 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">You always know where you stand</h3>
+<p style="margin: 14px 0 0; max-width: 460px; color: #45403a">Even when there's no news. Each stage has a fixed maximum for how long it can go quiet.</p>
+</div><div class="st4" style="min-height: 460px; display: flex; flex-direction: column; justify-content: center; border-top: 1px solid #e0dbd3">
+<p style="margin: 0; font-size: 15px; font-weight: 700; color: #cf4318">Step 4</p>
+<h3 style="margin: 6px 0 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">The day after the interview, you know how it went</h3>
+<p style="margin: 14px 0 0; max-width: 460px; color: #45403a">Even if it's a no. Then you hear the real reason.</p>
+</div><div class="st5" style="min-height: 460px; display: flex; flex-direction: column; justify-content: center; border-top: 1px solid #e0dbd3">
+<p style="margin: 0; font-size: 15px; font-weight: 700; color: #cf4318">Step 5</p>
+<h3 style="margin: 6px 0 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">An offer without surprises</h3>
+<p style="margin: 14px 0 0; max-width: 460px; color: #45403a">What you're told still holds on your first day. That's why 9 out of 10 say yes.</p>
+</div></div>
+<div class="vh-tel" style="flex: 1 1 300px; align-self: stretch"><div class="sticky-phone" style="width: 300px; max-width: 100%; margin: 0 auto">
+<div class="tel-scherm" role="img" aria-label="Phone showing the messages from the process" style="height: 600px; border: 10px solid #141210; border-radius: 44px; background: #efebe5; overflow: hidden; display: flex; flex-direction: column">
+<div aria-hidden="true" style="position: relative; flex: none; height: 34px; display: flex; align-items: center; justify-content: space-between; padding: 2px 18px 0 24px; font-size: 13px; font-weight: 700; letter-spacing: -0.01em; color: #141210"><span>9:41</span><span class="notch" style="position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 118px; height: 25px; background: #141210; border-radius: 0 0 15px 15px"></span><span style="display: flex; align-items: center; gap: 5px"><svg width="16" height="10" viewBox="0 0 16 10" fill="#141210"><rect x="0" y="7" width="3" height="3" rx="0.7"></rect><rect x="4.3" y="5" width="3" height="5" rx="0.7"></rect><rect x="8.6" y="2.6" width="3" height="7.4" rx="0.7"></rect><rect x="12.9" y="0" width="3" height="10" rx="0.7"></rect></svg><svg width="14" height="10" viewBox="0 0 14 10" fill="none" stroke="#141210" stroke-width="1.6" stroke-linecap="round"><path d="M1 3.6a8.5 8.5 0 0 1 12 0"></path><path d="M3.2 5.9a5.3 5.3 0 0 1 7.6 0"></path><circle cx="7" cy="8.4" r="0.9" fill="#141210" stroke="none"></circle></svg><svg width="24" height="11" viewBox="0 0 24 11" fill="none"><rect x="0.6" y="0.6" width="20.5" height="9.8" rx="2.8" stroke="#141210" stroke-opacity="0.4" stroke-width="1.1"></rect><rect x="2.2" y="2.2" width="15" height="6.6" rx="1.6" fill="#141210"></rect><path d="M22.5 3.8v3.4c.7-.3 1.1-1 1.1-1.7s-.4-1.4-1.1-1.7z" fill="#141210" fill-opacity="0.4"></path></svg></span></div>
+<div style="flex: 1; min-height: 0; overflow: hidden; padding: 6px 12px 10px; display: flex; flex-direction: column; justify-content: flex-end"><div class="m1" style="margin-top: 8px; max-height: 260px; overflow: hidden; flex: none; align-self: flex-start; max-width: 82%; background: #dcd6cc; border-radius: 12px 12px 12px 2px; padding: 10px 12px; font-size: 14px; line-height: 1.4">Hi! I saw the quality engineer vacancy. Would it suit me?</div><div class="m1" style="margin-top: 8px; max-height: 260px; overflow: hidden; flex: none; align-self: flex-end; max-width: 82%; background: #ffffff; border-radius: 12px 12px 2px 12px; padding: 10px 12px; font-size: 14px; line-height: 1.4">Hi Sanne, great to hear from you! Can I call you tomorrow at 17:30? Then you get the full story on the job.</div><div class="m2" style="margin-top: 8px; max-height: 260px; overflow: hidden; flex: none; align-self: flex-end; max-width: 82%; background: #ffffff; border-radius: 12px 12px 2px 12px; padding: 10px 12px; font-size: 14px; line-height: 1.4">Your profile is ready. Could you read it? It only goes to [Client] once you're happy with it.</div><div class="m2" style="margin-top: 8px; max-height: 260px; overflow: hidden; flex: none; align-self: flex-start; max-width: 82%; background: #dcd6cc; border-radius: 12px 12px 12px 2px; padding: 10px 12px; font-size: 14px; line-height: 1.4">Great, one thing: I want 36 hours. Otherwise fine!</div><div class="m2" style="margin-top: 8px; max-height: 260px; overflow: hidden; flex: none; align-self: flex-end; max-width: 82%; background: #ffffff; border-radius: 12px 12px 2px 12px; padding: 10px 12px; font-size: 14px; line-height: 1.4">Updated and sent. You'll know by Thursday at the latest whether there's an interview.</div><div class="m3" style="margin-top: 8px; max-height: 260px; overflow: hidden; flex: none; align-self: flex-end; max-width: 82%; background: #ffffff; border-radius: 12px 12px 2px 12px; padding: 10px 12px; font-size: 14px; line-height: 1.4">Quick update, even though there's no news yet. [Client] needs more time, I've asked for an answer before Friday. You'll hear from me by 17:00 on Friday at the latest.</div><div class="m4" style="margin-top: 8px; max-height: 260px; overflow: hidden; flex: none; align-self: flex-end; max-width: 82%; background: #ffffff; border-radius: 12px 12px 2px 12px; padding: 10px 12px; font-size: 14px; line-height: 1.4">They'd like to see you once more. Their doubt: little experience with audits. Thursday 10:00?</div><div class="m5" style="margin-top: 8px; max-height: 260px; overflow: hidden; flex: none; align-self: flex-end; max-width: 82%; background: #ffffff; border-radius: 12px 12px 2px 12px; padding: 10px 12px; font-size: 14px; line-height: 1.4">Offer in: €58,000, 36 hours, start 1 March. Exactly what we discussed. Shall we go through it tonight?</div><div class="m5" style="margin-top: 8px; max-height: 260px; overflow: hidden; flex: none; align-self: flex-start; max-width: 82%; background: #dcd6cc; border-radius: 12px 12px 12px 2px; padding: 10px 12px; font-size: 14px; line-height: 1.4">Yes, please!</div></div>
+<div aria-hidden="true" style="flex: none; height: 18px; display: grid; place-items: center"><span style="width: 96px; height: 4px; border-radius: 2px; background: #141210"></span></div>
+</div>
+</div></div>
+</div>
+</section>
+<div aria-hidden="true" style="max-width: 1160px; margin: 88px auto 0; padding: 0 24px"><div style="border-top: 1px solid #e0dbd3"></div></div>
+
+
+
+<section style="max-width: 1160px; margin: 88px auto 0; padding: 0 24px; display: flex; flex-wrap: wrap; gap: 24px 64px; align-items: center">
+<h2 style="flex: 1 1 280px; margin: 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">A promise is a promise</h2>
+<div style="flex: 999 1 560px; min-width: 0; max-width: 720px; display: flex; flex-wrap: wrap; gap: 24px 48px; align-items: center">
+<svg role="img" aria-label="Pie chart: 92% of commitments kept on time, 8% late (sample data)" viewBox="0 0 100 100" style="width: 240px; height: 240px; flex-shrink: 0; transform: rotate(-90deg)">
+<circle cx="50" cy="50" r="50" fill="#e0dbd3"></circle>
+<circle class="pie" cx="50" cy="50" r="25.15" fill="none" stroke="#cf4318" stroke-width="50.3" stroke-dasharray="145.4 158"></circle>
+</svg>
+<div style="flex: 1 1 260px">
+<p style="margin: 0; display: flex; align-items: center; gap: 10px; font-weight: 700"><span aria-hidden="true" style="width: 14px; height: 14px; background: #cf4318; flex-shrink: 0"></span>92% kept on time</p>
+<p style="margin: 6px 0 0; display: flex; align-items: center; gap: 10px; color: #45403a"><span aria-hidden="true" style="width: 14px; height: 14px; background: #e0dbd3; flex-shrink: 0"></span>8% late</p>
+<p style="margin: 20px 0 0; font-size: 16px; color: #45403a">Every commitment from the past 12 weeks: an update, a call, feedback on the agreed day. Updated every week, even when it doesn't look good.</p>
+<p style="margin: 10px 0 0; font-size: 13px; color: #5f5a52">Sample data until there are 12 weeks of real figures.</p>
+</div>
+</div>
+</section>
+<div aria-hidden="true" style="max-width: 1160px; margin: 88px auto 0; padding: 0 24px"><div style="border-top: 1px solid #e0dbd3"></div></div>
+
+<section style="max-width: 1160px; margin: 88px auto 0; padding: 0 24px; display: flex; flex-wrap: wrap; gap: 24px 64px">
+<h2 style="flex: 1 1 280px; margin: 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">Even when it didn't work out</h2>
+<div style="flex: 999 1 560px; min-width: 0; max-width: 720px">
+<p style="margin: 0; color: #45403a">After every process, people are asked how it was, whether they started or were turned down. With permission, the answer goes here, anonymously.</p>
+<figure style="margin: 32px 0 0; padding: 0 0 0 24px; border-left: 3px solid #cf4318"><blockquote style="margin: 0; font-size: 24px; line-height: 1.4">"[Quote from a rejected candidate]"</blockquote><figcaption style="margin-top: 10px; font-size: 16px; color: #5f5a52">Work planner, not selected</figcaption></figure>
+<figure style="margin: 32px 0 0; padding: 0 0 0 24px; border-left: 3px solid #cf4318"><blockquote style="margin: 0; font-size: 24px; line-height: 1.4">"[Quote from a client]"</blockquote><figcaption style="margin-top: 10px; font-size: 16px; color: #5f5a52">[Role], [company]</figcaption></figure>
+</div>
+</section>
+<div aria-hidden="true" style="max-width: 1160px; margin: 88px auto 0; padding: 0 24px"><div style="border-top: 1px solid #e0dbd3"></div></div>
+
+<section style="max-width: 1160px; margin: 88px auto 0; padding: 0 24px">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 12px"><h2 style="margin: 0 auto 0 0; font-size: 34px; letter-spacing: -0.03em">Open vacancies</h2><a href="vacatures.html" style="font-weight: 700">All vacancies →</a></div>
+<div class="as car" data-carousel="" data-klaar-wacht="" style="position: relative; margin-top: 28px; display: flex; gap: 20px; overflow-x: auto"><a href="vacatures.html" aria-hidden="true" tabindex="-1" style="flex: 0 0 min(380px, 85%); text-decoration: none; color: #141210; background: #ffffff; border: 1px solid #e0dbd3">
+<span class="f-home" role="img" aria-label="Shop floor" style="display: block; aspect-ratio: 16 / 9"></span>
+<span style="display: block; padding: 20px"><b style="display: block; font-size: 21px">Quality engineer composites</b><span style="display: block; margin-top: 4px; font-size: 16px; color: #5f5a52">Breda · €52,000–62,000</span><span style="display: block; margin-top: 12px; font-size: 16px; color: #cf4318">Downside: industrial estate, hard without a car</span></span>
+</a><a href="vacatures.html" aria-hidden="true" tabindex="-1" style="flex: 0 0 min(380px, 85%); text-decoration: none; color: #141210; background: #ffffff; border: 1px solid #e0dbd3">
+<span class="f-vac" role="img" aria-label="Shop floor" style="display: block; aspect-ratio: 16 / 9"></span>
+<span style="display: block; padding: 20px"><b style="display: block; font-size: 21px">Work planner E&amp;I</b><span style="display: block; margin-top: 4px; font-size: 16px; color: #5f5a52">Tilburg · €48,000–58,000</span><span style="display: block; margin-top: 12px; font-size: 16px; color: #cf4318">Downside: peak weeks around handovers</span></span>
+</a><a href="vacatures.html" aria-hidden="true" tabindex="-1" style="flex: 0 0 min(380px, 85%); text-decoration: none; color: #141210; background: #ffffff; border: 1px solid #e0dbd3">
+<span class="f-lasser" role="img" aria-label="Shop floor" style="display: block; aspect-ratio: 16 / 9"></span>
+<span style="display: block; padding: 20px"><b style="display: block; font-size: 21px">Engineering project lead</b><span style="display: block; margin-top: 4px; font-size: 16px; color: #5f5a52">Eindhoven · €60,000–72,000</span><span style="display: block; margin-top: 12px; font-size: 16px; color: #cf4318">Downside: screening takes 2–3 months</span></span>
+</a><a href="vacatures.html" style="flex: 0 0 min(380px, 85%); text-decoration: none; color: #141210; background: #ffffff; border: 1px solid #e0dbd3">
+<span class="f-home" role="img" aria-label="Shop floor" style="display: block; aspect-ratio: 16 / 9"></span>
+<span style="display: block; padding: 20px"><b style="display: block; font-size: 21px">Quality engineer composites</b><span style="display: block; margin-top: 4px; font-size: 16px; color: #5f5a52">Breda · €52,000–62,000</span><span style="display: block; margin-top: 12px; font-size: 16px; color: #cf4318">Downside: industrial estate, hard without a car</span></span>
+</a><a href="vacatures.html" style="flex: 0 0 min(380px, 85%); text-decoration: none; color: #141210; background: #ffffff; border: 1px solid #e0dbd3">
+<span class="f-vac" role="img" aria-label="Shop floor" style="display: block; aspect-ratio: 16 / 9"></span>
+<span style="display: block; padding: 20px"><b style="display: block; font-size: 21px">Work planner E&amp;I</b><span style="display: block; margin-top: 4px; font-size: 16px; color: #5f5a52">Tilburg · €48,000–58,000</span><span style="display: block; margin-top: 12px; font-size: 16px; color: #cf4318">Downside: peak weeks around handovers</span></span>
+</a><a href="vacatures.html" style="flex: 0 0 min(380px, 85%); text-decoration: none; color: #141210; background: #ffffff; border: 1px solid #e0dbd3">
+<span class="f-lasser" role="img" aria-label="Shop floor" style="display: block; aspect-ratio: 16 / 9"></span>
+<span style="display: block; padding: 20px"><b style="display: block; font-size: 21px">Engineering project lead</b><span style="display: block; margin-top: 4px; font-size: 16px; color: #5f5a52">Eindhoven · €60,000–72,000</span><span style="display: block; margin-top: 12px; font-size: 16px; color: #cf4318">Downside: screening takes 2–3 months</span></span>
+</a><a href="vacatures.html" aria-hidden="true" tabindex="-1" style="flex: 0 0 min(380px, 85%); text-decoration: none; color: #141210; background: #ffffff; border: 1px solid #e0dbd3">
+<span class="f-home" role="img" aria-label="Shop floor" style="display: block; aspect-ratio: 16 / 9"></span>
+<span style="display: block; padding: 20px"><b style="display: block; font-size: 21px">Quality engineer composites</b><span style="display: block; margin-top: 4px; font-size: 16px; color: #5f5a52">Breda · €52,000–62,000</span><span style="display: block; margin-top: 12px; font-size: 16px; color: #cf4318">Downside: industrial estate, hard without a car</span></span>
+</a><a href="vacatures.html" aria-hidden="true" tabindex="-1" style="flex: 0 0 min(380px, 85%); text-decoration: none; color: #141210; background: #ffffff; border: 1px solid #e0dbd3">
+<span class="f-vac" role="img" aria-label="Shop floor" style="display: block; aspect-ratio: 16 / 9"></span>
+<span style="display: block; padding: 20px"><b style="display: block; font-size: 21px">Work planner E&amp;I</b><span style="display: block; margin-top: 4px; font-size: 16px; color: #5f5a52">Tilburg · €48,000–58,000</span><span style="display: block; margin-top: 12px; font-size: 16px; color: #cf4318">Downside: peak weeks around handovers</span></span>
+</a><a href="vacatures.html" aria-hidden="true" tabindex="-1" style="flex: 0 0 min(380px, 85%); text-decoration: none; color: #141210; background: #ffffff; border: 1px solid #e0dbd3">
+<span class="f-lasser" role="img" aria-label="Shop floor" style="display: block; aspect-ratio: 16 / 9"></span>
+<span style="display: block; padding: 20px"><b style="display: block; font-size: 21px">Engineering project lead</b><span style="display: block; margin-top: 4px; font-size: 16px; color: #5f5a52">Eindhoven · €60,000–72,000</span><span style="display: block; margin-top: 12px; font-size: 16px; color: #cf4318">Downside: screening takes 2–3 months</span></span>
+</a>
+</div>
+</section>
+
+<section aria-label="What clients say" style="margin-top: 112px">
+<div style="max-width: 1160px; margin: 0 auto; padding: 0 24px; text-align: center">
+<h2 style="margin: 0; font-size: 34px; letter-spacing: -0.03em">What clients say</h2>
+</div>
+<div class="qwrap as" data-autoscroll="" style="margin-top: 36px; overflow-x: auto">
+<div class="qband" style="display: flex; width: max-content; align-items: flex-start"><a href="cases.html#samsung" style="flex: 0 0 auto; width: 520px; padding: 0 48px; text-align: center; text-decoration: none; color: #141210">
+<span style="display: block; font-size: 15px; font-weight: 700; color: #cf4318">Samsung SDS</span>
+<span style="display: block; margin-top: 10px; font-size: 26px; line-height: 1.35; letter-spacing: -0.01em">"[One sentence from the client in the case study]"</span>
+<span style="display: block; margin-top: 10px; font-size: 15px; color: #5f5a52">93 hires in 12 months · Read the case study →</span>
+</a><a href="cases.html#hightechxl" style="flex: 0 0 auto; width: 520px; padding: 0 48px; text-align: center; text-decoration: none; color: #141210">
+<span style="display: block; font-size: 15px; font-weight: 700; color: #cf4318">HighTechXL</span>
+<span style="display: block; margin-top: 10px; font-size: 26px; line-height: 1.35; letter-spacing: -0.01em">"[One sentence from the client in the case study]"</span>
+<span style="display: block; margin-top: 10px; font-size: 15px; color: #5f5a52">32 entrepreneurs placed, together with TNO · Read the case study →</span>
+</a><a href="cases.html#searchx" style="flex: 0 0 auto; width: 520px; padding: 0 48px; text-align: center; text-decoration: none; color: #141210">
+<span style="display: block; font-size: 15px; font-weight: 700; color: #cf4318">Search X</span>
+<span style="display: block; margin-top: 10px; font-size: 26px; line-height: 1.35; letter-spacing: -0.01em">"[One sentence from the client in the case study]"</span>
+<span style="display: block; margin-top: 10px; font-size: 15px; color: #5f5a52">16 data and tech professionals placed · Read the case study →</span>
+</a><a href="cases.html#airborne" style="flex: 0 0 auto; width: 520px; padding: 0 48px; text-align: center; text-decoration: none; color: #141210">
+<span style="display: block; font-size: 15px; font-weight: 700; color: #cf4318">Airborne Aerospace</span>
+<span style="display: block; margin-top: 10px; font-size: 26px; line-height: 1.35; letter-spacing: -0.01em">"[One sentence from the client in the case study]"</span>
+<span style="display: block; margin-top: 10px; font-size: 15px; color: #5f5a52">Recruitment in composites · Read the case study →</span>
+</a><span aria-hidden="true" style="display: flex; align-items: flex-start"><a href="cases.html#samsung" tabindex="-1" style="flex: 0 0 auto; width: 520px; padding: 0 48px; text-align: center; text-decoration: none; color: #141210">
+<span style="display: block; font-size: 15px; font-weight: 700; color: #cf4318">Samsung SDS</span>
+<span style="display: block; margin-top: 10px; font-size: 26px; line-height: 1.35; letter-spacing: -0.01em">"[One sentence from the client in the case study]"</span>
+<span style="display: block; margin-top: 10px; font-size: 15px; color: #5f5a52">93 hires in 12 months · Read the case study →</span>
+</a><a href="cases.html#hightechxl" tabindex="-1" style="flex: 0 0 auto; width: 520px; padding: 0 48px; text-align: center; text-decoration: none; color: #141210">
+<span style="display: block; font-size: 15px; font-weight: 700; color: #cf4318">HighTechXL</span>
+<span style="display: block; margin-top: 10px; font-size: 26px; line-height: 1.35; letter-spacing: -0.01em">"[One sentence from the client in the case study]"</span>
+<span style="display: block; margin-top: 10px; font-size: 15px; color: #5f5a52">32 entrepreneurs placed, together with TNO · Read the case study →</span>
+</a><a href="cases.html#searchx" tabindex="-1" style="flex: 0 0 auto; width: 520px; padding: 0 48px; text-align: center; text-decoration: none; color: #141210">
+<span style="display: block; font-size: 15px; font-weight: 700; color: #cf4318">Search X</span>
+<span style="display: block; margin-top: 10px; font-size: 26px; line-height: 1.35; letter-spacing: -0.01em">"[One sentence from the client in the case study]"</span>
+<span style="display: block; margin-top: 10px; font-size: 15px; color: #5f5a52">16 data and tech professionals placed · Read the case study →</span>
+</a><a href="cases.html#airborne" tabindex="-1" style="flex: 0 0 auto; width: 520px; padding: 0 48px; text-align: center; text-decoration: none; color: #141210">
+<span style="display: block; font-size: 15px; font-weight: 700; color: #cf4318">Airborne Aerospace</span>
+<span style="display: block; margin-top: 10px; font-size: 26px; line-height: 1.35; letter-spacing: -0.01em">"[One sentence from the client in the case study]"</span>
+<span style="display: block; margin-top: 10px; font-size: 15px; color: #5f5a52">Recruitment in composites · Read the case study →</span>
+</a></span></div>
+</div>
+<p style="margin: 28px 0 0; text-align: center; font-size: 16px"><a href="cases.html" style="font-weight: 700">All case studies →</a></p>
+</section>
+<div style="height: 112px"></div>
+
+
+
+</div>
+<footer class="ft" style="font-family: 'Schibsted Grotesk', system-ui, sans-serif; background: #141210; color: #bdb6ab; font-size: 16px; line-height: 1.6">
+<div style="max-width: 1160px; margin: 0 auto; padding: 64px 24px 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 40px 48px">
+<div>
+<a href="index.html" aria-label="Het Eerlijke Verhaal, to the home page" style="display: inline-block; color: #f1ede7; text-decoration: none; font-size: 40px; line-height: 0.95; letter-spacing: -0.03em"><span style="display: block; font-weight: 400">Het</span><span style="display: block; font-weight: 800">Eerlijke</span><span style="display: block; font-weight: 400">Verhaal<span style="color: #e5583c">.</span></span></a>
+<p style="margin: 22px 0 0">Recruitment of degree-level engineers for manufacturing SMEs in the southern Netherlands.</p>
+<div style="display: flex; gap: 8px; margin-top: 18px"><a href="https://wa.me/31600000000" aria-label="Send a WhatsApp message" style="display: inline-grid; place-items: center; width: 44px; height: 44px; border: 1px solid #3b3630; border-radius: 6px; color: #f1ede7; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.3 7.9L3 21l1.1-4.6A9 9 0 1 1 21 12z"></path></svg></a><a href="tel:+31600000000" aria-label="Call" style="display: inline-grid; place-items: center; width: 44px; height: 44px; border: 1px solid #3b3630; border-radius: 6px; color: #f1ede7; text-decoration: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg></a><a href="mailto:info@heteerlijkeverhaal.com" aria-label="Send an email" style="display: inline-grid; place-items: center; width: 44px; height: 44px; border: 1px solid #3b3630; border-radius: 6px; color: #f1ede7; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg></a></div>
+</div>
+<nav aria-label="Footer pages">
+<p style="margin: 0 0 14px; font-size: 16px; font-weight: 700; color: #f1ede7">Pages</p>
+<ul style="margin: 0; padding: 0; list-style: none; display: grid; gap: 6px">
+<li><a href="vacatures.html" style="color: #f1ede7; text-decoration: none">Vacancies</a></li>
+<li><a href="voor-bedrijven.html" style="color: #f1ede7; text-decoration: none">For employers</a></li>
+<li><a href="voor-kandidaten.html" style="color: #f1ede7; text-decoration: none">For candidates</a></li>
+<li><a href="cases.html" style="color: #f1ede7; text-decoration: none">Case studies</a></li>
+<li><a href="over.html" style="color: #f1ede7; text-decoration: none">About</a></li>
+</ul>
+</nav>
+<div>
+<p style="margin: 0 0 14px; font-size: 16px; font-weight: 700; color: #f1ede7">Contact</p>
+<p style="margin: 0">[Street and number]<br>[Postcode] Breda</p>
+<p style="margin: 10px 0 0"><a href="tel:+31600000000" style="color: #f1ede7; text-decoration: none">+31 6 [NUMBER]</a><br><a href="mailto:info@heteerlijkeverhaal.com" style="color: #f1ede7; text-decoration: none">[email address]</a></p>
+<p style="margin: 10px 0 0">Weekdays 09:00–17:00</p>
+</div>
+<div>
+<p style="margin: 0 0 14px; font-size: 16px; font-weight: 700; color: #f1ede7">Follow</p>
+<p style="margin: 0"><a href="#" style="color: #f1ede7; text-decoration: none">LinkedIn</a></p>
+<p style="margin: 0 0 14px; font-size: 16px; font-weight: 700; color: #f1ede7; margin-top: 24px">Company details</p>
+<p style="margin: 0">KvK (Chamber of Commerce) [NUMBER]<br>VAT [NUMBER]</p>
+</div>
+</div>
+<div style="border-top: 1px solid #3b3630">
+<div style="max-width: 1160px; margin: 0 auto; padding: 20px 24px 28px; display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 14px">
+<span style="margin-right: auto">© 2027 Het <b>Eerlijke</b> Verhaal</span>
+<a href="privacy.html" style="color: #f1ede7; text-decoration: none">Privacy notice</a>
+<a href="#" style="color: #f1ede7; text-decoration: none">Terms and conditions</a>
+<a href="privacy.html#cookies" style="color: #f1ede7; text-decoration: none">Cookies</a>
+<a href="over.html" style="color: #f1ede7; text-decoration: none">How AI is used</a>
+</div>
+<p style="max-width: 1160px; margin: 0 auto; padding: 0 24px 28px; font-size: 13px; color: #8f887d">Candidate data is deleted 4 weeks after the process ends, or after 1 year if you said yes to that.</p>
+</div>
+</footer>
+</div>
+<script>
+function heAutoscroll(root){
+var rm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var speed=23,prev=null,raf=0;
+var st=[].slice.call(root.querySelectorAll('[data-autoscroll]')).map(function(el){
+var s={el:el,pos:el.scrollLeft,last:el.scrollLeft,hover:false,until:0};
+var hold=function(){s.until=performance.now()+2500;};
+el.addEventListener('mouseenter',function(){s.hover=true;});
+el.addEventListener('mouseleave',function(){s.hover=false;});
+el.addEventListener('focusin',function(){s.hover=true;});
+el.addEventListener('focusout',function(){s.hover=false;});
+el.addEventListener('touchstart',hold,{passive:true});
+el.addEventListener('touchmove',hold,{passive:true});
+el.addEventListener('wheel',hold,{passive:true});
+return s;});
+function tick(t){
+var dt=prev===null?0:Math.min(t-prev,100)/1000;prev=t;
+st.forEach(function(s){
+var el=s.el,half=el.scrollWidth/2;
+if(half<el.clientWidth)return;
+if(Math.abs(el.scrollLeft-s.last)>1.5)s.pos=el.scrollLeft;
+if(!rm&&!s.hover&&t>s.until)s.pos+=speed*dt;
+if(s.pos>=half)s.pos-=half;
+if(s.pos<0)s.pos+=half;
+if(Math.abs(el.scrollLeft-s.pos)>=0.5)el.scrollLeft=s.pos;
+s.last=el.scrollLeft;});
+raf=requestAnimationFrame(tick);}
+raf=requestAnimationFrame(tick);
+return function(){cancelAnimationFrame(raf);};}
+function heCarousel(root){
+var rm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var stops=[];
+[].slice.call(root.querySelectorAll('[data-carousel]')).forEach(function(el){
+var items=[].slice.call(el.children),n=items.length/3,act=n,anim=0,busy=false,hover=false,touching=false,lastUser=0,ignoreUntil=0,snapT=0,tick=0;
+el.classList.add('car-js');
+function center(i){var it=items[i];return it.offsetLeft+it.offsetWidth/2-el.clientWidth/2;}
+function mark(){items.forEach(function(it,k){it.classList.toggle('is-act',k===act);});}
+function jump(i){el.classList.add('car-nt');act=i;mark();ignoreUntil=performance.now()+80;el.scrollLeft=center(i);requestAnimationFrame(function(){requestAnimationFrame(function(){el.classList.remove('car-nt');});});}
+function wrap(){if(act>=2*n)jump(act-n);else if(act<n)jump(act+n);}
+function go(i,dur){cancelAnimationFrame(anim);act=i;mark();var from=el.scrollLeft,to=center(i);
+if(!dur||rm||Math.abs(to-from)<1){ignoreUntil=performance.now()+80;el.scrollLeft=to;wrap();return;}
+busy=true;var t0=null;
+function step(t){if(t0===null)t0=t;var p=Math.min((t-t0)/dur,1),e=p<.5?2*p*p:1-Math.pow(-2*p+2,2)/2;el.scrollLeft=from+(to-from)*e;
+if(p<1)anim=requestAnimationFrame(step);else{busy=false;ignoreUntil=performance.now()+80;wrap();}}
+anim=requestAnimationFrame(step);}
+function nearest(){var mid=el.scrollLeft+el.clientWidth/2,best=act,bd=1e9;items.forEach(function(it,k){var d=Math.abs(it.offsetLeft+it.offsetWidth/2-mid);if(d<bd){bd=d;best=k;}});return best;}
+el.addEventListener('scroll',function(){if(busy||performance.now()<ignoreUntil)return;lastUser=performance.now();clearTimeout(snapT);snapT=setTimeout(function(){if(!touching)go(nearest(),200);},140);},{passive:true});
+el.addEventListener('touchstart',function(){touching=true;lastUser=performance.now();},{passive:true});
+el.addEventListener('touchend',function(){touching=false;lastUser=performance.now();clearTimeout(snapT);snapT=setTimeout(function(){go(nearest(),200);},140);},{passive:true});
+el.addEventListener('mouseenter',function(){hover=true;});
+el.addEventListener('mouseleave',function(){hover=false;});
+el.addEventListener('focusin',function(e){hover=true;var k=items.indexOf(e.target.closest?e.target.closest('[data-carousel] > *'):e.target);if(k>=0)go(k,200);});
+el.addEventListener('focusout',function(){hover=false;});
+window.addEventListener('resize',function(){jump(act);});
+jump(n);
+if(!rm)tick=setInterval(function(){if(hover||touching||busy||performance.now()-lastUser<3000)return;go(act+1,200);},3000);
+stops.push(function(){clearInterval(tick);cancelAnimationFrame(anim);});});
+return function(){stops.forEach(function(f){f();});};}
+heAutoscroll(document);
+</script>
+<script>
+function heVacatures(){
+var EN=/^en/i.test(document.documentElement.lang||''),ROOT=EN?'../':'';
+var L=EN?{nadeel:'Downside: ',bruto:' gross per year',dagen:' days',bij:'At ',vb:' Sample vacancy.',in:' in ',weg:'This vacancy is no longer online',wegT:'Vacancy not found',wegP:'It has been filled or withdrawn. A vacancy that is no longer open comes down straight away.',alle:'← All open vacancies'}:{nadeel:'Nadeel: ',bruto:' bruto per jaar',dagen:' dagen',bij:'Bij ',vb:' Voorbeeldvacature.',in:' in ',weg:'Deze vacature is niet meer online',wegT:'Vacature niet gevonden',wegP:'Hij is vervuld of ingetrokken. Een vacature die niet meer open is, haal ik meteen weg.',alle:'← Alle open vacatures'};
+function pad(u){return u&&!/^(https?:|\/|data:)/.test(u)?ROOT+u:u;}
+var NICHE={'defensie-aerospace':'Defensie & aerospace','energie-installatie':'Energie & installatie','bouw':'Bouw'};
+function q(s,r){return (r||document).querySelector(s);}
+function qa(s,r){return [].slice.call((r||document).querySelectorAll(s));}
+function euro(n){return n.toLocaleString(EN?'en-GB':'nl-NL');}
+function salaris(v){if(!v.salaris_min)return '';return (EN?'€':'€ ')+euro(v.salaris_min)+(v.salaris_max&&v.salaris_max!==v.salaris_min?'–'+euro(v.salaris_max):'');}
+function dagen(v){if(!v.online_sinds)return '';var d=Math.floor((Date.now()-new Date(v.online_sinds+'T00:00:00').getTime())/864e5);if(EN){if(d<1)return 'online today';return d===1?'online for 1 day':'online for '+d+' days';}if(d<1)return 'vandaag online';return d===1?'1 dag online':d+' dagen online';}
+function link(v){return 'vacature.html?id='+encodeURIComponent(v.id);}
+function fill(el,list){el.innerHTML='';(list||[]).forEach(function(t){var li=document.createElement('li');li.textContent=t;el.appendChild(li);});}
+function liStyle(el){var f=el.querySelector('li');return f?f.getAttribute('style'):'';}
+function fillStyled(el,list){var st=liStyle(el);el.innerHTML='';(list||[]).forEach(function(t){var li=document.createElement('li');if(st)li.setAttribute('style',st);li.textContent=t;el.appendChild(li);});}
+function textReplace(el,from,to){var w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT),n;while((n=w.nextNode()))if(n.nodeValue.indexOf(from)>=0)n.nodeValue=n.nodeValue.split(from).join(to);}
+function show(el,on){if(el)el.hidden=!on;}
+return fetch(ROOT+'vacatures.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json();}).catch(function(){return {vacatures:[]};}).then(function(data){
+var all=(data.vacatures||[]).filter(function(v){return v&&v.id&&(v.status||'open')==='open';}).map(function(v){var o={},k;for(k in v)o[k]=v[k];if(EN&&v.en)for(k in v.en)if(v.en[k]!==''||k==='nog_niet_bekend')o[k]=v.en[k];if(o.foto)o.foto=pad(o.foto);return o;});
+var voorbeeld=all.some(function(v){return v.voorbeeld;});
+
+/* home */
+var car=q('[data-carousel]');
+if(car){var sec=car.closest('section');
+ if(!all.length){if(sec)sec.hidden=true;}
+ else{var tpl=car.children[Math.floor(car.children.length/3)]||car.children[0];tpl=tpl.cloneNode(true);car.innerHTML='';
+  var sets=all.length>=3?3:1;if(sets===1){car.removeAttribute('data-carousel');car.style.justifyContent='center';}
+  for(var s=0;s<sets;s++)all.forEach(function(v){var a=tpl.cloneNode(true);a.href=link(v);
+   if(sets===3&&s!==1){a.setAttribute('aria-hidden','true');a.setAttribute('tabindex','-1');}else{a.removeAttribute('aria-hidden');a.removeAttribute('tabindex');}
+   var ph=a.querySelector('[role="img"]');if(ph&&v.foto){ph.style.backgroundImage='url("'+v.foto+'")';ph.setAttribute('aria-label',v.foto_alt||v.titel);}
+   var b=a.querySelector('b');if(b)b.textContent=v.titel;
+   var spans=qa(':scope > span > span',a);if(spans[0])spans[0].textContent=[v.plaats,salaris(v)].filter(Boolean).join(' · ');
+   if(spans[1]){spans[1].textContent=v.nadeel_kort?L.nadeel+v.nadeel_kort:'';}
+   car.appendChild(a);});}
+ car.setAttribute('data-klaar','');}
+
+/* lopende band */
+var band=q('[data-vacband]');
+if(band){
+ var tplA=band.querySelector('a.bitem'),sep=tplA?tplA.nextElementSibling:null;
+ function kort(x){return x.salaris_min?(EN?'€':'€ ')+Math.round(x.salaris_min/1000)+(x.salaris_max&&x.salaris_max!==x.salaris_min?'–'+Math.round(x.salaris_max/1000):'')+'k':'';}
+ function bouwItem(x,hid){var a=document.createElement('a');a.className='bitem';a.setAttribute('style',tplA.getAttribute('style'));a.href=link(x);if(hid){a.setAttribute('aria-hidden','true');a.setAttribute('tabindex','-1');}
+  var b=document.createElement('b');b.style.color='#f1ede7';b.textContent=x.titel+(x.plaats?', '+x.plaats:'');a.appendChild(b);
+  function dot(){var d=document.createElement('span');d.setAttribute('aria-hidden','true');d.style.color='#8f887d';d.textContent='·';a.appendChild(d);}
+  function stuk(teken,t){dot();var s=document.createElement('span');if(teken){var k=document.createElement('span');k.style.color='#e5583c';k.style.fontWeight='700';k.textContent=teken;s.appendChild(k);s.appendChild(document.createTextNode(' '+t));}else s.textContent=t;a.appendChild(s);}
+  if(kort(x))stuk('',kort(x));if(x.vakantiedagen)stuk('',x.vakantiedagen+L.dagen);if(x.voordeel_kort)stuk('+',x.voordeel_kort);if(x.nadeel_kort)stuk('−',x.nadeel_kort);
+  return a;}
+ if(all.length&&tplA){
+  var set=document.createElement('span');set.style.display='inline-flex';set.style.alignItems='baseline';
+  band.innerHTML='';band.appendChild(set);
+  function vul(hid,doel){all.forEach(function(x){doel.appendChild(bouwItem(x,hid));if(sep)doel.appendChild(sep.cloneNode(true));});}
+  vul(false,set);var n=0;while(set.scrollWidth<window.innerWidth+200&&n<8){vul(true,set);n++;}
+  var kopie=set.cloneNode(true);kopie.setAttribute('aria-hidden','true');[].slice.call(kopie.querySelectorAll('a')).forEach(function(a){a.setAttribute('aria-hidden','true');a.setAttribute('tabindex','-1');});band.appendChild(kopie);
+  band.style.animationDuration=Math.max(20,Math.round(set.scrollWidth/50))+'s';
+ }else if(!all.length){var res=q('[data-bandreserve]');if(res){var inner=document.createElement('span');inner.style.display='inline-flex';inner.innerHTML=res.innerHTML;band.innerHTML='';band.appendChild(inner);var k2=inner.cloneNode(true);k2.setAttribute('aria-hidden','true');band.appendChild(k2);}}
+}
+
+/* lijst */
+var ul=q('[data-v="lijst"]');
+if(ul){var tli=ul.querySelector('li').cloneNode(true);
+ var leeg=q('[data-v="leeg"]'),filters=q('[data-v="filters"]'),noot=q('[data-v="voorbeeldnoot"]'),geweigerd=qa('[data-v="geweigerd"]');
+ if(typeof data.geweigerd_dit_kwartaal==='number')geweigerd.forEach(function(g){g.textContent=data.geweigerd_dit_kwartaal;});
+ var nicheSel='alles',regioSel='';
+ function render(){var lijst=all.filter(function(v){return (nicheSel==='alles'||v.niche===nicheSel)&&(!regioSel||v.regio===regioSel);});
+  ul.innerHTML='';
+  lijst.forEach(function(v){var li=tli.cloneNode(true),a=li.querySelector('a');a.href=link(v);
+   var ph=a.querySelector('[role="img"]');if(ph){ph.innerHTML='';if(v.foto){ph.style.background='#d9d3ca url("'+v.foto+'") center/cover no-repeat';}ph.setAttribute('aria-label',v.foto_alt||v.titel);}
+   var col=a.children[1],sp=col?qa(':scope > span',col):[];
+   if(sp[0])sp[0].textContent=v.titel;
+   if(sp[1]){sp[1].textContent='';var parts=[v.plaats,v.uren_kort||v.uren,v.niveau].filter(Boolean).join(' · ');sp[1].appendChild(document.createTextNode(parts+(salaris(v)?' · ':'')));if(salaris(v)){var bb=document.createElement('b');bb.style.color='#141210';bb.textContent=salaris(v);sp[1].appendChild(bb);sp[1].appendChild(document.createTextNode(L.bruto));}}
+   if(sp[2]){var grey=sp[2].querySelector('span');sp[2].textContent=v.nadeel_kort?L.nadeel+v.nadeel_kort+' ':'';if(grey){grey.textContent=(v.nadeel_kort?'· ':'')+dagen(v);sp[2].appendChild(grey);}}
+   ul.appendChild(li);});
+  var none=!lijst.length;show(ul,!none);show(leeg,!all.length);
+  var geen=q('[data-v="geenfilter"]');show(geen,none&&all.length>0);
+  show(noot,voorbeeld&&!none);}
+ show(filters,all.length>1);
+ qa('[data-filter]').forEach(function(btn){btn.addEventListener('click',function(){nicheSel=btn.getAttribute('data-filter');
+  qa('[data-filter]').forEach(function(o){var on=o===btn;o.style.background=on?'#e5583c':'transparent';o.style.borderColor=on?'#e5583c':'#8f887d';o.style.color=on?'#ffffff':'#141210';o.style.fontWeight=on?'700':'600';o.setAttribute('aria-pressed',on?'true':'false');});render();});});
+ var sel=q('[data-regio]');if(sel)sel.addEventListener('change',function(){regioSel=sel.selectedIndex?sel.value:'';render();});
+ render();ul.setAttribute('data-klaar','');}
+
+/* detail */
+var titel=q('[data-v="titel"]');
+if(titel){var id=new URLSearchParams(location.search).get('id');var v=all.filter(function(x){return x.id===id;})[0];
+ var main=q('main');
+ if(!v){titel.textContent=L.weg;document.title=L.wegT+' · Het Eerlijke Verhaal';
+  if(main)main.innerHTML='<div style="margin-top: 48px; max-width: 700px"><p style="margin: 0; font-size: 23px; line-height: 1.5">'+L.wegP+'</p><p style="margin: 24px 0 0; font-size: 18px"><a href="vacatures.html">'+L.alle+'</a></p></div>';
+  qa('[data-klaar-wacht]').forEach(function(e){e.setAttribute('data-klaar','');});return;}
+ document.title=v.titel+(v.plaats?L.in+v.plaats:'')+' · Het Eerlijke Verhaal';
+ var md=q('meta[name="description"]');if(!md){md=document.createElement('meta');md.name='description';document.head.appendChild(md);}md.content=[v.titel,v.plaats,salaris(v)?salaris(v)+L.bruto:'',v.nadeel_kort?L.nadeel+v.nadeel_kort:''].filter(Boolean).join(' · ');
+ titel.textContent=v.titel;
+ var foto=q('[data-v="foto"]');if(foto&&v.foto)foto.style.backgroundImage='url("'+v.foto+'")';
+ var bron=q('[data-v="fotobron"]');if(bron)bron.textContent=v.foto_bron||'';
+ var intro=q('[data-v="intro"]');if(intro)intro.textContent=v.bedrijf?(L.bij+v.bedrijf+(v.over_bedrijf?', '+v.over_bedrijf:'')+'.'+(v.voorbeeld?L.vb:'')):'';
+ var meta=q('[data-v="meta"]');if(meta){var mt=meta.querySelectorAll('span'),sal=mt[2]?mt[2].getAttribute('style'):'';meta.innerHTML='';
+  [[v.plaats],[v.uren],[salaris(v)?salaris(v)+L.bruto:'',sal],[v.niveau],[v.start]].forEach(function(p){if(!p[0])return;var s=document.createElement('span');if(p[1])s.setAttribute('style',p[1]);s.textContent=p[0];meta.appendChild(s);});}
+ var sit=q('[data-v="situatie"]');if(sit)sit.textContent=v.situatie||'';
+ ['bezigheden','terug','eerlijk'].forEach(function(k){var el=q('[data-v="'+k+'"]');if(el)fillStyled(el,v[k]);});
+ var onb=q('[data-v="onbekend"]');if(onb){if(v.nog_niet_bekend){var bb=onb.querySelector('b');onb.textContent=' '+v.nog_niet_bekend;if(bb)onb.insertBefore(bb,onb.firstChild);}else onb.hidden=true;}
+ var proc=q('[data-v="proces"]');if(proc&&v.bedrijf){textReplace(proc,'[Klant]',v.bedrijf);textReplace(proc,'[Client]',v.bedrijf);}
+ if(!v.voorbeeld){var ld={'@context':'https://schema.org','@type':'JobPosting',title:v.titel,description:[v.situatie].concat(v.bezigheden||[],v.terug||[],v.eerlijk||[]).filter(Boolean).join('\n'),datePosted:v.online_sinds,employmentType:'FULL_TIME',hiringOrganization:{'@type':'Organization',name:v.bedrijf||'Het Eerlijke Verhaal'},jobLocation:{'@type':'Place',address:{'@type':'PostalAddress',addressLocality:v.plaats,addressCountry:'NL'}}};
+  if(v.salaris_min)ld.baseSalary={'@type':'MonetaryAmount',currency:'EUR',value:{'@type':'QuantitativeValue',minValue:v.salaris_min,maxValue:v.salaris_max||v.salaris_min,unitText:'YEAR'}};
+  var sc=document.createElement('script');sc.type='application/ld+json';sc.textContent=JSON.stringify(ld);document.head.appendChild(sc);}
+ qa('[data-taal]').forEach(function(a){a.href=a.getAttribute('href').split('?')[0]+location.search;});
+ qa('a[href="reageren.html"]').forEach(function(a){a.href='reageren.html?id='+encodeURIComponent(v.id);});
+ qa('[data-klaar-wacht]').forEach(function(e){e.setAttribute('data-klaar','');});}
+});}
+heVacatures().then(function(){heCarousel(document);});
+</script>
+</body>
+</html>
