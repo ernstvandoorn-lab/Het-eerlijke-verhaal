@@ -23,6 +23,11 @@ Gewone HTML-bestanden, geen installatie nodig. Zet de hele map online. `index.ht
 
 De map `en/` bevat dezelfde pagina's in Brits Engels (heteerlijkeverhaal.com/en/). Het vlaggetje rechtsboven wisselt tussen de twee talen, op dezelfde pagina. Zet de map `en/` mee online. Plekken die je invult, staan in het Engels als `[NUMBER]`, `[email address]`, `[Street and number]`: vervang die ook in `en/`.
 
+## Koppeling met Backstage
+
+- Vacatures komen live uit Backstage, via het Google Apps Script. Reageert dat niet binnen 4 seconden, dan gebruikt de site `vacatures.json` uit de repository als reserve.
+- De formulieren (Reageren, Voor bedrijven, Over) gaan naar hetzelfde script. Ze verschijnen vanzelf op 1 januari 2027. Vooraf testen: zet `?formulier=test` achter de link, bijvoorbeeld `voor-bedrijven.html?formulier=test`. Een testbericht komt echt in Backstage terecht.
+
 ## Beveiliging
 
 Elke pagina heeft een beveiligingsregel (Content-Security-Policy) die alleen scripts toelaat waarvan de inhoud precies bekend is. Pas je zelf iets aan binnen een `<script>`-blok, bijvoorbeeld het telefoonnummer, dan blokkeert de browser dat script en werken vacatures en het reageerformulier niet meer. Laat zulke wijzigingen via een nieuwe build lopen. Tekst buiten de scripts kun je wel zelf aanpassen.

@@ -2,7 +2,7 @@
 <html lang="nl">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-IBwPTd876txxNNv8mcAuRsHz680MEI9U2YQFGwGk6Ws='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-l/UZH04LtOtCVVtAVLpkC0hQZ2uyMssWdcKVuf5yDhE='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="same-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Verstuurd</title>
@@ -10,6 +10,7 @@
 <style>
 body{margin:0}
 a{color:#cf4318}a:hover{color:#141210}
+[hidden]{display:none!important}
 </style>
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
@@ -33,6 +34,14 @@ a{color:#cf4318}a:hover{color:#141210}
 </div>
 </div>
 <script>
+var HE_SCRIPT='https://script.google.com/macros/s/AKfycbxkAJPyv3N05SFw3LgCx5RE-2yskRfdlSO05WtiAJfMcUv3yoq37WCY3-kFwW3N8GBE/exec';
+function heLaad(root){
+ if(window.__heData)return window.__heData;
+ function reserve(){return fetch(root+'vacatures.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json();}).catch(function(){return {vacatures:[]};});}
+ var tijd=new Promise(function(_,nee){setTimeout(function(){nee(new Error('time-out'));},4000);});
+ window.__heData=Promise.race([fetch(HE_SCRIPT,{credentials:'omit'}).then(function(r){if(!r.ok)throw 0;return r.json();}),tijd])
+  .then(function(j){if(j&&Array.isArray(j.vacatures))return j;throw 0;}).catch(reserve);
+ return window.__heData;}
 function heReageren(){
 var EN=/^en/i.test(document.documentElement.lang||''),ROOT=EN?'../':'';
 var WA='31600000000';
@@ -40,17 +49,17 @@ var p=new URLSearchParams(location.search),id=p.get('id')||'';
 function q(s){return document.querySelector(s);}
 function qa(s){return [].slice.call(document.querySelectorAll(s));}
 var KAN=EN?{WhatsApp:'via WhatsApp',Bellen:'by phone',Mail:'by email'}:{WhatsApp:'via WhatsApp',Bellen:'telefonisch',Mail:'per mail'};
-function titelVan(cb){if(!id){cb('');return;}fetch(ROOT+'vacatures.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(d){var v=(d.vacatures||[]).filter(function(x){return x.id===id;})[0];cb(v?(EN&&v.en&&v.en.titel?v.en.titel:v.titel):'');}).catch(function(){cb('');});}
+function titelVan(cb){if(!id){cb('');return;}heLaad(ROOT).then(function(d){var v=(d.vacatures||[]).filter(function(x){return x.id===id;})[0];cb(v?(EN&&v.en&&v.en.titel?v.en.titel:v.titel):'');}).catch(function(){cb('');});}
 var terug=q('a[aria-label="Terug"],a[aria-label="Back"]');if(terug)terug.href=id?'vacature.html?id='+encodeURIComponent(id):'vacatures.html';
 var form=q('form');
 if(form){
  form.addEventListener('submit',function(e){e.preventDefault();});
  var intro=qa('form p').filter(function(x){return x.textContent.indexOf('Op: ')===0||x.textContent.indexOf('Re: ')===0;})[0];
  var titel='';
- titelVan(function(t){titel=t;if(intro){intro.textContent=EN?(t?'Re: '+t+'. Fill in what you\'d like to share, press the button and WhatsApp opens with your message ready. You get a reply within 1 working day.':'No vacancy in mind? Briefly say who you are and what you\'re looking for. If something fits, you\'ll hear. You get a reply within 1 working day.'):(t?'Op: '+t+'. Vul in wat je kwijt wilt, druk op de knop en WhatsApp opent met je bericht klaar. Binnen 1 werkdag heb je antwoord.':'Geen vacature in gedachten? Vertel kort wie je bent en wat je zoekt. Past er iets, dan hoor je het. Binnen 1 werkdag heb je antwoord.');}});
+ titelVan(function(t){titel=t;if(intro){intro.textContent=window.HE_FORM_AAN?(EN?((t?'Re: '+t+'. ':'')+'Fill in your details and send, or send it via WhatsApp. You get a reply within 1 working day.'):((t?'Op: '+t+'. ':'')+'Vul je gegevens in en verstuur, of stuur het via WhatsApp. Binnen 1 werkdag heb je antwoord.')):EN?(t?'Re: '+t+'. Fill in what you\'d like to share, press the button and WhatsApp opens with your message ready. You get a reply within 1 working day.':'No vacancy in mind? Briefly say who you are and what you\'re looking for. If something fits, you\'ll hear. You get a reply within 1 working day.'):(t?'Op: '+t+'. Vul in wat je kwijt wilt, druk op de knop en WhatsApp opent met je bericht klaar. Binnen 1 werkdag heb je antwoord.':'Geen vacature in gedachten? Vertel kort wie je bent en wat je zoekt. Past er iets, dan hoor je het. Binnen 1 werkdag heb je antwoord.');}});
  function paint(name,activeBg){qa('input[name="'+name+'"]').forEach(function(r){var l=r.closest('label');if(!l)return;if(r.checked){l.style.borderColor='#e5583c';if(activeBg){l.style.background='#e5583c';l.style.color='#ffffff';l.style.fontWeight='700';r.style.accentColor='#ffffff';}else{r.style.accentColor='#e5583c';}}else{l.style.borderColor='#8f887d';l.style.background='transparent';l.style.color='#141210';l.style.fontWeight='600';}});}
  var mailveld=q('[data-mailveld]');
- function sync(){paint('kanaal',true);paint('werktijd',false);var k=(q('input[name="kanaal"]:checked')||{}).value;if(mailveld)mailveld.hidden=k!=='Mail';}
+ function sync(){paint('kanaal',true);paint('werktijd',false);var k=(q('input[name="kanaal"]:checked')||{}).value;if(mailveld)mailveld.hidden=!!window.HE_FORM_AAN||k!=='Mail';}
  qa('input[type="radio"]').forEach(function(r){r.addEventListener('change',sync);});sync();
  var knop=q('[data-verstuur]');
  knop.addEventListener('click',function(e){e.preventDefault();
@@ -69,8 +78,73 @@ if(form){
   var qs=new URLSearchParams({id:id,kanaal:kanaal,werktijd:werk});location.href='verstuurd.html?'+qs.toString();});
 }
 var sam=q('[data-samenvatting]');
-if(sam){titelVan(function(t){var k=p.get('kanaal')||'WhatsApp',w=p.get('werktijd');sam.textContent=EN?((t?'Re: '+t+'. ':'')+'You\'ll hear back '+(KAN[k]||'via WhatsApp')+', as you chose.'+(w==='nee'?' Not during working hours.':'')):((t?'Op: '+t+'. ':'')+'Je hoort het '+(KAN[k]||'via WhatsApp')+', zoals je hebt gekozen.'+(w==='nee'?' Niet onder werktijd.':''));});}
+var direct=p.get('via')==='formulier',ft=p.get('type')||'sollicitatie';
+if(sam&&direct){var h1=q('h1');if(h1)h1.textContent=EN?'Sent.':'Verstuurd.';
+ var uit=h1&&h1.nextElementSibling;if(uit)uit.textContent=EN?'Your message has arrived. You get a reply within 1 working day.':'Je bericht is binnen. Binnen 1 werkdag heb je antwoord.';
+ if(ft!=='sollicitatie'){sam.hidden=true;var tl=qa('a').filter(function(a){return /vacatures\.html$/.test(a.getAttribute('href')||'')&&!a.getAttribute('aria-label');})[0];if(tl){tl.href='index.html';tl.textContent=EN?'Back to the website':'Terug naar de site';}
+  if(terug)terug.href='index.html';}}
+if(sam&&!(direct&&ft!=='sollicitatie')){titelVan(function(t){var k=p.get('kanaal')||'WhatsApp',w=p.get('werktijd');sam.textContent=EN?((t?'Re: '+t+'. ':'')+'You\'ll hear back '+(KAN[k]||'via WhatsApp')+', as you chose.'+(w==='nee'?' Not during working hours.':'')):((t?'Op: '+t+'. ':'')+'Je hoort het '+(KAN[k]||'via WhatsApp')+', zoals je hebt gekozen.'+(w==='nee'?' Niet onder werktijd.':''));});}
 }
+function heFormulieren(){
+var EN=/^en/i.test(document.documentElement.lang||'');
+var START=Date.parse('2026-12-31T23:00:00Z'); /* 1 januari 2027, 00:00 Nederlandse tijd */
+var AAN=Date.now()>=START||/[?&]formulier=test(&|$)/.test(location.search);
+window.HE_FORM_AAN=AAN;
+function qa(s,r){return [].slice.call((r||document).querySelectorAll(s));}
+if(!AAN)return;
+qa('[data-alleen-direct]').forEach(function(el){el.hidden=false;});
+var L=EN?{bezig:'Sending…',mailfout:'This email address doesn’t look right.',contact:null}:{bezig:'Bezig met versturen…',mailfout:'Dit e-mailadres klopt niet.',contact:null};
+var MAIL=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+/* reageren: WhatsApp-knop wordt de tweede keus */
+var wa=document.querySelector('[data-verstuur]');
+if(wa){wa.style.background='transparent';wa.style.color='#141210';wa.style.border='1.5px solid #141210';
+ var ic=wa.querySelector('svg');if(ic)ic.setAttribute('stroke','#141210');}
+qa('form[data-formulier]').forEach(function(form){
+ var type=form.getAttribute('data-formulier');
+ var knop=form.querySelector('[data-verstuur-direct]'),knopTekst=knop?knop.textContent:'';
+ var netfout=form.querySelector('[data-netfout]');
+ var foutContact=form.querySelector('[data-fout="contact"]'),contactTekst=foutContact?foutContact.textContent:'';
+ function veld(n){var el=form.querySelector('[name="'+n+'"]');return el?el:null;}
+ function w(n){var el=veld(n);return el&&el.type!=='checkbox'&&el.type!=='radio'?el.value.trim():'';}
+ function toon(naam,aan,tekst){var sp=form.querySelector('[data-fout="'+naam+'"]');if(!sp)return;sp.hidden=!aan;if(tekst)sp.textContent=tekst;}
+ function markeer(el,fout){if(!el)return;el.setAttribute('aria-invalid',fout?'true':'false');el.style.borderColor=fout?'#b3361a':'#8f887d';}
+ function check(){
+  var eerste=null,ok=true;
+  var nm=veld('naam');var naamFout=!w('naam');toon('naam',naamFout);markeer(nm,naamFout);if(naamFout){ok=false;eerste=eerste||nm;}
+  var tel=veld('telefoon'),em=veld('email');
+  var geen=!w('telefoon')&&!w('email'),mailFout=!!w('email')&&!MAIL.test(w('email'));
+  toon('contact',geen||mailFout,mailFout&&!geen?L.mailfout:contactTekst);
+  markeer(tel,geen);markeer(em,geen||mailFout);
+  if(geen||mailFout){ok=false;eerste=eerste||(mailFout?em:(tel||em));}
+  if(eerste)eerste.focus();
+  return ok;}
+ ['naam','telefoon','email'].forEach(function(n){var el=veld(n);if(el)el.addEventListener('input',function(){if(el.getAttribute('aria-invalid')==='true')check();});});
+ form.addEventListener('submit',function(e){
+  e.preventDefault();if(netfout)netfout.hidden=true;
+  if(!check())return;
+  var p=new URLSearchParams(location.search),id=p.get('id')||'';
+  var bericht=w('bericht');
+  if(type==='sollicitatie'){
+   var regels=[];
+   if(w('linkedin'))regels.push('LinkedIn: '+w('linkedin'));
+   if(w('nu'))regels.push('Wat ik nu doe: '+w('nu'));
+   var k=(form.querySelector('input[name="kanaal"]:checked')||{}).value,wt=(form.querySelector('input[name="werktijd"]:checked')||{}).value;
+   if(k)regels.push('Bereik me liefst via: '+k);
+   if(wt)regels.push(wt==='ja'?'Bellen onder werktijd mag.':'Liever niet bellen onder werktijd, na 17:00 kan.');
+   bericht=regels.join('\n');}
+  if(EN)bericht='[Engelstalige site]'+(bericht?'\n'+bericht:'');
+  var tm=veld('toestemming');
+  var gegevens={type:type,naam:w('naam'),email:w('email'),telefoon:w('telefoon'),bedrijf:w('bedrijf'),vacature_id:type==='sollicitatie'?id:'',
+   bericht:bericht,toestemming:!!(tm&&tm.checked),pagina:location.href,website:(veld('website')||{}).value||''};
+  if(knop){knop.disabled=true;knop.textContent=L.bezig;}
+  fetch(HE_SCRIPT,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(gegevens)})
+   .then(function(){var q=new URLSearchParams({via:'formulier',type:type});if(type==='sollicitatie'){q.set('id',id);var k2=(form.querySelector('input[name="kanaal"]:checked')||{}).value,w2=(form.querySelector('input[name="werktijd"]:checked')||{}).value;if(k2)q.set('kanaal',k2);if(w2)q.set('werktijd',w2);}
+    location.href='verstuurd.html?'+q.toString();})
+   .catch(function(){if(knop){knop.disabled=false;knop.textContent=knopTekst;}if(netfout){netfout.hidden=false;}});
+ });
+});
+}
+heFormulieren();
 heReageren();
 </script>
 </body>

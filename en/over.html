@@ -2,7 +2,7 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' ; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-7vERS8mNz8P7rfXet/wHc3vcq+BJvj4tfiwXltj3PXg='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="same-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>About · Het Eerlijke Verhaal</title>
@@ -30,6 +30,7 @@ body:has(.mnu-cb:checked){overflow:hidden}
 @media (max-width: 860px){.nv,.kop-extra{display:none!important}.mnu-knop{display:inline-grid}.kop-in{padding:12px 16px}.kop-logo{font-size:19px!important}.kop-in>div{flex:0 0 auto!important}.kop-in{justify-content:space-between}}
 .mnu-links a[aria-current="page"]{color:#e5583c!important}
 @media (hover: hover){.nv a,.kop-in a[aria-label]{opacity:.5;transition:opacity .2s ease,transform .2s ease}.nv a:hover,.nv a:focus-visible,.nv a[aria-current="page"],.kop-in a[aria-label]:hover,.kop-in a[aria-label]:focus-visible{opacity:1}.nv a:hover,.nv a:focus-visible{transform:scale(1.08)}.kop-in a[aria-label]:hover,.kop-in a[aria-label]:focus-visible{transform:scale(1.15)}}
+[hidden]{display:none!important}
 @supports (animation-timeline: scroll()){.kop{position:fixed;animation:kopvast linear both;animation-timeline:scroll(root);animation-range:420px 520px}.kop-in{animation:kopklein linear both;animation-timeline:scroll(root);animation-range:420px 520px}}
 </style>
 <link rel="icon" href="../favicon.ico" sizes="any">
@@ -67,7 +68,7 @@ body:has(.mnu-cb:checked){overflow:hidden}
 <a href="cases.html" style="color: #f1ede7">Case studies</a>
 <a href="over.html" aria-current="page" style="color: #f1ede7">About</a>
 </nav>
-<div style="flex: 1 1 200px; display: flex; justify-content: flex-end; align-items: center; gap: 8px"><a href="../over.html" data-taal="" hreflang="nl" lang="nl" aria-label="Nederlands" style="display: inline-grid; place-items: center; width: 44px; height: 44px; text-decoration: none"><span style="display: block; border-radius: 3px; overflow: hidden; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.3)"><svg width="22" height="15" viewBox="0 0 9 6" aria-hidden="true" style="display: block"><rect width="9" height="2" fill="#ae1c28"/><rect y="2" width="9" height="2" fill="#ffffff"/><rect y="4" width="9" height="2" fill="#21468b"/></svg></span></a><a href="https://wa.me/31600000000" aria-label="Send a WhatsApp message" style="display: inline-grid; place-items: center; width: 44px; height: 44px; color: #ffffff; text-decoration: none"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.3 7.9L3 21l1.1-4.6A9 9 0 1 1 21 12z"></path></svg></a><a class="kop-extra" href="tel:+31600000000" aria-label="Call" style="display: inline-grid; place-items: center; width: 44px; height: 44px; color: #ffffff; text-decoration: none"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg></a><a class="kop-extra" href="mailto:info@heteerlijkeverhaal.com" aria-label="Send an email" style="display: inline-grid; place-items: center; width: 44px; height: 44px; color: #ffffff; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg></a><label for="mnu" class="mnu-knop" aria-label="Open menu"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></label></div>
+<div style="flex: 1 1 200px; display: flex; justify-content: flex-end; align-items: center; gap: 8px"><a href="../over.html" data-taal="" hreflang="nl" lang="nl" aria-label="Nederlands" style="display: inline-grid; place-items: center; width: 44px; height: 44px; color: #ffffff; text-decoration: none"><span style="display: flex; flex-direction: column; align-items: center; gap: 2px"><svg width="22" height="16" viewBox="1 4 22 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display: block"><rect x="2" y="5" width="20" height="14" rx="2"></rect><path d="M2 9.67h20M2 14.33h20"></path></svg><span aria-hidden="true" style="font-weight: 700; font-size: 10px; line-height: 1; letter-spacing: 0.04em">NL</span></span></a><a href="https://wa.me/31600000000" aria-label="Send a WhatsApp message" style="display: inline-grid; place-items: center; width: 44px; height: 44px; color: #ffffff; text-decoration: none"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.3 7.9L3 21l1.1-4.6A9 9 0 1 1 21 12z"></path></svg></a><a class="kop-extra" href="tel:+31600000000" aria-label="Call" style="display: inline-grid; place-items: center; width: 44px; height: 44px; color: #ffffff; text-decoration: none"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg></a><a class="kop-extra" href="mailto:info@heteerlijkeverhaal.com" aria-label="Send an email" style="display: inline-grid; place-items: center; width: 44px; height: 44px; color: #ffffff; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg></a><label for="mnu" class="mnu-knop" aria-label="Open menu"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></label></div>
 </div>
 </header>
 <div class="mnu-scherm" role="dialog" aria-label="Menu">
@@ -136,15 +137,19 @@ body:has(.mnu-cb:checked){overflow:hidden}
 <div style="margin-top: 36px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 32px 48px">
 <div>
 <h3 style="margin: 0 0 4px; font-size: 22px">What I do use it for</h3>
-<ul style="margin: 0; padding: 0; list-style: none; font-size: 18px"><li style="padding: 14px 0; border-top: 1px solid #e0dbd3">The admin. Emails end up in the right place, and the list for the next day is ready.</li><li style="padding: 14px 0; border-top: 1px solid #e0dbd3">Making sure nobody waits too long for an update, and that I deliver on what I've promised.</li><li style="padding: 14px 0; border-top: 1px solid #e0dbd3">A first draft of an update, vacancy text or candidate profile. I read it, edit it and send it myself.</li><li style="padding: 14px 0; border-top: 1px solid #e0dbd3">Finding companies that are growing or have had a vacancy open for a long time. I choose who I call.</li><li style="padding: 14px 0; border-top: 1px solid #e0dbd3">Building this website.</li></ul>
+<ul style="margin: 0; padding: 0; list-style: none; font-size: 18px"><li style="padding: 14px 0; border-top: 1px solid #e0dbd3">The admin. Emails end up in the right place, and the list for the next day is ready.</li><li style="padding: 14px 0; border-top: 1px solid #e0dbd3">Making sure nobody waits too long for an update, and that I deliver on what I've promised.</li><li style="padding: 14px 0; border-top: 1px solid #e0dbd3">A first draft of an update, vacancy text or candidate profile. I read it, edit it and send it myself.</li><li style="padding: 14px 0; border-top: 1px solid #e0dbd3">Finding companies that are growing or have had a vacancy open for a long time. I choose who I call.</li><li style="padding: 14px 0; border-top: 1px solid #e0dbd3">Searching for people who fit a vacancy. A sourcing agent searches public profiles and lines up possible candidates, with the reason alongside. I read every profile myself and decide who I approach.</li><li style="padding: 14px 0; border-top: 1px solid #e0dbd3">Building this website.</li></ul>
 </div>
 <div>
 <h3 style="margin: 0 0 4px; font-size: 22px; color: #cf4318">What I don't use it for</h3>
-<ul style="margin: 0; padding: 0; list-style: none; font-size: 18px"><li style="padding: 14px 0; border-top: 1px solid #e0dbd3">Selecting, ranking or assessing candidates. No software giving your CV a score. I assess you after a conversation.</li><li style="padding: 14px 0; border-top: 1px solid #e0dbd3">Having conversations. Intakes, introductions and negotiations I do myself.</li><li style="padding: 14px 0; border-top: 1px solid #e0dbd3">Sending messages I haven't read. A rejection, an offer and anything about money I write myself.</li><li style="padding: 14px 0; border-top: 1px solid #e0dbd3">Deciding whether I take on a vacancy, or say no.</li></ul>
+<ul style="margin: 0; padding: 0; list-style: none; font-size: 18px"><li style="padding: 14px 0; border-top: 1px solid #e0dbd3">Making decisions about candidates. The sourcing agent only makes suggestions: who I approach, put forward or turn down is my call. Anyone who applies never goes through a filter. No software giving your CV a score; I assess you after a conversation.</li><li style="padding: 14px 0; border-top: 1px solid #e0dbd3">Having conversations. Intakes, introductions and negotiations I do myself.</li><li style="padding: 14px 0; border-top: 1px solid #e0dbd3">Sending messages I haven't read. A rejection, an offer and anything about money I write myself.</li><li style="padding: 14px 0; border-top: 1px solid #e0dbd3">Deciding whether I take on a vacancy, or say no.</li></ul>
 </div>
 </div>
 <p style="margin: 36px 0 0; color: #45403a">I use Claude from Anthropic, with a business account and a data processing agreement. Which data that involves and how long it is kept is in the <a href="privacy.html">privacy notice</a>. Feel free to ask how it works and I'll show you.</p>
 </div>
+</section>
+<section data-alleen-direct="" hidden style="margin-top: 96px; padding-top: 40px; border-top: 1px solid #e0dbd3; display: flex; flex-wrap: wrap; gap: 24px 64px">
+<div style="flex: 1 1 280px"><h2 style="margin: 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">A question?</h2></div>
+<form data-formulier="contact" novalidate style="position: relative; flex: 999 1 560px; min-width: 0; max-width: 720px; display: grid; gap: 18px"><p style="margin: 0">About a vacancy, about how it works, or anything else. Send a message and you get a reply within 1 working day.</p><div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 18px; align-items: start"><label style="display: grid; gap: 6px; font-weight: 600; font-size: 16px">Name<input type="text" name="naam" autocomplete="name" style="min-height: 48px; padding: 0 12px; border: 1.5px solid #8f887d; border-radius: 6px; background: #ffffff; color: #141210; font: inherit; font-weight: 400"><span data-fout="naam" hidden style="font-weight: 600; font-size: 14px; color: #b3361a">Fill in your name.</span></label><label style="display: grid; gap: 6px; font-weight: 600; font-size: 16px">Email<input type="email" name="email" autocomplete="email" style="min-height: 48px; padding: 0 12px; border: 1.5px solid #8f887d; border-radius: 6px; background: #ffffff; color: #141210; font: inherit; font-weight: 400"></label><label style="display: grid; gap: 6px; font-weight: 600; font-size: 16px">Phone<input type="tel" name="telefoon" autocomplete="tel" style="min-height: 48px; padding: 0 12px; border: 1.5px solid #8f887d; border-radius: 6px; background: #ffffff; color: #141210; font: inherit; font-weight: 400"></label></div><span data-fout="contact" hidden style="font-weight: 600; font-size: 14px; color: #b3361a">Fill in a phone number or email address, otherwise I can't reach you.</span><label style="display: grid; gap: 6px; font-weight: 600; font-size: 16px">Your message<textarea name="bericht" rows="4" style="padding: 10px 12px; border: 1.5px solid #8f887d; border-radius: 6px; background: #ffffff; color: #141210; font: inherit; font-weight: 400; resize: vertical"></textarea></label><label style="display: flex; gap: 10px; align-items: flex-start; font-size: 16px; color: #45403a"><input type="checkbox" name="toestemming" style="width: 20px; height: 20px; margin: 3px 0 0; accent-color: #e5583c; flex-shrink: 0">You may keep my details for a year for suitable vacancies.</label><div aria-hidden="true" style="position: absolute; left: -10000px; top: auto; width: 1px; height: 1px; overflow: hidden"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div><button type="submit" data-verstuur-direct="" style="min-height: 52px; padding: 0 28px; border: 0; border-radius: 6px; background: #e5583c; color: #ffffff; font: inherit; font-weight: 700; font-size: 17px; cursor: pointer; justify-self: start">Send</button><p data-netfout="" hidden role="alert" style="margin: 0; font-weight: 600; font-size: 14px; color: #b3361a">Sending isn't working right now. Send a WhatsApp to +31 6 [NUMBER] and I'll pick it up there.</p><p style="margin: 0; font-size: 14px; color: #5f5a52">What happens to your data is in the <a href="privacy.html">privacy notice</a>.</p></form>
 </section>
 </main>
 
@@ -191,5 +196,75 @@ body:has(.mnu-cb:checked){overflow:hidden}
 </div>
 </footer>
 </div>
+<script>
+var HE_SCRIPT='https://script.google.com/macros/s/AKfycbxkAJPyv3N05SFw3LgCx5RE-2yskRfdlSO05WtiAJfMcUv3yoq37WCY3-kFwW3N8GBE/exec';
+function heLaad(root){
+ if(window.__heData)return window.__heData;
+ function reserve(){return fetch(root+'vacatures.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json();}).catch(function(){return {vacatures:[]};});}
+ var tijd=new Promise(function(_,nee){setTimeout(function(){nee(new Error('time-out'));},4000);});
+ window.__heData=Promise.race([fetch(HE_SCRIPT,{credentials:'omit'}).then(function(r){if(!r.ok)throw 0;return r.json();}),tijd])
+  .then(function(j){if(j&&Array.isArray(j.vacatures))return j;throw 0;}).catch(reserve);
+ return window.__heData;}
+function heFormulieren(){
+var EN=/^en/i.test(document.documentElement.lang||'');
+var START=Date.parse('2026-12-31T23:00:00Z'); /* 1 januari 2027, 00:00 Nederlandse tijd */
+var AAN=Date.now()>=START||/[?&]formulier=test(&|$)/.test(location.search);
+window.HE_FORM_AAN=AAN;
+function qa(s,r){return [].slice.call((r||document).querySelectorAll(s));}
+if(!AAN)return;
+qa('[data-alleen-direct]').forEach(function(el){el.hidden=false;});
+var L=EN?{bezig:'Sending…',mailfout:'This email address doesn’t look right.',contact:null}:{bezig:'Bezig met versturen…',mailfout:'Dit e-mailadres klopt niet.',contact:null};
+var MAIL=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+/* reageren: WhatsApp-knop wordt de tweede keus */
+var wa=document.querySelector('[data-verstuur]');
+if(wa){wa.style.background='transparent';wa.style.color='#141210';wa.style.border='1.5px solid #141210';
+ var ic=wa.querySelector('svg');if(ic)ic.setAttribute('stroke','#141210');}
+qa('form[data-formulier]').forEach(function(form){
+ var type=form.getAttribute('data-formulier');
+ var knop=form.querySelector('[data-verstuur-direct]'),knopTekst=knop?knop.textContent:'';
+ var netfout=form.querySelector('[data-netfout]');
+ var foutContact=form.querySelector('[data-fout="contact"]'),contactTekst=foutContact?foutContact.textContent:'';
+ function veld(n){var el=form.querySelector('[name="'+n+'"]');return el?el:null;}
+ function w(n){var el=veld(n);return el&&el.type!=='checkbox'&&el.type!=='radio'?el.value.trim():'';}
+ function toon(naam,aan,tekst){var sp=form.querySelector('[data-fout="'+naam+'"]');if(!sp)return;sp.hidden=!aan;if(tekst)sp.textContent=tekst;}
+ function markeer(el,fout){if(!el)return;el.setAttribute('aria-invalid',fout?'true':'false');el.style.borderColor=fout?'#b3361a':'#8f887d';}
+ function check(){
+  var eerste=null,ok=true;
+  var nm=veld('naam');var naamFout=!w('naam');toon('naam',naamFout);markeer(nm,naamFout);if(naamFout){ok=false;eerste=eerste||nm;}
+  var tel=veld('telefoon'),em=veld('email');
+  var geen=!w('telefoon')&&!w('email'),mailFout=!!w('email')&&!MAIL.test(w('email'));
+  toon('contact',geen||mailFout,mailFout&&!geen?L.mailfout:contactTekst);
+  markeer(tel,geen);markeer(em,geen||mailFout);
+  if(geen||mailFout){ok=false;eerste=eerste||(mailFout?em:(tel||em));}
+  if(eerste)eerste.focus();
+  return ok;}
+ ['naam','telefoon','email'].forEach(function(n){var el=veld(n);if(el)el.addEventListener('input',function(){if(el.getAttribute('aria-invalid')==='true')check();});});
+ form.addEventListener('submit',function(e){
+  e.preventDefault();if(netfout)netfout.hidden=true;
+  if(!check())return;
+  var p=new URLSearchParams(location.search),id=p.get('id')||'';
+  var bericht=w('bericht');
+  if(type==='sollicitatie'){
+   var regels=[];
+   if(w('linkedin'))regels.push('LinkedIn: '+w('linkedin'));
+   if(w('nu'))regels.push('Wat ik nu doe: '+w('nu'));
+   var k=(form.querySelector('input[name="kanaal"]:checked')||{}).value,wt=(form.querySelector('input[name="werktijd"]:checked')||{}).value;
+   if(k)regels.push('Bereik me liefst via: '+k);
+   if(wt)regels.push(wt==='ja'?'Bellen onder werktijd mag.':'Liever niet bellen onder werktijd, na 17:00 kan.');
+   bericht=regels.join('\n');}
+  if(EN)bericht='[Engelstalige site]'+(bericht?'\n'+bericht:'');
+  var tm=veld('toestemming');
+  var gegevens={type:type,naam:w('naam'),email:w('email'),telefoon:w('telefoon'),bedrijf:w('bedrijf'),vacature_id:type==='sollicitatie'?id:'',
+   bericht:bericht,toestemming:!!(tm&&tm.checked),pagina:location.href,website:(veld('website')||{}).value||''};
+  if(knop){knop.disabled=true;knop.textContent=L.bezig;}
+  fetch(HE_SCRIPT,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(gegevens)})
+   .then(function(){var q=new URLSearchParams({via:'formulier',type:type});if(type==='sollicitatie'){q.set('id',id);var k2=(form.querySelector('input[name="kanaal"]:checked')||{}).value,w2=(form.querySelector('input[name="werktijd"]:checked')||{}).value;if(k2)q.set('kanaal',k2);if(w2)q.set('werktijd',w2);}
+    location.href='verstuurd.html?'+q.toString();})
+   .catch(function(){if(knop){knop.disabled=false;knop.textContent=knopTekst;}if(netfout){netfout.hidden=false;}});
+ });
+});
+}
+heFormulieren();
+</script>
 </body>
 </html>
