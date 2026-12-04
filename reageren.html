@@ -2,7 +2,7 @@
 <html lang="nl">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-l/UZH04LtOtCVVtAVLpkC0hQZ2uyMssWdcKVuf5yDhE='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-eK39t3WF47yCSrS8RpreDUGkNDtqrTErA6PNHzrLZnQ='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="same-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Reageren · Het Eerlijke Verhaal</title>
@@ -69,10 +69,10 @@ a{color:#cf4318}a:hover{color:#141210}
 <label style="display: flex; gap: 10px; align-items: flex-start; font-size: 14px; color: #45403a"><input type="checkbox" name="toestemming" style="width: 20px; height: 20px; margin: 1px 0 0; accent-color: #e5583c; flex-shrink: 0">Bewaar mijn gegevens 1 jaar, voor andere vacatures. Zonder vinkje wordt alles 4 weken na deze procedure verwijderd.</label>
 <div aria-hidden="true" style="position: absolute; left: -10000px; top: auto; width: 1px; height: 1px; overflow: hidden"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
 <button type="submit" data-verstuur-direct="" data-alleen-direct="" hidden style="min-height: 52px; border: 0; border-radius: 6px; background: #e5583c; color: #ffffff; font: inherit; font-weight: 700; font-size: 17px; cursor: pointer">Verstuur</button>
-<p data-netfout="" hidden role="alert" style="margin: -6px 0 0; font-weight: 600; font-size: 14px; color: #b3361a">Versturen lukt nu niet. Stuur een appje naar 06-[NUMMER], dan pak ik het daar op.</p>
+<p data-netfout="" hidden role="alert" style="margin: -6px 0 0; font-weight: 600; font-size: 14px; color: #b3361a">Versturen lukt nu niet. Stuur een appje naar 06 83 79 52 44, dan pak ik het daar op.</p>
 <a href="verstuurd.html" data-verstuur="" style="min-height: 52px; border-radius: 6px; background: #e5583c; color: #ffffff; font-weight: 700; font-size: 17px; text-decoration: none; display: flex; align-items: center; justify-content: center; gap: 8px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.3 7.9L3 21l1.1-4.6A9 9 0 1 1 21 12z"></path></svg>Verstuur via WhatsApp</a>
 <p style="margin: -6px 0 0; font-size: 14px; color: #45403a; text-align: center">WhatsApp opent met je bericht klaar. Jij drukt daar op verzenden.</p>
-<a href="tel:+31600000000" style="display: flex; align-items: center; justify-content: center; min-height: 48px; border-radius: 6px; border: 1.5px solid #141210; color: #141210; text-decoration: none; font-weight: 700">Liever bellen? 06-[NUMMER]</a>
+<a href="tel:+31683795244" style="display: flex; align-items: center; justify-content: center; min-height: 48px; border-radius: 6px; border: 1.5px solid #141210; color: #141210; text-decoration: none; font-weight: 700">Liever bellen? 06 83 79 52 44</a>
 <p style="margin: 0; font-size: 13px; color: #5f5a52">Wat er met je gegevens gebeurt, staat in de <a href="privacy.html">privacyverklaring</a>.</p>
 </form>
 </div>
@@ -87,7 +87,7 @@ function heLaad(root){
  return window.__heData;}
 function heReageren(){
 var EN=/^en/i.test(document.documentElement.lang||''),ROOT=EN?'../':'';
-var WA='31600000000';
+var WA='31683795244';
 var p=new URLSearchParams(location.search),id=p.get('id')||'';
 function q(s){return document.querySelector(s);}
 function qa(s){return [].slice.call(document.querySelectorAll(s));}

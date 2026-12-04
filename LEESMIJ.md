@@ -36,12 +36,9 @@ Elke pagina heeft een beveiligingsregel (Content-Security-Policy) die alleen scr
 
 Zoek in alle bestanden op `[` om alle open plekken te vinden.
 
-- **Contact:** WhatsApp-, bel- en mailknoppen staan nu op een voorbeeldnummer en -adres. Zoek en vervang:
-  - `31600000000` → je eigen nummer, zonder 0 en met 31 ervoor (zowel `wa.me/` als `tel:+`)
-  - `info@heteerlijkeverhaal.com` → je eigen mailadres
-  - `06-[NUMMER]`, `[Straat en huisnummer]`, `[Postcode]`, `[e-mailadres]`, `KvK [NUMMER]`, `Btw [NUMMER]`
+- **Contact:** telefoon, WhatsApp, e-mail, adres, KvK en btw-id zijn ingevuld.
 - **LinkedIn-link** in de onderbalk: staat nu op `#`.
-- **Afspraakscore (home):** het taartdiagram staat op 92% voorbeelddata. Haal de sectie weg of vul echte cijfers in.
+- **Open boek (home):** de vier cijfers zijn voorbeelddata. Vul echte cijfers in of haal het blok weg voor je live gaat.
 - **Quotes en cases:** citaten van opdrachtgevers en kandidaten zijn nog leeg. Vraag eerst toestemming om bedrijfsnamen te noemen.
 - **Vacatures:** de drie vacatures zijn voorbeelden. Gebruik `vacatures-leeg.html` als `vacatures.html` zolang er geen echte vacatures zijn.
 - **Fotoplekken:** de headshots en de foto op Over zijn nog grijze vlakken met een omschrijving.
