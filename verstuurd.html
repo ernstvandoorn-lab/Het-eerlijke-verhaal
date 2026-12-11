@@ -2,7 +2,7 @@
 <html lang="nl">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-eK39t3WF47yCSrS8RpreDUGkNDtqrTErA6PNHzrLZnQ='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-o5DWVURw0PL/KJJyWJ3qOnzYBUt6wyUkNJ3+8aCiDRA='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="same-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Verstuurd</title>
@@ -26,7 +26,7 @@ a{color:#cf4318}a:hover{color:#141210}
 </div>
 <div style="padding: 48px 20px 28px; display: flex; flex-direction: column; gap: 16px; flex: 1">
 <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#cf4318" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M7.5 12.5l3 3 6-6.5"></path></svg>
-<h1 style="margin: 8px 0 0; font-size: 40px; letter-spacing: -0.03em; line-height: 1">Bijna verstuurd.</h1>
+<h1 style="margin: 8px 0 0; font-size: 40px; letter-spacing: -0.03em; line-height: 1">Bijna verstuurd</h1>
 <p style="margin: 0; font-size: 18px; line-height: 1.4">Je bericht staat klaar in WhatsApp. Druk daar nog op verzenden.</p>
 <p style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 700; color: #cf4318">Voor 23:00 besteld, morgen antwoord geleverd.</p>
 <p data-samenvatting="" style="margin: 8px 0 0; font-size: 15px; color: #45403a">Op: Kwaliteitsengineer composites. Je hoort het via WhatsApp, zoals je hebt gekozen. Niet onder werktijd.</p>
@@ -79,7 +79,7 @@ if(form){
 }
 var sam=q('[data-samenvatting]');
 var direct=p.get('via')==='formulier',ft=p.get('type')||'sollicitatie';
-if(sam&&direct){var h1=q('h1');if(h1)h1.textContent=EN?'Sent.':'Verstuurd.';
+if(sam&&direct){var h1=q('h1');if(h1)h1.textContent=EN?'Sent':'Verstuurd';
  var uit=h1&&h1.nextElementSibling;if(uit)uit.textContent=EN?'Your message has arrived. You get a reply within 1 working day.':'Je bericht is binnen. Binnen 1 werkdag heb je antwoord.';
  if(ft!=='sollicitatie'){sam.hidden=true;var tl=qa('a').filter(function(a){return /vacatures\.html$/.test(a.getAttribute('href')||'')&&!a.getAttribute('aria-label');})[0];if(tl){tl.href='index.html';tl.textContent=EN?'Back to the website':'Terug naar de site';}
   if(terug)terug.href='index.html';}}

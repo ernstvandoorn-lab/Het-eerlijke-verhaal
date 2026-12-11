@@ -31,7 +31,7 @@ body:has(.mnu-cb:checked){overflow:hidden}
 @media (max-width: 860px){.nv,.kop-extra{display:none!important}.mnu-knop{display:inline-grid}.kop-in{padding:12px 16px}.kop-logo{font-size:19px!important}.kop-in>div{flex:0 0 auto!important}.kop-in{justify-content:space-between}}
 .mnu-links a[aria-current="page"]{color:#e5583c!important}
 @media (hover: hover){.nv a,.kop-in a[aria-label]{opacity:.5;transition:opacity .2s ease,transform .2s ease}.nv a:hover,.nv a:focus-visible,.nv a[aria-current="page"],.kop-in a[aria-label]:hover,.kop-in a[aria-label]:focus-visible{opacity:1}.nv a:hover,.nv a:focus-visible{transform:scale(1.08)}.kop-in a[aria-label]:hover,.kop-in a[aria-label]:focus-visible{transform:scale(1.15)}}
-.faq summary{list-style:none}.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";float:right;margin-left:16px;color:#cf4318}.faq details[open] summary::after{content:"\2212"}
+.faq summary,.afspr summary{list-style:none}.faq summary::-webkit-details-marker,.afspr summary::-webkit-details-marker{display:none}.faq summary::after,.afspr summary::after{content:"+";float:right;margin-left:16px;color:#cf4318}.faq details[open] summary::after,.afspr[open] summary::after{content:"\2212"}
 [hidden]{display:none!important}
 @keyframes pop{from{opacity:0;transform:translateY(18px);max-height:0;margin-top:0;padding-top:0;padding-bottom:0}}
 .verhaal{timeline-scope:--s1,--s2,--s3,--s4,--s5}
@@ -50,11 +50,11 @@ body:has(.mnu-cb:checked){overflow:hidden}
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#141210">
-<meta name="description" content="Werving en selectie van hbo-technici voor mkb-maakbedrijven in Zuid-Nederland. Vaste fee, en elke week een update, ook zonder nieuws.">
+<meta name="description" content="Werving en selectie van hbo- en wo-engineers voor mkb-maakbedrijven in Nederland. Vaste fee, en elke week een update, ook zonder nieuws.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Het Eerlijke Verhaal">
 <meta property="og:title" content="Voor bedrijven · Het Eerlijke Verhaal">
-<meta property="og:description" content="Werving en selectie van hbo-technici voor mkb-maakbedrijven in Zuid-Nederland. Vaste fee, en elke week een update, ook zonder nieuws.">
+<meta property="og:description" content="Werving en selectie van hbo- en wo-engineers voor mkb-maakbedrijven in Nederland. Vaste fee, en elke week een update, ook zonder nieuws.">
 <meta property="og:image" content="https://heteerlijkeverhaal.com/img/deel.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -66,7 +66,7 @@ body:has(.mnu-cb:checked){overflow:hidden}
 <link rel="alternate" hreflang="nl" href="https://heteerlijkeverhaal.com/voor-bedrijven.html">
 <link rel="alternate" hreflang="en" href="https://heteerlijkeverhaal.com/en/voor-bedrijven.html">
 <link rel="alternate" hreflang="x-default" href="https://heteerlijkeverhaal.com/voor-bedrijven.html">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wat kost het precies?", "acceptedAnswer": {"@type": "Answer", "text": "€ 12.500 excl. btw per plaatsing. Dat bedrag ligt vast, hoe hoog het salaris ook is. Bij de start betaal je € 1.500 aanbetaling, die bij de plaatsing wordt verrekend. Andere kosten zijn er niet."}}, {"@type": "Question", "name": "Hoe snel gaat het?", "acceptedAnswer": {"@type": "Answer", "text": "De intake volgt binnen 2 werkdagen na het eerste gesprek. Binnen 24 uur daarna ligt de vacaturetekst bij jou ter controle, en dezelfde dag worden de eerste mensen benaderd. Na 1 week krijg je een tussenstand."}}, {"@type": "Question", "name": "Wanneer krijg ik de factuur?", "acceptedAnswer": {"@type": "Answer", "text": "De aanbetaling bij akkoord op de offerte, met 7 dagen betaaltermijn. Het werk start meteen. De rest van de fee pas als de kandidaat het contract heeft getekend."}}, {"@type": "Question", "name": "Wat als er geen geschikte kandidaten komen?", "acceptedAnswer": {"@type": "Answer", "text": "Na 1 week krijg je een eerlijke tussenstand: hoeveel mensen er zijn benaderd en gesproken, en of de vacature haalbaar is. Is hij dat niet, dan stoppen we. Je betaalt dan niets meer dan de aanbetaling."}}, {"@type": "Question", "name": "Wat als de kandidaat snel weer vertrekt?", "acceptedAnswer": {"@type": "Answer", "text": "Gaat de kandidaat binnen 6 maanden na de startdatum weg, dan wordt er één keer kosteloos een vervanger gezocht."}}, {"@type": "Question", "name": "Mogen we zelf blijven werven?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Jullie vacature blijft op jullie eigen site staan, en wie daar solliciteert, blijft van jullie. Wel werkt er tijdens de opdracht geen ander bureau op dezelfde vacature."}}, {"@type": "Question", "name": "Voor welke functies en bedrijven werk je?", "acceptedAnswer": {"@type": "Answer", "text": "Hbo-technici met minimaal 3 jaar ervaring, voor mkb-maakbedrijven van 50 tot 500 fte, in defensie, aerospace en energietechniek, in Zuid-Nederland. Geen starters, geen mbo-volume en geen uitzendwerk."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wat kost het precies?", "acceptedAnswer": {"@type": "Answer", "text": "€ 12.500 excl. btw per plaatsing. Dat bedrag ligt vast, hoe hoog het salaris ook is. Bij de start betaal je € 1.500 aanbetaling, die bij de plaatsing wordt verrekend. Andere kosten zijn er niet."}}, {"@type": "Question", "name": "Hoe snel gaat het?", "acceptedAnswer": {"@type": "Answer", "text": "De intake volgt binnen 2 werkdagen na het eerste gesprek. Binnen 24 uur daarna ligt de vacaturetekst bij jou ter controle, en dezelfde dag worden de eerste mensen benaderd. Na 1 week krijg je een tussenstand."}}, {"@type": "Question", "name": "Wanneer krijg ik de factuur?", "acceptedAnswer": {"@type": "Answer", "text": "De aanbetaling bij akkoord op de offerte, met 7 dagen betaaltermijn. Het werk start meteen. De rest van de fee pas als de kandidaat het contract heeft getekend."}}, {"@type": "Question", "name": "Wat als er geen geschikte kandidaten komen?", "acceptedAnswer": {"@type": "Answer", "text": "Na 1 week krijg je een eerlijke tussenstand: hoeveel mensen er zijn benaderd en gesproken, en of de vacature haalbaar is. Is hij dat niet, dan stoppen we. Je betaalt dan niets meer dan de aanbetaling."}}, {"@type": "Question", "name": "Wat als de kandidaat snel weer vertrekt?", "acceptedAnswer": {"@type": "Answer", "text": "Gaat de kandidaat binnen 6 maanden na de startdatum weg, dan wordt er één keer kosteloos een vervanger gezocht."}}, {"@type": "Question", "name": "Mogen we zelf blijven werven?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Jullie vacature blijft op jullie eigen site staan, en wie daar solliciteert, blijft van jullie. Wel werkt er tijdens de opdracht geen ander bureau op dezelfde vacature."}}, {"@type": "Question", "name": "Voor welke functies en bedrijven werk je?", "acceptedAnswer": {"@type": "Answer", "text": "Hbo- en wo-engineers met minimaal 3 jaar ervaring, voor mkb-maakbedrijven in Nederland van 50 tot 500 fte. Geen starters, geen mbo-volume en geen uitzendwerk."}}]}</script>
 </head>
 <body>
 <div style="background: #141210">
@@ -112,72 +112,47 @@ body:has(.mnu-cb:checked){overflow:hidden}
 
 
 <div style="position: relative; flex: 1; display: grid; place-items: center; padding: 24px">
-<h1 style="margin: 0; font-size: clamp(38px, 5.5vw, 72px); line-height: 1; letter-spacing: -0.04em; font-weight: 800; max-width: 1000px; text-align: center; color: #f1ede7">Jullie vacature staat lang open. En net als je iemand hebt, haakt die af</h1>
+<h1 style="margin: 0; font-size: clamp(38px, 5.5vw, 72px); line-height: 1; letter-spacing: -0.04em; font-weight: 800; max-width: 1000px; text-align: center; color: #f1ede7">Te lang open. Te vaak afgehaakt</h1>
 </div>
 
 <p style="position: relative; margin: 0; padding: 0 24px 14px; font-size: 13px; color: #ffffff">Foto: Robson Hatsukami Morgan via Unsplash</p>
 </section>
 
 <main style="max-width: 1160px; margin: 0 auto; padding: 0 24px 96px">
-<div style="margin-top: 72px; display: flex; flex-wrap: wrap; gap: 24px 64px">
+<section aria-labelledby="prijs-kop" style="margin-top: 64px; padding-bottom: 64px; border-bottom: 1px solid #e0dbd3">
+<h2 id="prijs-kop" style="margin: 0; font-size: 15px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #cf4318">Wat het kost</h2>
+<p style="margin: 10px 0 0; font-size: clamp(76px, 14vw, 176px); font-weight: 800; letter-spacing: -0.05em; line-height: 0.92; white-space: nowrap">€ 12.500</p>
+<p style="margin: 20px 0 0; max-width: 720px; font-size: 23px; line-height: 1.45; text-wrap: pretty">Per plaatsing, excl. btw. Eén vast bedrag, hoe hoog het salaris ook is.</p>
+<div style="margin-top: 44px; display: flex; flex-wrap: wrap; gap: 32px 40px"><div style="flex: 1 1 220px; border-top: 2px solid #141210; padding-top: 14px"><p style="margin: 0; font-size: 40px; font-weight: 800; letter-spacing: -0.03em; line-height: 1">€ 1.500</p><p style="margin: 8px 0 0; color: #45403a">Bij de start. Wordt verrekend bij de plaatsing, dus het blijft € 12.500.</p></div><div style="flex: 1 1 220px; border-top: 2px solid #141210; padding-top: 14px"><p style="margin: 0; font-size: 40px; font-weight: 800; letter-spacing: -0.03em; line-height: 1">€ 0</p><p style="margin: 8px 0 0; color: #45403a">Extra bij een hoger salaris.</p></div><div style="flex: 1 1 220px; border-top: 2px solid #141210; padding-top: 14px"><p style="margin: 0; font-size: 40px; font-weight: 800; letter-spacing: -0.03em; line-height: 1">€ 0</p><p style="margin: 8px 0 0; color: #45403a">Verborgen kosten.</p></div></div>
+<p style="margin: 36px 0 0; max-width: 720px; color: #45403a">Wat ik van jullie vraag: feedback binnen 3 werkdagen, en vaste data voor de gespreksrondes vanaf de intake.</p>
+</section>
+<div style="margin-top: 64px; display: flex; flex-wrap: wrap; gap: 24px 64px">
 <div style="flex: 1 1 280px"></div>
 <div style="flex: 999 1 560px; min-width: 0; max-width: 720px">
 <p style="margin: 0; font-size: 23px; line-height: 1.5">Het kan andersom. Kandidaten horen vooraf alles, ook wat minder is. Daardoor accepteren 9 van de 10 de aanbieding.</p>
-<p style="margin: 20px 0 0; color: #45403a">Hbo-technici met minimaal 3 jaar ervaring voor mkb-maakbedrijven van 50 tot 500 fte, in defensie, aerospace en energietechniek. Zuid-Nederland.</p>
+<p style="margin: 20px 0 0; color: #45403a">Hbo- en wo-engineers met minimaal 3 jaar ervaring, voor mkb-maakbedrijven in Nederland van 50 tot 500 fte.</p>
 </div>
 </div>
-
-<section style="margin-top: 96px; padding-top: 40px; border-top: 1px solid #e0dbd3; display: flex; flex-wrap: wrap; gap: 24px 64px">
-<h2 style="flex: 1 1 280px; margin: 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">Wat het kost</h2>
-<div style="flex: 999 1 560px; min-width: 0; max-width: 720px">
-<p style="margin: 0">Zonder kleine letters. Eén vast bedrag, hoe hoog het salaris ook is.</p>
-<div style="margin-top: 28px; max-width: 440px; background: #ffffff; border: 1px solid #e0dbd3; padding: 32px 28px 28px; font-family: 'JetBrains Mono', monospace; font-size: 15px; line-height: 1.6; color: #141210">
-<p style="margin: 0; text-align: center; font-weight: 700; font-size: 17px; letter-spacing: 0.04em">HET EERLIJKE VERHAAL</p>
-<p style="margin: 2px 0 0; text-align: center; color: #5f5a52; font-size: 13px">Breda · KvK 77274032</p>
-<div style="border-top: 2px dashed #c9c2b7; margin: 16px 0" aria-hidden="true"></div>
-<div style="display: flex; justify-content: space-between; gap: 16px; "><span>1x plaatsing hbo-technicus</span><span style="white-space: nowrap">€ 12.500,00</span></div>
-<div style="display: flex; justify-content: space-between; gap: 16px; "><span>Aanbetaling bij de start</span><span style="white-space: nowrap">€ 1.500,00</span></div>
-<div style="display: flex; justify-content: space-between; gap: 16px; color: #5f5a52; "><span>&nbsp;&nbsp;verrekend bij plaatsing</span><span style="white-space: nowrap">-€ 1.500,00</span></div>
-<div style="border-top: 2px dashed #c9c2b7; margin: 16px 0" aria-hidden="true"></div>
-<div style="display: flex; justify-content: space-between; gap: 16px; font-weight: 700; "><span>TOTAAL excl. btw</span><span style="white-space: nowrap">€ 12.500,00</span></div>
-<div style="display: flex; justify-content: space-between; gap: 16px; font-weight: 700; "><span>Verborgen kosten</span><span style="white-space: nowrap">€ 0,00</span></div>
-<div style="display: flex; justify-content: space-between; gap: 16px; color: #5f5a52; "><span>Hoe hoog het salaris ook is</span><span style="white-space: nowrap">€ 0,00 extra</span></div>
-<div style="border-top: 2px dashed #c9c2b7; margin: 16px 0" aria-hidden="true"></div>
-<p style="margin: 0 0 6px; font-weight: 700">INBEGREPEN</p>
-<p style="margin: 0">* Intake binnen 2 werkdagen, vacaturetekst binnen 24 uur</p>
-<p style="margin: 0">* Na 1 week een eerlijke tussenstand. Niet haalbaar? Dan stoppen we.</p>
-<p style="margin: 0">* 6 maanden kosteloze vervanging, vanaf de startdatum</p>
-<p style="margin: 0">* Factuur pas bij het tekenen van het contract</p>
-<div style="border-top: 2px dashed #c9c2b7; margin: 16px 0" aria-hidden="true"></div>
-<p style="margin: 0 0 6px; font-weight: 700">JULLIE KANT</p>
-<p style="margin: 0">* Feedback binnen 3 werkdagen</p>
-<p style="margin: 0">* Gespreksrondes vast vanaf de intake</p>
-<div style="border-top: 2px dashed #c9c2b7; margin: 16px 0" aria-hidden="true"></div>
-<p style="margin: 0; text-align: center; color: #5f5a52; font-size: 13px">Bewaar dit bonnetje. Of niet,<br>het staat ook op de site.</p>
-</div>
-</div>
-</section>
-
 <section class="verhaal" style="margin-top: 96px; padding-top: 40px; border-top: 1px solid #e0dbd3">
 <h2 style="margin: 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">Van eerste belletje tot eerste werkdag</h2>
 <div style="margin-top: 48px; display: flex; flex-wrap: wrap; gap: 48px 80px; align-items: flex-start">
-<div class="vh-stappen" style="flex: 999 1 480px; min-width: 0"><div class="st1" style="min-height: 460px; display: flex; flex-direction: column; justify-content: center; border-top: 1px solid #e0dbd3">
+<div class="vh-stappen" style="flex: 999 1 480px; min-width: 0"><div class="st1" style="min-height: 340px; display: flex; flex-direction: column; justify-content: center; border-top: 1px solid #e0dbd3">
 <p style="margin: 0; font-size: 15px; font-weight: 700; color: #cf4318">Stap 1</p>
 <h3 style="margin: 6px 0 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">Je belt of stuurt een bericht</h3>
 <p style="margin: 14px 0 0; max-width: 460px; color: #45403a">Een half uur sparren over de vacature. Daarna hoor je eerlijk of hij vulbaar is.</p>
-</div><div class="st2" style="min-height: 460px; display: flex; flex-direction: column; justify-content: center; border-top: 1px solid #e0dbd3">
+</div><div class="st2" style="min-height: 340px; display: flex; flex-direction: column; justify-content: center; border-top: 1px solid #e0dbd3">
 <p style="margin: 0; font-size: 15px; font-weight: 700; color: #cf4318">Stap 2</p>
 <h3 style="margin: 6px 0 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">Intake binnen 2 werkdagen</h3>
 <p style="margin: 14px 0 0; max-width: 460px; color: #45403a">Op locatie, ongeveer een uur. De data voor de gespreksrondes liggen meteen vast.</p>
-</div><div class="st3" style="min-height: 460px; display: flex; flex-direction: column; justify-content: center; border-top: 1px solid #e0dbd3">
+</div><div class="st3" style="min-height: 340px; display: flex; flex-direction: column; justify-content: center; border-top: 1px solid #e0dbd3">
 <p style="margin: 0; font-size: 15px; font-weight: 700; color: #cf4318">Stap 3</p>
 <h3 style="margin: 6px 0 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">Vacaturetekst binnen 24 uur</h3>
 <p style="margin: 14px 0 0; max-width: 460px; color: #45403a">Met salaris en nadelen erin. Jij controleert, en dezelfde dag start de werving.</p>
-</div><div class="st4" style="min-height: 460px; display: flex; flex-direction: column; justify-content: center; border-top: 1px solid #e0dbd3">
+</div><div class="st4" style="min-height: 340px; display: flex; flex-direction: column; justify-content: center; border-top: 1px solid #e0dbd3">
 <p style="margin: 0; font-size: 15px; font-weight: 700; color: #cf4318">Stap 4</p>
 <h3 style="margin: 6px 0 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">Elke week een update</h3>
-<p style="margin: 14px 0 0; max-width: 460px; color: #45403a">Hoeveel mensen benaderd, gesproken en voorgesteld. Na 1 week een eerlijke tussenstand.</p>
-</div><div class="st5" style="min-height: 460px; display: flex; flex-direction: column; justify-content: center; border-top: 1px solid #e0dbd3">
+<p style="margin: 14px 0 0; max-width: 460px; color: #45403a">Hoeveel mensen benaderd, gesproken en voorgesteld. Elke maand ook hoe snel jullie feedback gaven tegenover de afspraak. Na 1 week een eerlijke tussenstand.</p>
+</div><div class="st5" style="min-height: 340px; display: flex; flex-direction: column; justify-content: center; border-top: 1px solid #e0dbd3">
 <p style="margin: 0; font-size: 15px; font-weight: 700; color: #cf4318">Stap 5</p>
 <h3 style="margin: 6px 0 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">Getekend contract</h3>
 <p style="margin: 14px 0 0; max-width: 460px; color: #45403a">Pas dan de factuur voor de rest van de fee. Daarna 6 maanden kosteloze vervanging.</p>
@@ -199,26 +174,13 @@ body:has(.mnu-cb:checked){overflow:hidden}
 <div style="margin-top: 28px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 8px 40px"><div><h3 style="margin: 0; padding: 14px 0 6px; border-top: 1px solid #e0dbd3; font-size: 18px">De vacature</h3><ul style="margin: 0 0 12px; padding-left: 20px; display: grid; gap: 6px; font-size: 17px; color: #45403a"><li>Waarom is deze vacature er, en waarom nu?</li><li>Wat is er tot nu toe geprobeerd, en waarom lukte het niet?</li><li>Wat zijn de nadelen van de rol en het bedrijf?</li></ul></div><div><h3 style="margin: 0; padding: 14px 0 6px; border-top: 1px solid #e0dbd3; font-size: 18px">Geld</h3><ul style="margin: 0 0 12px; padding-left: 20px; display: grid; gap: 6px; font-size: 17px; color: #45403a"><li>Wat is de salarisrange, en mag die in de vacature?</li><li>Welke extra's zijn er, en wat staat er echt in het contract?</li></ul></div><div><h3 style="margin: 0; padding: 14px 0 6px; border-top: 1px solid #e0dbd3; font-size: 18px">Tempo</h3><ul style="margin: 0 0 12px; padding-left: 20px; display: grid; gap: 6px; font-size: 17px; color: #45403a"><li>Wie beslist, en zit die bij de gesprekken?</li><li>Welke data plannen we nu al voor de twee gespreksrondes?</li></ul></div><div><h3 style="margin: 0; padding: 14px 0 6px; border-top: 1px solid #e0dbd3; font-size: 18px">Samenwerking</h3><ul style="margin: 0 0 12px; padding-left: 20px; display: grid; gap: 6px; font-size: 17px; color: #45403a"><li>Werkt er een ander bureau of een interne recruiter aan dezelfde vacature?</li><li>Mag ik over de vloer lopen en de hiring manager spreken?</li></ul></div></div>
 </div>
 </section>
-
-<section style="margin-top: 96px; padding-top: 40px; border-top: 1px solid #e0dbd3; display: flex; flex-wrap: wrap; gap: 24px 64px">
-<h2 style="flex: 1 1 280px; margin: 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">Wat jullie elke week zien</h2>
-<div style="flex: 999 1 560px; min-width: 0; max-width: 720px">
-<p style="margin: 0">Elke week een update: hoeveel mensen benaderd, gesproken en voorgesteld. Elke maand hoe snel jullie feedback gaven tegenover de afspraak. Gaat het tempo een kandidaat kosten, dan staat dat erin.</p>
-<div style="margin-top: 28px; padding: 24px; border: 1px solid #e0dbd3; border-radius: 8px; background: #ffffff; font-size: 17px">
-<p style="margin: 0 0 12px; font-weight: 700">Kwaliteitsengineer composites, week 3 <span style="font-weight: 400; color: #5f5a52">(voorbeeld)</span></p>
-<p style="margin: 0">31 benaderd · 8 gesproken · 3 voorgesteld · 1 gesprek gepland</p>
-<p style="margin: 12px 0 0; color: #cf4318">Feedback duurde gemiddeld 4,5 werkdagen, afspraak is 3. Eén kandidaat heeft inmiddels een ander aanbod.</p>
-</div>
-</div>
-</section>
-
 <section style="margin-top: 96px; padding-top: 40px; border-top: 1px solid #e0dbd3; display: flex; flex-wrap: wrap; gap: 24px 64px">
 <div style="flex: 1 1 280px"><h2 style="margin: 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">De nadelen horen er ook bij</h2><div role="img" aria-label="Fotoplek: Portret, ontspannen, half lachend. Buiten of in je kantoor, natuurlijk licht." style="margin-top: 28px; width: 100%; max-width: 280px; aspect-ratio: 4 / 5; background: #e6e1d9; display: flex; align-items: flex-end"><p style="margin: 0; padding: 16px; font-size: 13px; line-height: 1.4; color: #45403a"><b style="color: #141210">Headshot · 4:5</b><br>Portret, ontspannen, half lachend. Buiten of in je kantoor, natuurlijk licht.</p></div></div>
 <div style="flex: 999 1 560px; min-width: 0; max-width: 720px">
 <p style="margin: 0">Eén persoon betekent ook beperkingen. Liever hoor je die nu dan halverwege de opdracht.</p>
 <div style="margin-top: 24px"><ul style="margin: 0; padding-left: 22px; display: grid; gap: 14px">
 <li><b>Eén recruiter, geen team.</b> Je hebt één aanspreekpunt, van intake tot de eerste werkdag. Opvolging, updates en administratie lopen via een eigen systeem, zodat niemand wordt vergeten.</li>
-<li><b>Maximaal [3] opdrachten tegelijk.</b> Vol is vol. Liever later starten dan half werk.</li>
+<li><b>Maximaal 5 opdrachten tegelijk.</b> Vol is vol. Liever later starten dan half werk.</li>
 <li><b>Nieuw als ondernemer, niet als recruiter.</b> 93 hires in 12 maanden bij Samsung SDS (<a href="cases.html">zie cases</a>). Het netwerk groeit nog. Daarom nog geen garantie op aantallen, wel na 1 week een eerlijke tussenstand.</li>
 </ul></div>
 <p style="margin: 28px 0 0; color: #45403a">Waarom Het <b>Eerlijke</b> Verhaal bestaat, lees je op <a href="over.html">Over</a>.</p>
@@ -229,20 +191,21 @@ body:has(.mnu-cb:checked){overflow:hidden}
 <h2 style="flex: 1 1 280px; margin: 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">Goed om te weten</h2>
 <div style="flex: 999 1 560px; min-width: 0; max-width: 720px">
 <h3 style="margin: 0; font-size: 22px">Jullie naam staat in de vacature</h3>
-<p style="margin: 10px 0 0">Een kandidaat wil weten waar hij solliciteert, dus de bedrijfsnaam staat er altijd in. Dat betekent ook dat iemand de vacature bij mij kan zien en daarna rechtstreeks bij jullie solliciteert. Zo gaan we daarmee om:</p>
-<ol style="margin: 20px 0 0; padding-left: 26px; display: grid; gap: 14px">
+<p style="margin: 10px 0 0">Een kandidaat wil weten waar hij solliciteert, dus de bedrijfsnaam staat er altijd in. Dat betekent ook dat iemand de vacature bij mij kan zien en daarna rechtstreeks bij jullie solliciteert.</p>
+<details class="afspr" style="margin-top: 16px; border-top: 1px solid #e0dbd3; border-bottom: 1px solid #e0dbd3"><summary style="padding: 16px 0; font-weight: 700; font-size: 19px; cursor: pointer">Zo gaat het met rechtstreekse sollicitaties</summary>
+<ol style="margin: 4px 0 20px; padding-left: 26px; display: grid; gap: 14px">
 <li><b>Eén versie van de vacature.</b> Jullie vacature blijft op jullie eigen site staan, met salaris en nadelen erbij. Wie via jullie site solliciteert, blijft van jullie.</li>
 <li><b>Geen ander bureau op dezelfde vacature.</b> Tijdens de opdracht werf ik als enige bureau. Jullie eigen werving loopt door.</li>
 <li><b>Fee alleen voor wie ik heb voorgesteld.</b> Solliciteert iemand rechtstreeks bij jullie die nooit contact met mij had, dan kost dat niets.</li>
 <li><b>Wel als ik iemand al gesproken heb.</b> Solliciteert een kandidaat rechtstreeks die ik al heb gesproken of voorgesteld, en wordt die binnen 12 maanden aangenomen, dan geldt de fee.</li>
 <li><b>Bewijs ligt klaar.</b> Elk contact met een kandidaat staat met datum in mijn systeem. Is er twijfel, dan laat ik het zien. Is het niet aan te tonen, dan reken ik het niet.</li>
-</ol>
+</ol></details>
 </div>
 </section>
 
 <section class="faq" style="margin-top: 96px; padding-top: 40px; border-top: 1px solid #e0dbd3; display: flex; flex-wrap: wrap; gap: 24px 64px">
 <h2 style="flex: 1 1 280px; margin: 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">Veelgestelde vragen</h2>
-<div style="flex: 999 1 560px; min-width: 0; max-width: 720px; border-bottom: 1px solid #e0dbd3"><details style="border-top: 1px solid #e0dbd3"><summary style="padding: 16px 0; font-weight: 700; font-size: 19px; cursor: pointer">Wat kost het precies?</summary><p style="margin: 0 0 18px; color: #45403a">€ 12.500 excl. btw per plaatsing. Dat bedrag ligt vast, hoe hoog het salaris ook is. Bij de start betaal je € 1.500 aanbetaling, die bij de plaatsing wordt verrekend. Andere kosten zijn er niet.</p></details><details style="border-top: 1px solid #e0dbd3"><summary style="padding: 16px 0; font-weight: 700; font-size: 19px; cursor: pointer">Hoe snel gaat het?</summary><p style="margin: 0 0 18px; color: #45403a">De intake volgt binnen 2 werkdagen na het eerste gesprek. Binnen 24 uur daarna ligt de vacaturetekst bij jou ter controle, en dezelfde dag worden de eerste mensen benaderd. Na 1 week krijg je een tussenstand.</p></details><details style="border-top: 1px solid #e0dbd3"><summary style="padding: 16px 0; font-weight: 700; font-size: 19px; cursor: pointer">Wanneer krijg ik de factuur?</summary><p style="margin: 0 0 18px; color: #45403a">De aanbetaling bij akkoord op de offerte, met 7 dagen betaaltermijn. Het werk start meteen. De rest van de fee pas als de kandidaat het contract heeft getekend.</p></details><details style="border-top: 1px solid #e0dbd3"><summary style="padding: 16px 0; font-weight: 700; font-size: 19px; cursor: pointer">Wat als er geen geschikte kandidaten komen?</summary><p style="margin: 0 0 18px; color: #45403a">Na 1 week krijg je een eerlijke tussenstand: hoeveel mensen er zijn benaderd en gesproken, en of de vacature haalbaar is. Is hij dat niet, dan stoppen we. Je betaalt dan niets meer dan de aanbetaling.</p></details><details style="border-top: 1px solid #e0dbd3"><summary style="padding: 16px 0; font-weight: 700; font-size: 19px; cursor: pointer">Wat als de kandidaat snel weer vertrekt?</summary><p style="margin: 0 0 18px; color: #45403a">Gaat de kandidaat binnen 6 maanden na de startdatum weg, dan wordt er één keer kosteloos een vervanger gezocht.</p></details><details style="border-top: 1px solid #e0dbd3"><summary style="padding: 16px 0; font-weight: 700; font-size: 19px; cursor: pointer">Mogen we zelf blijven werven?</summary><p style="margin: 0 0 18px; color: #45403a">Ja. Jullie vacature blijft op jullie eigen site staan, en wie daar solliciteert, blijft van jullie. Wel werkt er tijdens de opdracht geen ander bureau op dezelfde vacature.</p></details><details style="border-top: 1px solid #e0dbd3"><summary style="padding: 16px 0; font-weight: 700; font-size: 19px; cursor: pointer">Voor welke functies en bedrijven werk je?</summary><p style="margin: 0 0 18px; color: #45403a">Hbo-technici met minimaal 3 jaar ervaring, voor mkb-maakbedrijven van 50 tot 500 fte, in defensie, aerospace en energietechniek, in Zuid-Nederland. Geen starters, geen mbo-volume en geen uitzendwerk.</p></details></div>
+<div style="flex: 999 1 560px; min-width: 0; max-width: 720px; border-bottom: 1px solid #e0dbd3"><details style="border-top: 1px solid #e0dbd3"><summary style="padding: 16px 0; font-weight: 700; font-size: 19px; cursor: pointer">Wat kost het precies?</summary><p style="margin: 0 0 18px; color: #45403a">€ 12.500 excl. btw per plaatsing. Dat bedrag ligt vast, hoe hoog het salaris ook is. Bij de start betaal je € 1.500 aanbetaling, die bij de plaatsing wordt verrekend. Andere kosten zijn er niet.</p></details><details style="border-top: 1px solid #e0dbd3"><summary style="padding: 16px 0; font-weight: 700; font-size: 19px; cursor: pointer">Hoe snel gaat het?</summary><p style="margin: 0 0 18px; color: #45403a">De intake volgt binnen 2 werkdagen na het eerste gesprek. Binnen 24 uur daarna ligt de vacaturetekst bij jou ter controle, en dezelfde dag worden de eerste mensen benaderd. Na 1 week krijg je een tussenstand.</p></details><details style="border-top: 1px solid #e0dbd3"><summary style="padding: 16px 0; font-weight: 700; font-size: 19px; cursor: pointer">Wanneer krijg ik de factuur?</summary><p style="margin: 0 0 18px; color: #45403a">De aanbetaling bij akkoord op de offerte, met 7 dagen betaaltermijn. Het werk start meteen. De rest van de fee pas als de kandidaat het contract heeft getekend.</p></details><details style="border-top: 1px solid #e0dbd3"><summary style="padding: 16px 0; font-weight: 700; font-size: 19px; cursor: pointer">Wat als er geen geschikte kandidaten komen?</summary><p style="margin: 0 0 18px; color: #45403a">Na 1 week krijg je een eerlijke tussenstand: hoeveel mensen er zijn benaderd en gesproken, en of de vacature haalbaar is. Is hij dat niet, dan stoppen we. Je betaalt dan niets meer dan de aanbetaling.</p></details><details style="border-top: 1px solid #e0dbd3"><summary style="padding: 16px 0; font-weight: 700; font-size: 19px; cursor: pointer">Wat als de kandidaat snel weer vertrekt?</summary><p style="margin: 0 0 18px; color: #45403a">Gaat de kandidaat binnen 6 maanden na de startdatum weg, dan wordt er één keer kosteloos een vervanger gezocht.</p></details><details style="border-top: 1px solid #e0dbd3"><summary style="padding: 16px 0; font-weight: 700; font-size: 19px; cursor: pointer">Mogen we zelf blijven werven?</summary><p style="margin: 0 0 18px; color: #45403a">Ja. Jullie vacature blijft op jullie eigen site staan, en wie daar solliciteert, blijft van jullie. Wel werkt er tijdens de opdracht geen ander bureau op dezelfde vacature.</p></details><details style="border-top: 1px solid #e0dbd3"><summary style="padding: 16px 0; font-weight: 700; font-size: 19px; cursor: pointer">Voor welke functies en bedrijven werk je?</summary><p style="margin: 0 0 18px; color: #45403a">Hbo- en wo-engineers met minimaal 3 jaar ervaring, voor mkb-maakbedrijven in Nederland van 50 tot 500 fte. Geen starters, geen mbo-volume en geen uitzendwerk.</p></details></div>
 </section>
 
 <section style="margin-top: 96px; padding-top: 40px; border-top: 1px solid #e0dbd3; display: flex; flex-wrap: wrap; gap: 24px 64px">
@@ -270,7 +233,7 @@ body:has(.mnu-cb:checked){overflow:hidden}
 <div style="max-width: 1160px; margin: 0 auto; padding: 64px 24px 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 40px 48px">
 <div>
 <a href="index.html" aria-label="Het Eerlijke Verhaal, naar de home" style="display: inline-block; color: #f1ede7; text-decoration: none; font-size: 40px; line-height: 0.95; letter-spacing: -0.03em"><span style="display: block; font-weight: 400">Het</span><span style="display: block; font-weight: 800">Eerlijke</span><span style="display: block; font-weight: 400">Verhaal<span style="color: #e5583c">.</span></span></a>
-<p style="margin: 22px 0 0">Werving en selectie van hbo-technici voor mkb-maakbedrijven in Zuid-Nederland.</p>
+<p style="margin: 22px 0 0">Werving en selectie van hbo- en wo-engineers voor mkb-maakbedrijven in Nederland.</p>
 <div style="display: flex; gap: 8px; margin-top: 18px"><a href="https://wa.me/31683795244" aria-label="Stuur een WhatsApp-bericht" style="display: inline-grid; place-items: center; width: 44px; height: 44px; border: 1px solid #3b3630; border-radius: 6px; color: #f1ede7; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.3 7.9L3 21l1.1-4.6A9 9 0 1 1 21 12z"></path></svg></a><a href="tel:+31683795244" aria-label="Bel" style="display: inline-grid; place-items: center; width: 44px; height: 44px; border: 1px solid #3b3630; border-radius: 6px; color: #f1ede7; text-decoration: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg></a><a href="mailto:ernst@heteerlijkeverhaal.com" aria-label="Stuur een mail" style="display: inline-grid; place-items: center; width: 44px; height: 44px; border: 1px solid #3b3630; border-radius: 6px; color: #f1ede7; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg></a></div>
 </div>
 <nav aria-label="Pagina's onderaan">

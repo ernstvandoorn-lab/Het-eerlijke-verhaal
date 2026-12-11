@@ -31,7 +31,7 @@ body:has(.mnu-cb:checked){overflow:hidden}
 @media (max-width: 860px){.nv,.kop-extra{display:none!important}.mnu-knop{display:inline-grid}.kop-in{padding:12px 16px}.kop-logo{font-size:19px!important}.kop-in>div{flex:0 0 auto!important}.kop-in{justify-content:space-between}}
 .mnu-links a[aria-current="page"]{color:#e5583c!important}
 @media (hover: hover){.nv a,.kop-in a[aria-label]{opacity:.5;transition:opacity .2s ease,transform .2s ease}.nv a:hover,.nv a:focus-visible,.nv a[aria-current="page"],.kop-in a[aria-label]:hover,.kop-in a[aria-label]:focus-visible{opacity:1}.nv a:hover,.nv a:focus-visible{transform:scale(1.08)}.kop-in a[aria-label]:hover,.kop-in a[aria-label]:focus-visible{transform:scale(1.15)}}
-.faq summary{list-style:none}.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";float:right;margin-left:16px;color:#cf4318}.faq details[open] summary::after{content:"\2212"}
+.faq summary,.afspr summary{list-style:none}.faq summary::-webkit-details-marker,.afspr summary::-webkit-details-marker{display:none}.faq summary::after,.afspr summary::after{content:"+";float:right;margin-left:16px;color:#cf4318}.faq details[open] summary::after,.afspr[open] summary::after{content:"\2212"}
 [hidden]{display:none!important}
 @keyframes pop{from{opacity:0;transform:translateY(18px);max-height:0;margin-top:0;padding-top:0;padding-bottom:0}}
 .verhaal{timeline-scope:--s1,--s2,--s3,--s4,--s5}
@@ -50,11 +50,11 @@ body:has(.mnu-cb:checked){overflow:hidden}
 <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <meta name="theme-color" content="#141210">
-<meta name="description" content="Recruitment of degree-level engineers for manufacturing SMEs in the southern Netherlands. Fixed fee, and an update every week, even without news.">
+<meta name="description" content="Recruitment of degree-level engineers for manufacturing SMEs in the Netherlands. Fixed fee, and an update every week, even without news.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Het Eerlijke Verhaal">
 <meta property="og:title" content="For employers · Het Eerlijke Verhaal">
-<meta property="og:description" content="Recruitment of degree-level engineers for manufacturing SMEs in the southern Netherlands. Fixed fee, and an update every week, even without news.">
+<meta property="og:description" content="Recruitment of degree-level engineers for manufacturing SMEs in the Netherlands. Fixed fee, and an update every week, even without news.">
 <meta property="og:image" content="https://heteerlijkeverhaal.com/img/deel.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -66,7 +66,7 @@ body:has(.mnu-cb:checked){overflow:hidden}
 <link rel="alternate" hreflang="nl" href="https://heteerlijkeverhaal.com/voor-bedrijven.html">
 <link rel="alternate" hreflang="en" href="https://heteerlijkeverhaal.com/en/voor-bedrijven.html">
 <link rel="alternate" hreflang="x-default" href="https://heteerlijkeverhaal.com/voor-bedrijven.html">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What exactly does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "€12,500 excl. VAT per placement. That amount is fixed, however high the salary. At the start you pay a €1,500 deposit, which is deducted on placement. There are no other costs."}}, {"@type": "Question", "name": "How fast does it go?", "acceptedAnswer": {"@type": "Answer", "text": "The intake takes place within 2 working days of the first conversation. Within 24 hours after that, the vacancy text is with you for review, and the first people are approached the same day. After 1 week you get a progress report."}}, {"@type": "Question", "name": "When do I get the invoice?", "acceptedAnswer": {"@type": "Answer", "text": "The deposit when you accept the quote, with 7 days to pay. Work starts straight away. The rest of the fee only once the candidate has signed the contract."}}, {"@type": "Question", "name": "What if no suitable candidates come up?", "acceptedAnswer": {"@type": "Answer", "text": "After 1 week you get an honest progress report: how many people were approached and spoken to, and whether the vacancy is feasible. If it isn't, we stop. You then pay nothing beyond the deposit."}}, {"@type": "Question", "name": "What if the candidate leaves soon after?", "acceptedAnswer": {"@type": "Answer", "text": "If the candidate leaves within 6 months of the start date, a replacement is found once, free of charge."}}, {"@type": "Question", "name": "Can we keep recruiting ourselves?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Your vacancy stays on your own website, and anyone who applies there stays yours. During the assignment, though, no other agency works on the same vacancy."}}, {"@type": "Question", "name": "Which roles and companies do you work for?", "acceptedAnswer": {"@type": "Answer", "text": "Degree-level engineers with at least 3 years’ experience, for manufacturing SMEs of 50 to 500 FTE, in defence, aerospace and energy technology, in the southern Netherlands. No graduates, no volume hiring for vocational roles and no temp work."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What exactly does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "€12,500 excl. VAT per placement. That amount is fixed, however high the salary. At the start you pay a €1,500 deposit, which is deducted on placement. There are no other costs."}}, {"@type": "Question", "name": "How fast does it go?", "acceptedAnswer": {"@type": "Answer", "text": "The intake takes place within 2 working days of the first conversation. Within 24 hours after that, the vacancy text is with you for review, and the first people are approached the same day. After 1 week you get a progress report."}}, {"@type": "Question", "name": "When do I get the invoice?", "acceptedAnswer": {"@type": "Answer", "text": "The deposit when you accept the quote, with 7 days to pay. Work starts straight away. The rest of the fee only once the candidate has signed the contract."}}, {"@type": "Question", "name": "What if no suitable candidates come up?", "acceptedAnswer": {"@type": "Answer", "text": "After 1 week you get an honest progress report: how many people were approached and spoken to, and whether the vacancy is feasible. If it isn't, we stop. You then pay nothing beyond the deposit."}}, {"@type": "Question", "name": "What if the candidate leaves soon after?", "acceptedAnswer": {"@type": "Answer", "text": "If the candidate leaves within 6 months of the start date, a replacement is found once, free of charge."}}, {"@type": "Question", "name": "Can we keep recruiting ourselves?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Your vacancy stays on your own website, and anyone who applies there stays yours. During the assignment, though, no other agency works on the same vacancy."}}, {"@type": "Question", "name": "Which roles and companies do you work for?", "acceptedAnswer": {"@type": "Answer", "text": "Degree-level engineers with at least 3 years’ experience, for manufacturing SMEs in the Netherlands with 50 to 500 FTE. No graduates, no volume hiring for vocational roles and no temp work."}}]}</script>
 </head>
 <body>
 <div style="background: #141210">
@@ -112,72 +112,47 @@ body:has(.mnu-cb:checked){overflow:hidden}
 
 
 <div style="position: relative; flex: 1; display: grid; place-items: center; padding: 24px">
-<h1 style="margin: 0; font-size: clamp(38px, 5.5vw, 72px); line-height: 1; letter-spacing: -0.04em; font-weight: 800; max-width: 1000px; text-align: center; color: #f1ede7">Your vacancy has been open for ages. And just when you've found someone, they pull out</h1>
+<h1 style="margin: 0; font-size: clamp(38px, 5.5vw, 72px); line-height: 1; letter-spacing: -0.04em; font-weight: 800; max-width: 1000px; text-align: center; color: #f1ede7">Open too long. Too many drop-outs</h1>
 </div>
 
 <p style="position: relative; margin: 0; padding: 0 24px 14px; font-size: 13px; color: #ffffff">Photo: Robson Hatsukami Morgan via Unsplash</p>
 </section>
 
 <main style="max-width: 1160px; margin: 0 auto; padding: 0 24px 96px">
-<div style="margin-top: 72px; display: flex; flex-wrap: wrap; gap: 24px 64px">
+<section aria-labelledby="prijs-kop" style="margin-top: 64px; padding-bottom: 64px; border-bottom: 1px solid #e0dbd3">
+<h2 id="prijs-kop" style="margin: 0; font-size: 15px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #cf4318">What it costs</h2>
+<p style="margin: 10px 0 0; font-size: clamp(76px, 14vw, 176px); font-weight: 800; letter-spacing: -0.05em; line-height: 0.92; white-space: nowrap">€12,500</p>
+<p style="margin: 20px 0 0; max-width: 720px; font-size: 23px; line-height: 1.45; text-wrap: pretty">Per placement, excl. VAT. One fixed amount, however high the salary.</p>
+<div style="margin-top: 44px; display: flex; flex-wrap: wrap; gap: 32px 40px"><div style="flex: 1 1 220px; border-top: 2px solid #141210; padding-top: 14px"><p style="margin: 0; font-size: 40px; font-weight: 800; letter-spacing: -0.03em; line-height: 1">€1,500</p><p style="margin: 8px 0 0; color: #45403a">At the start. Deducted on placement, so it stays at €12,500.</p></div><div style="flex: 1 1 220px; border-top: 2px solid #141210; padding-top: 14px"><p style="margin: 0; font-size: 40px; font-weight: 800; letter-spacing: -0.03em; line-height: 1">€0</p><p style="margin: 8px 0 0; color: #45403a">Extra for a higher salary.</p></div><div style="flex: 1 1 220px; border-top: 2px solid #141210; padding-top: 14px"><p style="margin: 0; font-size: 40px; font-weight: 800; letter-spacing: -0.03em; line-height: 1">€0</p><p style="margin: 8px 0 0; color: #45403a">Hidden costs.</p></div></div>
+<p style="margin: 36px 0 0; max-width: 720px; color: #45403a">What I ask of you: feedback within 3 working days, and fixed dates for the interview rounds from the intake.</p>
+</section>
+<div style="margin-top: 64px; display: flex; flex-wrap: wrap; gap: 24px 64px">
 <div style="flex: 1 1 280px"></div>
 <div style="flex: 999 1 560px; min-width: 0; max-width: 720px">
 <p style="margin: 0; font-size: 23px; line-height: 1.5">It can work the other way round. Candidates hear everything up front, including the less good parts. That's why 9 out of 10 accept the offer.</p>
-<p style="margin: 20px 0 0; color: #45403a">Degree-level engineers with at least 3 years’ experience for manufacturing SMEs of 50 to 500 FTE, in defence, aerospace and energy technology. Southern Netherlands.</p>
+<p style="margin: 20px 0 0; color: #45403a">Degree-level engineers with at least 3 years’ experience, for manufacturing SMEs in the Netherlands with 50 to 500 FTE.</p>
 </div>
 </div>
-
-<section style="margin-top: 96px; padding-top: 40px; border-top: 1px solid #e0dbd3; display: flex; flex-wrap: wrap; gap: 24px 64px">
-<h2 style="flex: 1 1 280px; margin: 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">What it costs</h2>
-<div style="flex: 999 1 560px; min-width: 0; max-width: 720px">
-<p style="margin: 0">No small print. One fixed fee, however high the salary.</p>
-<div style="margin-top: 28px; max-width: 440px; background: #ffffff; border: 1px solid #e0dbd3; padding: 32px 28px 28px; font-family: 'JetBrains Mono', monospace; font-size: 15px; line-height: 1.6; color: #141210">
-<p style="margin: 0; text-align: center; font-weight: 700; font-size: 17px; letter-spacing: 0.04em">HET EERLIJKE VERHAAL</p>
-<p style="margin: 2px 0 0; text-align: center; color: #5f5a52; font-size: 13px">Breda · KvK 77274032</p>
-<div style="border-top: 2px dashed #c9c2b7; margin: 16px 0" aria-hidden="true"></div>
-<div style="display: flex; justify-content: space-between; gap: 16px; "><span>1x placement, degree-level engineer</span><span style="white-space: nowrap">€12,500.00</span></div>
-<div style="display: flex; justify-content: space-between; gap: 16px; "><span>Deposit at the start</span><span style="white-space: nowrap">€1,500.00</span></div>
-<div style="display: flex; justify-content: space-between; gap: 16px; color: #5f5a52; "><span>&nbsp;&nbsp;deducted on placement</span><span style="white-space: nowrap">-€1,500.00</span></div>
-<div style="border-top: 2px dashed #c9c2b7; margin: 16px 0" aria-hidden="true"></div>
-<div style="display: flex; justify-content: space-between; gap: 16px; font-weight: 700; "><span>TOTAL excl. VAT</span><span style="white-space: nowrap">€12,500.00</span></div>
-<div style="display: flex; justify-content: space-between; gap: 16px; font-weight: 700; "><span>Hidden costs</span><span style="white-space: nowrap">€0.00</span></div>
-<div style="display: flex; justify-content: space-between; gap: 16px; color: #5f5a52; "><span>However high the salary</span><span style="white-space: nowrap">€0.00 extra</span></div>
-<div style="border-top: 2px dashed #c9c2b7; margin: 16px 0" aria-hidden="true"></div>
-<p style="margin: 0 0 6px; font-weight: 700">INCLUDED</p>
-<p style="margin: 0">* Intake within 2 working days, vacancy text within 24 hours</p>
-<p style="margin: 0">* An honest progress report after 1 week. Not feasible? Then we stop.</p>
-<p style="margin: 0">* 6 months free replacement, from the start date</p>
-<p style="margin: 0">* Invoice only once the contract is signed</p>
-<div style="border-top: 2px dashed #c9c2b7; margin: 16px 0" aria-hidden="true"></div>
-<p style="margin: 0 0 6px; font-weight: 700">YOUR SIDE</p>
-<p style="margin: 0">* Feedback within 3 working days</p>
-<p style="margin: 0">* Interview rounds fixed from the intake</p>
-<div style="border-top: 2px dashed #c9c2b7; margin: 16px 0" aria-hidden="true"></div>
-<p style="margin: 0; text-align: center; color: #5f5a52; font-size: 13px">Keep this receipt. Or don't,<br>it's on the website too.</p>
-</div>
-</div>
-</section>
-
 <section class="verhaal" style="margin-top: 96px; padding-top: 40px; border-top: 1px solid #e0dbd3">
 <h2 style="margin: 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">From first call to first day</h2>
 <div style="margin-top: 48px; display: flex; flex-wrap: wrap; gap: 48px 80px; align-items: flex-start">
-<div class="vh-stappen" style="flex: 999 1 480px; min-width: 0"><div class="st1" style="min-height: 460px; display: flex; flex-direction: column; justify-content: center; border-top: 1px solid #e0dbd3">
+<div class="vh-stappen" style="flex: 999 1 480px; min-width: 0"><div class="st1" style="min-height: 340px; display: flex; flex-direction: column; justify-content: center; border-top: 1px solid #e0dbd3">
 <p style="margin: 0; font-size: 15px; font-weight: 700; color: #cf4318">Step 1</p>
 <h3 style="margin: 6px 0 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">You call or send a message</h3>
 <p style="margin: 14px 0 0; max-width: 460px; color: #45403a">Half an hour talking the vacancy through. Afterwards you hear honestly whether it's fillable.</p>
-</div><div class="st2" style="min-height: 460px; display: flex; flex-direction: column; justify-content: center; border-top: 1px solid #e0dbd3">
+</div><div class="st2" style="min-height: 340px; display: flex; flex-direction: column; justify-content: center; border-top: 1px solid #e0dbd3">
 <p style="margin: 0; font-size: 15px; font-weight: 700; color: #cf4318">Step 2</p>
 <h3 style="margin: 6px 0 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">Intake within 2 working days</h3>
 <p style="margin: 14px 0 0; max-width: 460px; color: #45403a">On site, about an hour. The dates for the interview rounds are fixed straight away.</p>
-</div><div class="st3" style="min-height: 460px; display: flex; flex-direction: column; justify-content: center; border-top: 1px solid #e0dbd3">
+</div><div class="st3" style="min-height: 340px; display: flex; flex-direction: column; justify-content: center; border-top: 1px solid #e0dbd3">
 <p style="margin: 0; font-size: 15px; font-weight: 700; color: #cf4318">Step 3</p>
 <h3 style="margin: 6px 0 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">Vacancy text within 24 hours</h3>
 <p style="margin: 14px 0 0; max-width: 460px; color: #45403a">With salary and downsides included. You check it, and recruitment starts the same day.</p>
-</div><div class="st4" style="min-height: 460px; display: flex; flex-direction: column; justify-content: center; border-top: 1px solid #e0dbd3">
+</div><div class="st4" style="min-height: 340px; display: flex; flex-direction: column; justify-content: center; border-top: 1px solid #e0dbd3">
 <p style="margin: 0; font-size: 15px; font-weight: 700; color: #cf4318">Step 4</p>
 <h3 style="margin: 6px 0 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">An update every week</h3>
-<p style="margin: 14px 0 0; max-width: 460px; color: #45403a">How many people were approached, spoken to and put forward. An honest progress report after 1 week.</p>
-</div><div class="st5" style="min-height: 460px; display: flex; flex-direction: column; justify-content: center; border-top: 1px solid #e0dbd3">
+<p style="margin: 14px 0 0; max-width: 460px; color: #45403a">How many people approached, spoken to and put forward. Every month, also how fast you gave feedback against the agreed time. After 1 week, an honest progress check.</p>
+</div><div class="st5" style="min-height: 340px; display: flex; flex-direction: column; justify-content: center; border-top: 1px solid #e0dbd3">
 <p style="margin: 0; font-size: 15px; font-weight: 700; color: #cf4318">Step 5</p>
 <h3 style="margin: 6px 0 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">Contract signed</h3>
 <p style="margin: 14px 0 0; max-width: 460px; color: #45403a">Only then the invoice for the rest of the fee. After that, 6 months free replacement.</p>
@@ -199,26 +174,13 @@ body:has(.mnu-cb:checked){overflow:hidden}
 <div style="margin-top: 28px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 8px 40px"><div><h3 style="margin: 0; padding: 14px 0 6px; border-top: 1px solid #e0dbd3; font-size: 18px">The vacancy</h3><ul style="margin: 0 0 12px; padding-left: 20px; display: grid; gap: 6px; font-size: 17px; color: #45403a"><li>Why does this vacancy exist, and why now?</li><li>What has been tried so far, and why didn't it work?</li><li>What are the downsides of the role and the company?</li></ul></div><div><h3 style="margin: 0; padding: 14px 0 6px; border-top: 1px solid #e0dbd3; font-size: 18px">Money</h3><ul style="margin: 0 0 12px; padding-left: 20px; display: grid; gap: 6px; font-size: 17px; color: #45403a"><li>What is the salary range, and can it go in the vacancy?</li><li>What extras are there, and what's actually in the contract?</li></ul></div><div><h3 style="margin: 0; padding: 14px 0 6px; border-top: 1px solid #e0dbd3; font-size: 18px">Pace</h3><ul style="margin: 0 0 12px; padding-left: 20px; display: grid; gap: 6px; font-size: 17px; color: #45403a"><li>Who decides, and do they attend the interviews?</li><li>Which dates do we fix now for the two interview rounds?</li></ul></div><div><h3 style="margin: 0; padding: 14px 0 6px; border-top: 1px solid #e0dbd3; font-size: 18px">Working together</h3><ul style="margin: 0 0 12px; padding-left: 20px; display: grid; gap: 6px; font-size: 17px; color: #45403a"><li>Is another agency or an in-house recruiter working on the same vacancy?</li><li>Can I walk the shop floor and talk to the hiring manager?</li></ul></div></div>
 </div>
 </section>
-
-<section style="margin-top: 96px; padding-top: 40px; border-top: 1px solid #e0dbd3; display: flex; flex-wrap: wrap; gap: 24px 64px">
-<h2 style="flex: 1 1 280px; margin: 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">What you see every week</h2>
-<div style="flex: 999 1 560px; min-width: 0; max-width: 720px">
-<p style="margin: 0">An update every week: how many people were approached, spoken to and put forward. Every month, how fast your feedback came compared with what was agreed. If the pace is about to cost you a candidate, it says so.</p>
-<div style="margin-top: 28px; padding: 24px; border: 1px solid #e0dbd3; border-radius: 8px; background: #ffffff; font-size: 17px">
-<p style="margin: 0 0 12px; font-weight: 700">Quality engineer composites, week 3 <span style="font-weight: 400; color: #5f5a52">(example)</span></p>
-<p style="margin: 0">31 approached · 8 spoken to · 3 put forward · 1 interview scheduled</p>
-<p style="margin: 12px 0 0; color: #cf4318">Feedback took 4.5 working days on average; the agreement is 3. One candidate now has another offer.</p>
-</div>
-</div>
-</section>
-
 <section style="margin-top: 96px; padding-top: 40px; border-top: 1px solid #e0dbd3; display: flex; flex-wrap: wrap; gap: 24px 64px">
 <div style="flex: 1 1 280px"><h2 style="margin: 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">The downsides come with it too</h2><div role="img" aria-label="Photo slot: portrait, relaxed, half smiling. Outdoors or in your office, natural light." style="margin-top: 28px; width: 100%; max-width: 280px; aspect-ratio: 4 / 5; background: #e6e1d9; display: flex; align-items: flex-end"><p style="margin: 0; padding: 16px; font-size: 13px; line-height: 1.4; color: #45403a"><b style="color: #141210">Headshot · 4:5</b><br>Portrait, relaxed, half smiling. Outdoors or in your office, natural light.</p></div></div>
 <div style="flex: 999 1 560px; min-width: 0; max-width: 720px">
 <p style="margin: 0">One person also means limits. Better to hear them now than halfway through the assignment.</p>
 <div style="margin-top: 24px"><ul style="margin: 0; padding-left: 22px; display: grid; gap: 14px">
 <li><b>One recruiter, not a team.</b> You have one point of contact, from intake to first day. Follow-ups, updates and admin run through a dedicated system, so nobody gets forgotten.</li>
-<li><b>No more than [3] assignments at once.</b> Full is full. Better to start later than do half a job.</li>
+<li><b>No more than 5 assignments at once.</b> Full is full. Better to start later than do half a job.</li>
 <li><b>New as a business owner, not as a recruiter.</b> 93 hires in 12 months at Samsung SDS (<a href="cases.html">see case studies</a>). The network is still growing. So no guarantee on numbers yet, but an honest progress report after 1 week.</li>
 </ul></div>
 <p style="margin: 28px 0 0; color: #45403a">Why Het <b>Eerlijke</b> Verhaal exists is on the <a href="over.html">About</a> page.</p>
@@ -229,20 +191,21 @@ body:has(.mnu-cb:checked){overflow:hidden}
 <h2 style="flex: 1 1 280px; margin: 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">Good to know</h2>
 <div style="flex: 999 1 560px; min-width: 0; max-width: 720px">
 <h3 style="margin: 0; font-size: 22px">Your name is in the vacancy</h3>
-<p style="margin: 10px 0 0">A candidate wants to know where they're applying, so the company name is always included. That also means someone can see the vacancy with me and then apply to you directly. This is how we handle that:</p>
-<ol style="margin: 20px 0 0; padding-left: 26px; display: grid; gap: 14px">
+<p style="margin: 10px 0 0">A candidate wants to know where they're applying, so the company name is always included. That also means someone can see the vacancy with me and then apply to you directly.</p>
+<details class="afspr" style="margin-top: 16px; border-top: 1px solid #e0dbd3; border-bottom: 1px solid #e0dbd3"><summary style="padding: 16px 0; font-weight: 700; font-size: 19px; cursor: pointer">How direct applications work</summary>
+<ol style="margin: 4px 0 20px; padding-left: 26px; display: grid; gap: 14px">
 <li><b>One version of the vacancy.</b> Your vacancy stays on your own website, with salary and downsides included. Anyone who applies through your site stays yours.</li>
 <li><b>No other agency on the same vacancy.</b> During the assignment I'm the only agency recruiting. Your own recruitment carries on.</li>
 <li><b>A fee only for people I've put forward.</b> If someone who never had contact with me applies to you directly, that costs nothing.</li>
 <li><b>It does if I've already spoken to them.</b> If a candidate I've already spoken to or put forward applies directly and is hired within 12 months, the fee applies.</li>
 <li><b>The proof is ready.</b> Every contact with a candidate is logged with a date in my system. If there's any doubt, I'll show you. If it can't be proven, I don't charge for it.</li>
-</ol>
+</ol></details>
 </div>
 </section>
 
 <section class="faq" style="margin-top: 96px; padding-top: 40px; border-top: 1px solid #e0dbd3; display: flex; flex-wrap: wrap; gap: 24px 64px">
 <h2 style="flex: 1 1 280px; margin: 0; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">Frequently asked questions</h2>
-<div style="flex: 999 1 560px; min-width: 0; max-width: 720px; border-bottom: 1px solid #e0dbd3"><details style="border-top: 1px solid #e0dbd3"><summary style="padding: 16px 0; font-weight: 700; font-size: 19px; cursor: pointer">What exactly does it cost?</summary><p style="margin: 0 0 18px; color: #45403a">€12,500 excl. VAT per placement. That amount is fixed, however high the salary. At the start you pay a €1,500 deposit, which is deducted on placement. There are no other costs.</p></details><details style="border-top: 1px solid #e0dbd3"><summary style="padding: 16px 0; font-weight: 700; font-size: 19px; cursor: pointer">How fast does it go?</summary><p style="margin: 0 0 18px; color: #45403a">The intake takes place within 2 working days of the first conversation. Within 24 hours after that, the vacancy text is with you for review, and the first people are approached the same day. After 1 week you get a progress report.</p></details><details style="border-top: 1px solid #e0dbd3"><summary style="padding: 16px 0; font-weight: 700; font-size: 19px; cursor: pointer">When do I get the invoice?</summary><p style="margin: 0 0 18px; color: #45403a">The deposit when you accept the quote, with 7 days to pay. Work starts straight away. The rest of the fee only once the candidate has signed the contract.</p></details><details style="border-top: 1px solid #e0dbd3"><summary style="padding: 16px 0; font-weight: 700; font-size: 19px; cursor: pointer">What if no suitable candidates come up?</summary><p style="margin: 0 0 18px; color: #45403a">After 1 week you get an honest progress report: how many people were approached and spoken to, and whether the vacancy is feasible. If it isn't, we stop. You then pay nothing beyond the deposit.</p></details><details style="border-top: 1px solid #e0dbd3"><summary style="padding: 16px 0; font-weight: 700; font-size: 19px; cursor: pointer">What if the candidate leaves soon after?</summary><p style="margin: 0 0 18px; color: #45403a">If the candidate leaves within 6 months of the start date, a replacement is found once, free of charge.</p></details><details style="border-top: 1px solid #e0dbd3"><summary style="padding: 16px 0; font-weight: 700; font-size: 19px; cursor: pointer">Can we keep recruiting ourselves?</summary><p style="margin: 0 0 18px; color: #45403a">Yes. Your vacancy stays on your own website, and anyone who applies there stays yours. During the assignment, though, no other agency works on the same vacancy.</p></details><details style="border-top: 1px solid #e0dbd3"><summary style="padding: 16px 0; font-weight: 700; font-size: 19px; cursor: pointer">Which roles and companies do you work for?</summary><p style="margin: 0 0 18px; color: #45403a">Degree-level engineers with at least 3 years’ experience, for manufacturing SMEs of 50 to 500 FTE, in defence, aerospace and energy technology, in the southern Netherlands. No graduates, no volume hiring for vocational roles and no temp work.</p></details></div>
+<div style="flex: 999 1 560px; min-width: 0; max-width: 720px; border-bottom: 1px solid #e0dbd3"><details style="border-top: 1px solid #e0dbd3"><summary style="padding: 16px 0; font-weight: 700; font-size: 19px; cursor: pointer">What exactly does it cost?</summary><p style="margin: 0 0 18px; color: #45403a">€12,500 excl. VAT per placement. That amount is fixed, however high the salary. At the start you pay a €1,500 deposit, which is deducted on placement. There are no other costs.</p></details><details style="border-top: 1px solid #e0dbd3"><summary style="padding: 16px 0; font-weight: 700; font-size: 19px; cursor: pointer">How fast does it go?</summary><p style="margin: 0 0 18px; color: #45403a">The intake takes place within 2 working days of the first conversation. Within 24 hours after that, the vacancy text is with you for review, and the first people are approached the same day. After 1 week you get a progress report.</p></details><details style="border-top: 1px solid #e0dbd3"><summary style="padding: 16px 0; font-weight: 700; font-size: 19px; cursor: pointer">When do I get the invoice?</summary><p style="margin: 0 0 18px; color: #45403a">The deposit when you accept the quote, with 7 days to pay. Work starts straight away. The rest of the fee only once the candidate has signed the contract.</p></details><details style="border-top: 1px solid #e0dbd3"><summary style="padding: 16px 0; font-weight: 700; font-size: 19px; cursor: pointer">What if no suitable candidates come up?</summary><p style="margin: 0 0 18px; color: #45403a">After 1 week you get an honest progress report: how many people were approached and spoken to, and whether the vacancy is feasible. If it isn't, we stop. You then pay nothing beyond the deposit.</p></details><details style="border-top: 1px solid #e0dbd3"><summary style="padding: 16px 0; font-weight: 700; font-size: 19px; cursor: pointer">What if the candidate leaves soon after?</summary><p style="margin: 0 0 18px; color: #45403a">If the candidate leaves within 6 months of the start date, a replacement is found once, free of charge.</p></details><details style="border-top: 1px solid #e0dbd3"><summary style="padding: 16px 0; font-weight: 700; font-size: 19px; cursor: pointer">Can we keep recruiting ourselves?</summary><p style="margin: 0 0 18px; color: #45403a">Yes. Your vacancy stays on your own website, and anyone who applies there stays yours. During the assignment, though, no other agency works on the same vacancy.</p></details><details style="border-top: 1px solid #e0dbd3"><summary style="padding: 16px 0; font-weight: 700; font-size: 19px; cursor: pointer">Which roles and companies do you work for?</summary><p style="margin: 0 0 18px; color: #45403a">Degree-level engineers with at least 3 years’ experience, for manufacturing SMEs in the Netherlands with 50 to 500 FTE. No graduates, no volume hiring for vocational roles and no temp work.</p></details></div>
 </section>
 
 <section style="margin-top: 96px; padding-top: 40px; border-top: 1px solid #e0dbd3; display: flex; flex-wrap: wrap; gap: 24px 64px">
@@ -270,7 +233,7 @@ body:has(.mnu-cb:checked){overflow:hidden}
 <div style="max-width: 1160px; margin: 0 auto; padding: 64px 24px 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 40px 48px">
 <div>
 <a href="index.html" aria-label="Het Eerlijke Verhaal, to the home page" style="display: inline-block; color: #f1ede7; text-decoration: none; font-size: 40px; line-height: 0.95; letter-spacing: -0.03em"><span style="display: block; font-weight: 400">Het</span><span style="display: block; font-weight: 800">Eerlijke</span><span style="display: block; font-weight: 400">Verhaal<span style="color: #e5583c">.</span></span></a>
-<p style="margin: 22px 0 0">Recruitment of degree-level engineers for manufacturing SMEs in the southern Netherlands.</p>
+<p style="margin: 22px 0 0">Recruitment of degree-level engineers for manufacturing SMEs in the Netherlands.</p>
 <div style="display: flex; gap: 8px; margin-top: 18px"><a href="https://wa.me/31683795244" aria-label="Send a WhatsApp message" style="display: inline-grid; place-items: center; width: 44px; height: 44px; border: 1px solid #3b3630; border-radius: 6px; color: #f1ede7; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.3 7.9L3 21l1.1-4.6A9 9 0 1 1 21 12z"></path></svg></a><a href="tel:+31683795244" aria-label="Call" style="display: inline-grid; place-items: center; width: 44px; height: 44px; border: 1px solid #3b3630; border-radius: 6px; color: #f1ede7; text-decoration: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg></a><a href="mailto:ernst@heteerlijkeverhaal.com" aria-label="Send an email" style="display: inline-grid; place-items: center; width: 44px; height: 44px; border: 1px solid #3b3630; border-radius: 6px; color: #f1ede7; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg></a></div>
 </div>
 <nav aria-label="Footer pages">

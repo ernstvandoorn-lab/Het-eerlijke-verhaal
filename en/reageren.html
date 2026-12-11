@@ -2,7 +2,7 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-eK39t3WF47yCSrS8RpreDUGkNDtqrTErA6PNHzrLZnQ='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-o5DWVURw0PL/KJJyWJ3qOnzYBUt6wyUkNJ3+8aCiDRA='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="same-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Apply · Het Eerlijke Verhaal</title>
@@ -122,7 +122,7 @@ if(form){
 }
 var sam=q('[data-samenvatting]');
 var direct=p.get('via')==='formulier',ft=p.get('type')||'sollicitatie';
-if(sam&&direct){var h1=q('h1');if(h1)h1.textContent=EN?'Sent.':'Verstuurd.';
+if(sam&&direct){var h1=q('h1');if(h1)h1.textContent=EN?'Sent':'Verstuurd';
  var uit=h1&&h1.nextElementSibling;if(uit)uit.textContent=EN?'Your message has arrived. You get a reply within 1 working day.':'Je bericht is binnen. Binnen 1 werkdag heb je antwoord.';
  if(ft!=='sollicitatie'){sam.hidden=true;var tl=qa('a').filter(function(a){return /vacatures\.html$/.test(a.getAttribute('href')||'')&&!a.getAttribute('aria-label');})[0];if(tl){tl.href='index.html';tl.textContent=EN?'Back to the website':'Terug naar de site';}
   if(terug)terug.href='index.html';}}
